@@ -101,7 +101,7 @@
 |**system.inputs.mouse**|Returns 1 if the user's system has a mouse pointer|
 |**system.inputs.touch**|Returns 1 if the user's system has a touch screen|
 |**system.inputs.gamepad**|Returns 1 if there is at least one plugged in, active gamepad|
-|**system.prompt**( text, callback )|Prompts the user to enter text and call `callback( ok, text )|
+|**system.prompt**( text, callback)|Prompts the user to enter text and calls `callback( ok, text )`|
 |**system.say**( text )|Displays a message to the user, in a dialog box|
 |**system.pause**()|Pauses execution. Execution can be resumed with the "play" button in the microStudio interface|
 |**system.exit**()|Exits the program|
