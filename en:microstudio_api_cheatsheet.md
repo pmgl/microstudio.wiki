@@ -94,15 +94,19 @@
 
 |member|description|
 |-|-|
-|**system.time**()||
-|**system.language**||
-|**system.inputs**||
-|**system.prompt**()||
-|**system.say**()||
-|**system.pause**()||
-|**system.exit**()||
-|**system.preemptive**||
-|**system.threads**||
+|**system.time**()|Returns the system time in milliseconds (time elapsed since January 1st 1970)|
+|**system.language**|Returns the language of the user|
+|**system.inputs**|Allows to check which input methods are available on the user's system|
+|**system.inputs.keyboard**|Returns 1 if the user's system has a keyboard|
+|**system.inputs.mouse**|Returns 1 if the user's system has a mouse pointer|
+|**system.inputs.touch**|Returns 1 if the user's system has a touch screen|
+|**system.inputs.gamepad**|Returns 1 if there is at least one plugged in, active gamepad|
+|**system.prompt**( text, callback )|Prompts the user to enter text and call `callback( ok, text )|
+|**system.say**( text )|Displays a message to the user, in a dialog box|
+|**system.pause**()|Pauses execution. Execution can be resumed with the "play" button in the microStudio interface|
+|**system.exit**()|Exits the program|
+|**system.preemptive**|Set to 1 by default, can be set to 0 to make the threading system non-preemptive|
+|**system.threads**|Holds a list of all the active threads (running or paused).|
 
 ## storage
  
