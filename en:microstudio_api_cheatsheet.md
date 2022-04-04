@@ -54,21 +54,21 @@
 
 |member|description|
 |-|-|
-|**sound.setVolume( volume )**()||
-|**sound.setPitch( pitch )**()||
-|**sound.setPan( pan )**()||
-|**sound.stop()**()||
+|**sound.setVolume( volume )**||
+|**sound.setPitch( pitch )**||
+|**sound.setPan( pan )**||
+|**sound.stop()**||
 
 ## music
 
 |member|description|
 |-|-|
-|**music.setVolume( volume )**()||
-|**music.stop()**()||
-|**music.play()**()||
-|**music.getDuration()**()||
-|**music.getPosition()**()||
-|**music.setPosition( position )**()||
+|**music.setVolume( volume )**||
+|**music.stop()**||
+|**music.play()**||
+|**music.getDuration()**||
+|**music.getPosition()**||
+|**music.setPosition( position )**||
 
 
 ## keyboard
