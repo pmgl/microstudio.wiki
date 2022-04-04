@@ -47,8 +47,29 @@
 |-|-|
 |**audio.beep**()||
 |**audio.cancelBeeps**()||
-|**audio.playSound**()||
-|**audio.playMusic**()||
+|**audio.playSound**( "mysound" )|Starts playing the sound "mysound" and returns a sound object (see below)|
+|**audio.playMusic**( "mymusic" )|Starts playing the music "mymusic" and returns a music object (see below)|
+
+## sound
+
+|member|description|
+|-|-|
+|**sound.setVolume( volume )**()||
+|**sound.setPitch( pitch )**()||
+|**sound.setPan( pan )**()||
+|**sound.stop()**()||
+
+## music
+
+|member|description|
+|-|-|
+|**music.setVolume( volume )**()||
+|**music.stop()**()||
+|**music.play()**()||
+|**music.getDuration()**()||
+|**music.getPosition()**()||
+|**music.setPosition( position )**()||
+
 
 ## keyboard
 
