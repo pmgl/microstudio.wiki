@@ -14,9 +14,10 @@ microStudio documentation in other languages: [Français](https://github.com/pmg
 * [Quickstart](https://github.com/pmgl/microstudio/wiki/en:Quickstart)
 * [Programming](https://github.com/pmgl/microstudio/wiki/en:Programming)
 * [API](https://github.com/pmgl/microstudio/wiki/en:API)
-* **Quick reference**
-  * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/en:microScript_cheatsheet)
-  * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en:API_cheatsheet)
+
+> #### Quick reference
+>  * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/en:microScript_cheatsheet)
+>  * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en:API_cheatsheet)
 
 ### Advanced graphics
 
@@ -27,8 +28,8 @@ microStudio documentation in other languages: [Français](https://github.com/pmg
 
 ### Optional libs
 
-> * [Matter.js](https://github.com/pmgl/microstudio/wiki/en:Matter)
-> * [Cannon.js](https://github.com/pmgl/microstudio/wiki/en:Cannon)
+* [Matter.js](https://github.com/pmgl/microstudio/wiki/en:Matter)
+* [Cannon.js](https://github.com/pmgl/microstudio/wiki/en:Cannon)
 
 ### More programming languages
 
