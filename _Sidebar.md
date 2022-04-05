@@ -16,17 +16,20 @@ Or jump to: [Français](https://github.com/pmgl/microstudio/wiki/fr:Home) -
 > * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/en:microScript_cheatsheet)
 > * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en:API_cheatsheet)
 
-> ### Advanced graphics
+### Advanced graphics
+
 > * [PixiJS](https://github.com/pmgl/microstudio/wiki/en:Pixi)
 > * [Babylon.js](https://github.com/pmgl/microstudio/wiki/en:Babylon)
 > * [micro 2D](https://github.com/pmgl/microstudio/wiki/en:M2D)
 > * [micro 3D](https://github.com/pmgl/microstudio/wiki/en:M3D)
 
-> ### Optional libs
+### Optional libs
+
 > * [Matter.js](https://github.com/pmgl/microstudio/wiki/en:Matter)
 > * [Cannon.js](https://github.com/pmgl/microstudio/wiki/en:Cannon)
 
-> ### More programming languages
+### More programming languages
+
 > * [Python](https://github.com/pmgl/microstudio/wiki/en:Python)
 > * [JavaScript](https://github.com/pmgl/microstudio/wiki/en:JavaScript)
 > * [Lua](https://github.com/pmgl/microstudio/wiki/en:Lua)
