@@ -25,7 +25,7 @@ Vous pouvez soit créer un nouveau projet vide dans la section Créer, soit choi
 
 Une fois votre projet créé, vous êtes dans la section "Code". C'est là que vous pouvez commencer à programmer. Essayez de copier-coller le code ci-dessous :
 
-```javascript
+```lua
 draw = function()
   screen.drawSprite("icon",0,0,100,100)
 end
@@ -39,7 +39,7 @@ Puis cliquez sur le bouton Play dans la partie droite de l'écran. Votre program
 
 Vous pouvez ensuite rendre ce premier programme plus interactif, en copiant-collant le code ci-dessous :
 
-```
+```lua
 update = function()
   if keyboard.LEFT then x -= 1 end
   if keyboard.RIGHT then x += 1 end
@@ -90,7 +90,7 @@ Le fonctionnement d'un programme microStudio repose sur votre implémentation de
 La fonction init est appelée une unique fois au lancement du programme. Elle est utile notamment pour définir l'état initial de variables globales qui peuvent être utilisées dans la suite du programme.
 <!--- help_end --->
 ##### exemple
-```
+```lua
 init = function()
   etat = "accueil"
   niveau = 1
@@ -105,7 +105,7 @@ La fonction ```update```est invoquée 60 fois par seconde. Le corps de cette fon
 <!--- help_end --->
 
 ##### exemple
-```
+```lua
 update = function()
   if keyboard.UP then y = y+1 end
 end
@@ -119,7 +119,7 @@ La fonction ```draw``` est appelée aussi souvent que l'écran peut être rafra�
 <!--- help_end --->
 
 ##### exemple
-```
+```lua
 draw = function()
   screen.fillRect(0,0,screen.width,screen.height,"rgba(0,0,0)") // remplit l'écran de noir
   screen.drawSprite("icon",0,0,100,100) // dessine le sprite "icon" au centre de l'écran, en taille 100x100
@@ -138,19 +138,19 @@ Pendant l'exécution de votre programme, vous pouvez utiliser la console pour ex
 
 ##### exemples
 Connaître la valeur courant de la variable position_x
-```
+```lua
 > position_x
 34
 > █
 ```
 Modifier la valeur de position_x
-```
+```lua
 > position_x = -10
 -10
 > █
 ```
 Appeler la fonction draw() pour constater le changement de position_x et son effet sur le dessin à l'écran (en supposant que l'exécution est en pause)
-```
+```lua
 > draw()
 > █
 ```
@@ -160,7 +160,7 @@ Appeler la fonction draw() pour constater le changement de position_x et son eff
 Dans le code de votre programme, vous pouvez à tout moment envoyer du texte à afficher sur la console, en utilisant la fonction ```print()```.
 
 ##### exemple
-```
+```lua
 draw = function()
   // votre implementation de draw()
 
