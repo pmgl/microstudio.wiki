@@ -1,5 +1,12 @@
 ## English
 
+Or jump to: [Français](https://github.com/pmgl/microstudio/wiki/fr:Home) -
+[Deutsch](https://github.com/pmgl/microstudio/wiki/de:Home) -
+[Polsky](https://github.com/pmgl/microstudio/wiki/pl:Home) -
+[Italiano](https://github.com/pmgl/microstudio/wiki/it:Home) -
+[Brazilian](https://github.com/pmgl/microstudio/wiki/pt:Home) -
+[Русский](https://github.com/pmgl/microstudio/wiki/ru:Home)
+
 > ### Fundamentals
 > * [Quickstart](https://github.com/pmgl/microstudio/wiki/en:Quickstart)
 > * [Programming](https://github.com/pmgl/microstudio/wiki/en:Programming)
@@ -23,13 +30,6 @@
 > * [JavaScript](https://github.com/pmgl/microstudio/wiki/en:JavaScript)
 > * [Lua](https://github.com/pmgl/microstudio/wiki/en:Lua)
 
-
-More languages: **[Français](https://github.com/pmgl/microstudio/wiki/fr:Home)** -
-[Deutsch](https://github.com/pmgl/microstudio/wiki/de:Home) -
-[Polsky](https://github.com/pmgl/microstudio/wiki/pl:Home) -
-[Italiano](https://github.com/pmgl/microstudio/wiki/it:Home) -
-[Brazilian](https://github.com/pmgl/microstudio/wiki/pt:Home) -
-[Русский](https://github.com/pmgl/microstudio/wiki/ru:Home)
 
 
 
