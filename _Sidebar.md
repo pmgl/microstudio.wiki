@@ -7,7 +7,8 @@ Or jump to: [Français](https://github.com/pmgl/microstudio/wiki/fr:Home) -
 [Brazilian](https://github.com/pmgl/microstudio/wiki/pt:Home) -
 [Русский](https://github.com/pmgl/microstudio/wiki/ru:Home)
 
-> ### Fundamentals
+### Fundamentals
+
 > * [Quickstart](https://github.com/pmgl/microstudio/wiki/en:Quickstart)
 > * [Programming](https://github.com/pmgl/microstudio/wiki/en:Programming)
 > * [API](https://github.com/pmgl/microstudio/wiki/en:API)
