@@ -25,7 +25,7 @@ You can either create a new empty project in the Create section, or choose an ex
 
 Once your project has been created, you are in the "Code" section. This is where you can start programming. Try to copy and paste the code below:
 
-```
+```lua
 draw = function()
   screen.drawSprite ("icon",0,0,100,100)
 end
@@ -39,7 +39,7 @@ Then click on the Play button on the right-hand side of the screen. Your program
 
 You can then make this first program more interactive, by copying and pasting the code below:
 
-```
+```lua
 update = function()
   if keyboard.LEFT then x -= 1 end
   if keyboard.RIGHT then x += 1 end
@@ -90,7 +90,7 @@ The operation of a microStudio program is based on your implementation of 3 esse
 The init function is called only once when the program is launched. It is useful in particular for defining the initial state of global variables that can be used in the rest of the program.
 <!--- help_end --->
 ##### example
-```
+```lua
 init = function()
   status = "welcome"
   level = 1
@@ -105,7 +105,7 @@ The function ```update``` is invoked 60 times per second. The body of this funct
 <!--- help_end --->
 
 ##### example
-```
+```lua
 update = function()
   if keyboard.UP then y = y+1 end
 end
@@ -119,7 +119,7 @@ The ```draw``` function is called as often as the screen can be refreshed. This 
 <!--- help_end --->
 
 ##### example
-```
+```lua
 draw = function()
   // fill the screen with black
   screen.fillRect(0,0,screen.width,screen.width,screen.height, "rgb(0,0,0)")
@@ -140,7 +140,7 @@ During the execution of your program, you can use the console to execute simple 
 
 ##### examples
 Know the current value of the position_x variable
-```
+```lua
 > position_x
 34
 >
@@ -162,7 +162,7 @@ Call the draw() function to see the change in position_x and its effect on the d
 In your program code, you can send text to be displayed on the console at any time, using the ```print()``` function.
 
 ##### example
-```
+```lua
 draw = function()
   // your draw implementation()
 
