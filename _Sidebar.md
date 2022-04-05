@@ -1,4 +1,4 @@
-English
+## English
 
 > Fundamentals
 > * [Quickstart](https://github.com/pmgl/microstudio/wiki/en:Quickstart)
@@ -21,7 +21,7 @@ English
 > * [Lua](https://github.com/pmgl/microstudio/wiki/en:Lua)
 
 
-Français
+## Français
 > Fondamentaux
 > * [Démarrage rapide](https://github.com/pmgl/microstudio/wiki/fr:Quickstart)
 > * [Programmation](https://github.com/pmgl/microstudio/wiki/fr:Programming)
