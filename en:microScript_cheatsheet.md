@@ -1,0 +1,271 @@
+# microScript cheatsheet
+
+>
+> **/!\ Work in progress!**
+>
+
+This is a cheatsheet for microScript 2.0
+
+## Comments
+```javascript
+// this is a line comment
+x = 1 // this is a line end comment
+
+/* This is
+  a block
+  comment
+  */
+  
+// below is an inline comment
+if /*true*/ false then doSomething() end 
+```
+
+## Local Variables
+
+```
+
+```
+
+> Tip: use local variables for temporary values in functions
+
+## Global Variables
+
+## Object Variables
+
+
+## Numbers
+
+```javascript
+a = 1
+b = 1.2
+c = -4.5e-5    // = -4.5*10^(-5)
+```
+
+### Hexadecimal numbers
+```javascript
+h = 0x7FFF
+```
+
+```javascript
+x += 1
+y -= 2
+z *= 3
+w /= 2
+t %= 10
+h &= 0xFF
+```
+
+## Strings
+
+```
+
+String.fromCharCode(65)
+```
+
+## Lists
+
+```
+my_list = []
+my_list.push("cat")
+my_list.push("dog")
+
+animal = my_list[0]      // lists are zero-indexed
+```
+
+## Objects
+
+### Accessing object properties
+
+### Object methods / apply
+
+## Classes
+
+* Definition
+* Inheritance
+* Constructor
+* Calling methods
+
+## Functions
+
+
+### Default argument values
+
+```lua
+display = function( text="placeholder text" )
+  print(text)
+end
+
+display("My text")
+display()
+```
+
+### Implicit returns
+
+```lua
+square = function(x) x*x end
+```
+
+### Invoke function
+
+## Loops
+
+### For loops
+
+#### Number range
+```lua
+for i=1 to 10
+  print(i)
+end
+
+for i=10 to 0 by -1
+  print("countdown: "+i)
+end
+
+
+// Iterate over elements in a list
+
+list = [1,2,3,4,5]
+for element in list
+  print(element)
+end
+
+
+// Iterate over properties of an object
+
+obj = object
+  x = 1
+  y = 2
+  z = 3
+end
+
+for prop in obj
+  print(prop + " = " + obj[prop])
+end
+```
+
+### While loops
+
+```
+count = 0
+while count < 1000
+  print(count)
+  count += 1
+end
+```
+
+## Conditional statements
+
+```lua
+if x == 1 then
+  print("one")
+elsif x == 2 then
+  print("two")
+elsif x > 2 then
+  print("more")
+else
+  print("less than one")
+end
+
+// conditionals are expressions and also return a value
+
+sign_x = if x >= 0 then "positive" else "negative" end
+```
+
+
+## Random
+
+```lua
+// random number in the rangle [0 .. 1]
+random.next()
+
+// random integer in the range [0 .. 99]
+random.nextInt(100)
+
+// reseed the random number generator
+random.seed(1234)
+
+// clone the random number generator
+r = random.clone()
+
+// reseeded clone of a random number generator
+r = random.clone(1234)
+
+// use the clone as the original random object
+r.next()
+```
+
+
+## Schedule
+```lua
+after 5 seconds do
+  backToMainMenu()
+end
+
+every 200 milliseconds do
+  score += 100
+end
+
+do     // the code enclosed will be executed in a new separate thread
+  for i=1 to 100000000
+    doHeavyWork(i)
+  end
+end
+```
+
+## Threads
+```lua
+thread = every 1000 do print(counter += 1) end
+
+thread.pause()
+
+thread.resume()
+
+thread.stop()
+```
+
+### List secondary threads
+```lua
+for t in system.threads
+  t.pause()
+end
+```
+
+### Predefined functions
+
+|Function|description|
+|-|-|
+|round(x)||
+|floor(x)||
+|ceil(x)||
+|abs(x)||
+|sqrt(x)||
+|sin(x)||
+|cos(x)||
+|tan(x)||
+|acos(x)||
+|asin(x)||
+|atan(x)||
+|sind(x)||
+|cosd(x)||
+|tand(x)||
+|asind(x)||
+|acosd(x)||
+|atand(x)||
+|log(x)||
+|exp(x)||
+|min(x,y)||
+|max(x,y)||
+|pow(x,y)||
+|atan2(y,x)||
+|atan2d(y,x)||
+
+### Predefined constants
+
+|constant|value|
+|-|-|
+|`PI`|Number Pi|
+|`true`|Predefined to `1`|
+|`false`|Predefined to `0`|
+
+
+
