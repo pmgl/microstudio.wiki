@@ -1,6 +1,6 @@
 # Funktionsreferenz
 
-## ``Bildschirm'' anzeigen
+## 'Bildschirm' anzeigen
 
 In *microStudio* wird der Bildschirm durch das vordefinierte Objekt "screen" dargestellt. Um Formen oder Bilder auf dem Bildschirm darzustellen, rufen Sie einfach Funktionen (auch *Methoden* genannt) auf diesem Objekt auf. Ein Beispiel:
 
