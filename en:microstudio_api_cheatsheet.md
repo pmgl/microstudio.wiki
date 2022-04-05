@@ -4,18 +4,18 @@
  
 |member|description|
 |-|-|
-|**screen.width**||
-|**screen.height**||
-|**screen.clear**()||
-|**screen.setColor**()||
-|**screen.setAlpha**()||
-|**screen.setBlending**()||
-|**screen.setLinearGradient**()||
-|**screen.setRadialGradient**()||
-|**screen.setFont**()||
-|**screen.setTranslation**()||
-|**screen.setScale**()||
-|**screen.setRotation**()||
+|**screen.width**|The current width of the screen in microStudio units|
+|**screen.height**|The current height of the screen in microStudio units|
+|**screen.clear**( [color] )|Clears the screen (fills it in black, or in the optional color argument passed)|
+|**screen.setColor**( color )|Sets the color for subsequent drawing operations.|
+|**screen.setAlpha**( opacity )|Sets the opacity of subsequent drawing operations, in the range [0 .. 1]|
+|**screen.setBlending**( blending )|Sets the blending mode for subsequent drawing operations|
+|**screen.setLinearGradient**( x1, y1, x2, y2, color1, color2 )|Sets a linear gradient for subsequent drawing operations|
+|**screen.setRadialGradient**( x, y, radius, color1, color2 )|Sets a radial gradient for subsequent drawing operations|
+|**screen.setFont**( font_name )|Sets the name of the font to use for subsequent text drawing operations|
+|**screen.setTranslation**( tx, ty )|Translates the screen coordinates|
+|**screen.setScale**( sx, sy )|Scales the screen coordinates|
+|**screen.setRotation**( rotation )|Rotates the screen coordinates|
 |**screen.setDrawAnchor**()||
 |**screen.setDrawRotation**()||
 |**screen.setDrawScale**()||
@@ -135,3 +135,22 @@
 |-|-|
 |**storage.set**()||
 |**storage.get**()||
+
+## Colors
+
+|format|description|
+|-|-|
+|"rgb(128,160,196)"||
+|"rgba(128,160,196,0.5)"||
+|"#8090A0"||
+|"hsl(200,50%,50%)"||
+|"hsla(200,50%,50%,0.25)"||
+
+## Blending modes
+
+See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation
+
+|blending|description|
+|-|-|
+|"normal"||
+|"additive"||
