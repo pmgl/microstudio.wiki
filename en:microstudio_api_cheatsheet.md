@@ -16,15 +16,15 @@
 |**screen.setTranslation**( tx, ty )|Translates the screen coordinates|
 |**screen.setScale**( sx, sy )|Scales the screen coordinates|
 |**screen.setRotation**( rotation )|Rotates the screen coordinates|
-|**screen.setDrawAnchor**()||
-|**screen.setDrawRotation**()||
-|**screen.setDrawScale**()||
-|**screen.fillRect**()||
-|**screen.fillRoundRect**()||
-|**screen.fillRound**()||
-|**screen.drawRect**()||
-|**screen.drawRoundRect**()||
-|**screen.drawRound**()||
+|**screen.setDrawAnchor**( x, y )|Sets the anchor (pivot) point for drawing elements. Range for x and y: [-1 .. 1]|
+|**screen.setDrawRotation**( rotation )|Sets a rotation angle for drawing elements, around their anchor point|
+|**screen.setDrawScale**( x, y )|Sets the drawing scale for elements, on their x-axis and y-axis|
+|**screen.fillRect**( x, y, width, height [,color] )|Draws a filled rectangle|
+|**screen.fillRoundRect**( x, y, width, height, roundness [,color] )|Draws a filled rounded rectangle|
+|**screen.fillRound**( x, y, width, height [,color] )|Draws a filled round shape (ellipse or circle depending on your arguments)|
+|**screen.drawRect**( x, y, width, height [,color] )|Draws a rectangle outline|
+|**screen.drawRoundRect**( x, y, width, height, roundness [,color] )|Draws a rounded rectangle outline|
+|**screen.drawRound**( x, y, width, height [,color] )|Draws a round shape outline (ellipse or circle depending on your arguments)|
 |**screen.drawSprite**()||
 |**screen.drawSpritePart**()||
 |**screen.drawMap**()||
