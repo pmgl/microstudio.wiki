@@ -25,7 +25,7 @@ Vous pouvez soit créer un nouveau projet vide dans la section Créer, soit choi
 
 Une fois votre projet créé, vous êtes dans la section "Code". C'est là que vous pouvez commencer à programmer. Essayez de copier-coller le code ci-dessous :
 
-```
+```lua
 draw = function()
   screen.drawSprite("icon",0,0,100,100)
 end
