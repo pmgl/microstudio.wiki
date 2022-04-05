@@ -1,4 +1,4 @@
-Welcome to the microStudio documentation ! This documentation is fully accessible in the Documentation tab when using microStudio.
+Welcome to the microStudio documentation! This documentation is fully accessible in the Documentation tab when using microStudio.
 
 microStudio documentation in other languages: [Français](https://github.com/pmgl/microstudio/wiki/fr:Home) -
 [Deutsch](https://github.com/pmgl/microstudio/wiki/de:Home) -
