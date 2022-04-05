@@ -1,9 +1,9 @@
 English
 
-* Fundamentals
-  * [Quickstart](https://github.com/pmgl/microstudio/wiki/en:Quickstart)
-  * [Programming](https://github.com/pmgl/microstudio/wiki/en:Programming)
-  * [API](https://github.com/pmgl/microstudio/wiki/en:API)
+> Fundamentals
+> * [Quickstart](https://github.com/pmgl/microstudio/wiki/en:Quickstart)
+> * [Programming](https://github.com/pmgl/microstudio/wiki/en:Programming)
+> * [API](https://github.com/pmgl/microstudio/wiki/en:API)
 
 * Advanced graphics
   * [PixiJS](https://github.com/pmgl/microstudio/wiki/en:Pixi)
