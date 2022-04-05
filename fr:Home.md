@@ -9,16 +9,16 @@ Bienvenue dans la documentation française de microStudio ! Cette aide est inté
 > * [API en un coup d'oeil](https://github.com/pmgl/microstudio/wiki/fr:API_cheatsheet)
 
 > ### Librairies graphiques avancées
-> * [PixiJS](https://github.com/pmgl/microstudio/wiki/fr:Pixi)
-> * [Babylon.js](https://github.com/pmgl/microstudio/wiki/fr:Babylon)
-> * [micro 2D](https://github.com/pmgl/microstudio/wiki/fr:M2D)
-> * [micro 3D](https://github.com/pmgl/microstudio/wiki/fr:M3D)
+> * [PixiJS (en Anglais)](https://github.com/pmgl/microstudio/wiki/en:Pixi)
+> * [Babylon.js (en Anglais)](https://github.com/pmgl/microstudio/wiki/en:Babylon)
+> * [micro 2D (en Anglais)](https://github.com/pmgl/microstudio/wiki/en:M2D)
+> * [micro 3D (en Anglais)](https://github.com/pmgl/microstudio/wiki/en:M3D)
 
 > ### Librairies optionnelles 
-> * [Matter.js](https://github.com/pmgl/microstudio/wiki/fr:Matter)
-> * [Cannon.js](https://github.com/pmgl/microstudio/wiki/fr:Cannon)
+> * [Matter.js (en Anglais)](https://github.com/pmgl/microstudio/wiki/en:Matter)
+> * [Cannon.js (en Anglais)](https://github.com/pmgl/microstudio/wiki/en:Cannon)
 
 > ### Autres langages de programmation
-> * [Python](https://github.com/pmgl/microstudio/wiki/fr:Python)
-> * [JavaScript](https://github.com/pmgl/microstudio/wiki/fr:JavaScript)
-> * [Lua](https://github.com/pmgl/microstudio/wiki/fr:Lua)
+> * [Python (en Anglais)](https://github.com/pmgl/microstudio/wiki/en:Python)
+> * [JavaScript (en Anglais)](https://github.com/pmgl/microstudio/wiki/en:JavaScript)
+> * [Lua (en Anglais)](https://github.com/pmgl/microstudio/wiki/en:Lua)
