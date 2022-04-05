@@ -11,19 +11,19 @@ microStudio documentation in other languages: [Français](https://github.com/pmg
 
 ### Fundamentals
 
-> * [Quickstart](https://github.com/pmgl/microstudio/wiki/en:Quickstart)
-> * [Programming](https://github.com/pmgl/microstudio/wiki/en:Programming)
-> * [API](https://github.com/pmgl/microstudio/wiki/en:API)
-> #### Quick reference
-> * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/en:microScript_cheatsheet)
-> * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en:API_cheatsheet)
+* [Quickstart](https://github.com/pmgl/microstudio/wiki/en:Quickstart)
+* [Programming](https://github.com/pmgl/microstudio/wiki/en:Programming)
+* [API](https://github.com/pmgl/microstudio/wiki/en:API)
+* **Quick reference**
+  * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/en:microScript_cheatsheet)
+  * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en:API_cheatsheet)
 
 ### Advanced graphics
 
-> * [PixiJS](https://github.com/pmgl/microstudio/wiki/en:Pixi)
-> * [Babylon.js](https://github.com/pmgl/microstudio/wiki/en:Babylon)
-> * [micro 2D](https://github.com/pmgl/microstudio/wiki/en:M2D)
-> * [micro 3D](https://github.com/pmgl/microstudio/wiki/en:M3D)
+* [PixiJS](https://github.com/pmgl/microstudio/wiki/en:Pixi)
+* [Babylon.js](https://github.com/pmgl/microstudio/wiki/en:Babylon)
+* [micro 2D](https://github.com/pmgl/microstudio/wiki/en:M2D)
+* [micro 3D](https://github.com/pmgl/microstudio/wiki/en:M3D)
 
 ### Optional libs
 
@@ -32,6 +32,6 @@ microStudio documentation in other languages: [Français](https://github.com/pmg
 
 ### More programming languages
 
-> * [Python](https://github.com/pmgl/microstudio/wiki/en:Python)
-> * [JavaScript](https://github.com/pmgl/microstudio/wiki/en:JavaScript)
-> * [Lua](https://github.com/pmgl/microstudio/wiki/en:Lua)
+* [Python](https://github.com/pmgl/microstudio/wiki/en:Python)
+* [JavaScript](https://github.com/pmgl/microstudio/wiki/en:JavaScript)
+* [Lua](https://github.com/pmgl/microstudio/wiki/en:Lua)
