@@ -24,11 +24,12 @@
 > * [Lua](https://github.com/pmgl/microstudio/wiki/en:Lua)
 
 
-## Français
-> ### Fondamentaux
-> * [Démarrage rapide](https://github.com/pmgl/microstudio/wiki/fr:Quickstart)
-> * [Programmation](https://github.com/pmgl/microstudio/wiki/fr:Programming)
-> * [API](https://github.com/pmgl/microstudio/wiki/fr:API)
+## [Français](https://github.com/pmgl/microstudio/wiki/fr:Home)
+## [Deutsch](https://github.com/pmgl/microstudio/wiki/de:Home)
+## [Polsky](https://github.com/pmgl/microstudio/wiki/pl:Home)
+## [Italiano](https://github.com/pmgl/microstudio/wiki/it:Home)
+## [Brazilian](https://github.com/pmgl/microstudio/wiki/pt:Home)
+## [Русский](https://github.com/pmgl/microstudio/wiki/ru:Home)
 
 
 
