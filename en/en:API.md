@@ -13,7 +13,7 @@ The code above defines the drawing color as ```#FFF``` i. e. white (see explanat
 To make your work easier, *microStudio* automatically scales the screen coordinates, regardless of the actual display resolution. By convention, the smallest display size (width in portrait mode, height in landscape mode) is 200. The origin point (0,0) being the center of the screen, the smallest dimension is therefore graduated from -100 to +100. The largest dimension will be graduated for example from -178 to +178 (classic 16:9 screen), from -200 to +200 (2:1 screen, longer, more recent smartphones) etc.
 
 
-![Screen coordinates](/doc/img/screen_coordinates.png "Screen coordinates")
+![Screen coordinates](/img/screen_coordinates.png "Screen coordinates")
 
 <small>*Drawing coordinate system on a 16:9 screen in portrait mode and in landscape mode*</small>
 
