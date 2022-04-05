@@ -4,7 +4,7 @@
 > * [Quickstart](https://github.com/pmgl/microstudio/wiki/en:Quickstart)
 > * [Programming](https://github.com/pmgl/microstudio/wiki/en:Programming)
 > * [API](https://github.com/pmgl/microstudio/wiki/en:API)
-> ### Quick reference
+> #### Quick reference
 > * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/en:microScript_cheatsheet)
 > * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en:API_cheatsheet)
 
