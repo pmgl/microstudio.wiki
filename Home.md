@@ -1,7 +1,33 @@
-The documentation of microStudio is currently located in the repository, under [/static/doc/](https://github.com/pmgl/microstudio/tree/master/static/doc) and fully accessible in the Documentation tab when using microStudio.
+Welcome to the microStudio documentation ! This documentation is fully accessible in the Documentation tab when using microStudio.
 
-We are planning to move the documentation here to the Wiki of the Github repository (of course the doc will also remain accessible directly in the Doc tab when using microStudio). It is a multilingual documentation (7 languages).
+microStudio documentation in other languages: [Français](https://github.com/pmgl/microstudio/wiki/fr:Home) -
+[Deutsch](https://github.com/pmgl/microstudio/wiki/de:Home) -
+[Polsky](https://github.com/pmgl/microstudio/wiki/pl:Home) -
+[Italiano](https://github.com/pmgl/microstudio/wiki/it:Home) -
+[Brazilian](https://github.com/pmgl/microstudio/wiki/pt:Home) -
+[Русский](https://github.com/pmgl/microstudio/wiki/ru:Home)
 
-To initiate this process, we are starting to create a microStudio API cheatsheet and a microScript language cheatsheet here.
+# Documentation summary
 
-[microStudio API cheatsheet](https://github.com/pmgl/microstudio/wiki/en:microstudio_api_cheatsheet)
+> ### Fundamentals
+> * [Quickstart](https://github.com/pmgl/microstudio/wiki/en:Quickstart)
+> * [Programming](https://github.com/pmgl/microstudio/wiki/en:Programming)
+> * [API](https://github.com/pmgl/microstudio/wiki/en:API)
+> #### Quick reference
+> * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/en:microScript_cheatsheet)
+> * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en:API_cheatsheet)
+
+> ### Advanced graphics
+> * [PixiJS](https://github.com/pmgl/microstudio/wiki/en:Pixi)
+> * [Babylon.js](https://github.com/pmgl/microstudio/wiki/en:Babylon)
+> * [micro 2D](https://github.com/pmgl/microstudio/wiki/en:M2D)
+> * [micro 3D](https://github.com/pmgl/microstudio/wiki/en:M3D)
+
+> ### Optional libs
+> * [Matter.js](https://github.com/pmgl/microstudio/wiki/en:Matter)
+> * [Cannon.js](https://github.com/pmgl/microstudio/wiki/en:Cannon)
+
+> ### More programming languages
+> * [Python](https://github.com/pmgl/microstudio/wiki/en:Python)
+> * [JavaScript](https://github.com/pmgl/microstudio/wiki/en:JavaScript)
+> * [Lua](https://github.com/pmgl/microstudio/wiki/en:Lua)
