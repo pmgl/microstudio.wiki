@@ -23,15 +23,46 @@ if /*true*/ false then doSomething() end
 ## Local Variables
 
 ```
-
+f = function()
+  local count = 0
+  while count < 100
+    (...)
+  end
+end // visibility of the local variable stops here, when the "block" where it was created ends
 ```
 
 > Tip: use local variables for temporary values in functions
 
 ## Global Variables
+```lua
+score = 0
+level = 1
+```
 
 ## Object Variables
+Variables, set during the course of an object method call, are made properties of the current object:
+```lua
+player = object
+  position_x = 0
+  position_y = 0
+  setPosition = function(x,y)
+    position_x = x
+    position_y = y
+  end
+end
+```
 
+> This is shown above on a plain object, but also applies to class instances
+
+> Global variables can still be changed from an object's method by using the prefix `global.`
+>
+> ```
+> player = object
+>   update = function()
+>     global.score += 1
+>   end
+> end
+> ```
 
 ## Numbers
 
@@ -58,8 +89,9 @@ h &= 0xFF
 ## Strings
 
 ```
-
-String.fromCharCode(65)
+first_letter = word.charAt(0)
+first_character_code = word.charCodeAt(0)
+A = String.fromCharCode(65)
 ```
 
 ## Lists
