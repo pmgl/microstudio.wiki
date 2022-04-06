@@ -22,7 +22,7 @@ if /*true*/ false then doSomething() end
 
 ## Local Variables
 
-```
+```lua
 f = function()
   local count = 0
   while count < 100
@@ -46,8 +46,8 @@ player = object
   position_x = 0
   position_y = 0
   setPosition = function(x,y)
-    position_x = x
-    position_y = y
+    position_x = x // sets player.position_x
+    position_y = y // sets player.position_y
   end
 end
 ```
