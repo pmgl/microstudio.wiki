@@ -15,9 +15,9 @@ x = 1 // this is a line end comment
   a block
   comment
   */
-  
+
 // below is an inline comment
-if /*true*/ false then doSomething() end 
+if /*true*/ false then doSomething() end
 ```
 
 ## Local Variables
@@ -298,6 +298,3 @@ end
 |`PI`|Number Pi|
 |`true`|Predefined to `1`|
 |`false`|Predefined to `0`|
-
-
-
