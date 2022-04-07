@@ -1,4 +1,3 @@
-de-
 
 ### Grundlagen
 * [Schnellstart](https://github.com/pmgl/microstudio/wiki/de-Quickstart)
