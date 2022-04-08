@@ -264,32 +264,16 @@ end
 
 ### Predefined functions
 
-|Function|description|
-|-|-|
-|round(x)||
-|floor(x)||
-|ceil(x)||
-|abs(x)||
-|sqrt(x)||
-|sin(x)||
-|cos(x)||
-|tan(x)||
-|acos(x)||
-|asin(x)||
-|atan(x)||
-|sind(x)||
-|cosd(x)||
-|tand(x)||
-|asind(x)||
-|acosd(x)||
-|atand(x)||
-|log(x)||
-|exp(x)||
-|min(x,y)||
-|max(x,y)||
-|pow(x,y)||
-|atan2(y,x)||
-|atan2d(y,x)||
+
+||||||
+|-|-|-|-|-|
+|round( x )|sin( x )|sind( x )|sqrt( x )|min( x, y )|
+|floor( x )|cos( x )|cosd( x )|log( x )|max( x, y )|
+|ceil( x )|tan( x )|tand( x )|exp( x )|
+|abs( x )|acos( x )|asind( x )|pow( x, y )|
+||asin( x )|acosd( x )|
+||atan( x )|atand( x )|
+||atan2( y, x )|atan2d( y, x )|
 
 ### Predefined constants
 
