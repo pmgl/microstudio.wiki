@@ -1,3 +1,5 @@
+# Creating interactive tutorials for microStudio
+
 microStudio offers a few series of interactive [Tutorials](https://microstudio.dev/tutorials) to get you
 easily started. You can actually make similar tutorials of your own, to teach any specific use of microStudio
 to anyone. It could be about programming, creating sprites, doing level design, making a specific kind of game... or anything you can think of.
