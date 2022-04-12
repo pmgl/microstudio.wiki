@@ -69,10 +69,24 @@ Vector3 = class
 end
 ```
 
-> 
+When you define such a binary operator ("binary" meaning two arguments here) like + , think that it will be used this way: `a + b`. `a` and `b` will be the two arguments to your overloading function.
+
+> Note: when `a <op> b` is encountered in the code and `a` is not a number, the operation to carry out is decided depending on the type or class of `a`. If `a` is a List and `<op>` is defined in the List prototype, then that will be the operation carried out. If `a` is an instance of a class `Vector3` and the class defines `<op>` then that will be the operation carried out.
+
+> special case: when an occurence of `-b` is found in the code ; if the prototype or parent class of `b` is found to define the binary operator `-`, then the function ( a, b ) is called with `a` set to `0` and `b` set to the value of `b`. Thus you can implement the `-` operator for your Vector3 class this way:
+```lua
+Vector3."-" = function( a, b )
+  if a then
+    new Vector3( a.x-b.x, a.y-b.y, a.z-b.z )
+  else
+    new Vector3( -b.x, -b.y, -b.z )
+  end
+end
+```
 
 ### For core types
 
+You can also overload operators for the core types of microStudio. Example:
 ```lua
 String."*" = function(a,b)
   local result = a
@@ -82,6 +96,14 @@ String."*" = function(a,b)
   result
 end
 ```
+
+Use:
+
+```lua
+"abc" * 5
+"abcabcabcabcabc"
+```
+
 
 ## Manipulating classes / prototypes
 
