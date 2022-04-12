@@ -1,0 +1,55 @@
+# Advanced microScript
+
+
+## Prototypes for the core types
+
+microScript 2.0 introduces the `Object`, `List`, `String`, `Number` and `Function` prototypes. Such prototypes are collection of functions that you can define and then use on the corresponding types.
+
+Example: we will create a function which, when applied to a string, returns the same string with the first letter capitalized:
+
+```lua
+String.capitalized = function()
+  if this.length > 0 then
+    this[0].toUpperCase() + this.substring(1)
+  else
+    ""
+  end
+end
+```
+
+We can then use it on any string value like this:
+```lua
+lastname = "doe".capitalized()
+firstname = "john"
+firstname = firstname.capitalized()
+city = "paris"
+print( firstname + " " + lastname + " " + city.capitalized() )
+```
+Note that string values are always constants. Any function that looks like transforming a string does not change the original string value,
+it just returns a new string value holding the transformed string.
+
+Another example:
+```lua
+List.modulo = function(mod)
+  local result = []
+  for i=0 to this.length-1 by mod
+    result += this[i]
+  end
+  result
+end
+```
+
+Once this is defined, you can call the function `modulo` on lists, which will return a subset of the elements in the list:
+
+```
+[1,2,3,4,5,6,7,8].modulo(2)
+[1,3,5,7]
+```
+
+
+## Operator overloading
+
+
+## Manipulating classes / prototypes
+
+
