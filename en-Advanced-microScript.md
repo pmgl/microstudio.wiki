@@ -17,7 +17,9 @@ String.capitalized = function()
 end
 ```
 
-We can then use it on any string value like this:
+> Note that in the course of the defined function, `this` refers to the string instance which the function is called on.
+
+We can then use the function on any string value like this:
 ```lua
 lastname = "doe".capitalized()
 firstname = "john"
