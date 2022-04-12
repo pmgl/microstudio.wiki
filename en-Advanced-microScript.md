@@ -3,7 +3,7 @@
 
 ## Prototypes for the core types
 
-microScript 2.0 introduces the `Object`, `List`, `String`, `Number` and `Function` prototypes. Such prototypes are collection of functions that you can define and then use on the corresponding types.
+microScript 2.0 introduces the `Object`, `List`, `String`, `Number` and `Function` prototypes. Such prototypes are collections of functions that you can define and then use on values of their corresponding types.
 
 Example: we will create a function which, when applied to a string, returns the same string with the first letter capitalized:
 
