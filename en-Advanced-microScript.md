@@ -104,6 +104,7 @@ Use:
 "abcabcabcabcabc"
 ```
 
+> Note: Overloading binary operators `+ - * / % | &` for the Number prototype is not supported!
 
 ## Manipulating classes / prototypes
 
