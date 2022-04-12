@@ -43,7 +43,7 @@ end
 
 Once this is defined, you can call the function `modulo` on lists, which will return a subset of the elements in the list:
 
-```
+```lua
 [1,2,3,4,5,6,7,8].modulo(2)
 [1,3,5,7]
 ```
@@ -51,6 +51,37 @@ Once this is defined, you can call the function `modulo` on lists, which will re
 
 ## Operator overloading
 
+### For classes
+
+When creating classes, you can define how the microScript operators `+ - * / % | &` should be applied to object instances of your class.
+
+```lua
+Vector3 = class
+  constructor = function(x,y,z)
+    this.x = x
+    this.y = y
+    this.z = z
+  end
+  
+  "+" = function(a,b)
+    new Vector3( a.x+b.x, a.y+b.y, a.z+b.z )
+  end
+end
+```
+
+> 
+
+### For core types
+
+```lua
+String."*" = function(a,b)
+  local result = a
+  for i = 2 to b by 1
+    result += a
+  end
+  result
+end
+```
 
 ## Manipulating classes / prototypes
 
