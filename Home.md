@@ -16,8 +16,8 @@ microStudio documentation in other languages: [Français](https://github.com/pmg
 * [API](https://github.com/pmgl/microstudio/wiki/en-API)
 
 > #### Quick reference
->  * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/en-microScript_cheatsheet)
->  * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en-API_cheatsheet)
+>  * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/en-microScript-cheatsheet)
+>  * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en-API-cheatsheet)
 
 ### Advanced graphics
 
