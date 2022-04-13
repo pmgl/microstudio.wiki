@@ -44,7 +44,7 @@ you can add text, or a level 3+ title such as ```### Title of my Step 3```.
 
 Add the following to your doc file, to create a simple sequence of 3 steps:
 
-```
+```markdown
 ## Step 1
 
 ### Step 1 title
