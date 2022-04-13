@@ -142,17 +142,17 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 
 ### Draw on image
 
-> Note: the coordinates system for drawing into an image differs a lot from drawing on screen. When drawing on an image, the default unit is one pixel ; the origin is set to the upper left corner of the image. The y-axis is oriented downwards.
+> Note: the default coordinates system for drawing into an image differs a lot from drawing on screen. When drawing on an image, the default unit is one pixel ; the origin is set to the upper left corner of the image. The y-axis is oriented downwards.
 
 |member|description|
 |-|-|
 |image.width|Width of the image in pixels|
 |image.height|Height of the image in pixels|
 |image.clear( [color] )|Clears the image|
-|image.setRGB( x, y, r, g, b)||
-|image.setRGBA( x, y, r, g, b, a)||
-|image.getRGB( x, y [,result])||
-|image.getRGBA( x, y [,result])||
+|image.setRGB( x, y, r, g, b)|Sets pixel color|
+|image.setRGBA( x, y, r, g, b, a)|Sets pixel color and opacity|
+|image.getRGB( x, y [,result])|Returns pixel color as an object with R, G and B components|
+|image.getRGBA( x, y [,result])|Returns pixel color as an object with R, G, B and A components|
 |image.setColor( color )|Sets the color for subsequent drawing operations.|
 |image.setAlpha( opacity )|Sets the opacity of subsequent drawing operations, in the range [0 .. 1]|
 |image.setBlending( blending )|Sets the blending mode for subsequent drawing operations|
