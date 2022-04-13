@@ -1,142 +1,49 @@
 # microStudio core API cheatsheet
- 
+
 ## screen
- 
-|member|description|
-|-|-|
-|**screen.width**|The current width of the screen in microStudio units|
-|**screen.height**|The current height of the screen in microStudio units|
-|**screen.clear**( [color] )|Clears the screen (fills it in black, or in the optional color argument passed)|
-|**screen.setColor**( color )|Sets the color for subsequent drawing operations.|
-|**screen.setAlpha**( opacity )|Sets the opacity of subsequent drawing operations, in the range [0 .. 1]|
-|**screen.setBlending**( blending )|Sets the blending mode for subsequent drawing operations|
-|**screen.setLinearGradient**( x1, y1, x2, y2, color1, color2 )|Sets a linear gradient for subsequent drawing operations|
-|**screen.setRadialGradient**( x, y, radius, color1, color2 )|Sets a radial gradient for subsequent drawing operations|
-|**screen.setFont**( font_name )|Sets the name of the font to use for subsequent text drawing operations|
-|**screen.setTranslation**( tx, ty )|Translates the screen coordinates|
-|**screen.setScale**( sx, sy )|Scales the screen coordinates|
-|**screen.setRotation**( rotation )|Rotates the screen coordinates|
-|**screen.setDrawAnchor**( x, y )|Sets the anchor (pivot) point for drawing elements. Range for x and y: [-1 .. 1]|
-|**screen.setDrawRotation**( rotation )|Sets a rotation angle for drawing elements, around their anchor point|
-|**screen.setDrawScale**( x, y )|Sets the drawing scale for elements, on their x-axis and y-axis|
-|**screen.fillRect**( x, y, width, height [,color] )|Draws a filled rectangle|
-|**screen.fillRoundRect**( x, y, width, height, roundness [,color] )|Draws a filled rounded rectangle|
-|**screen.fillRound**( x, y, width, height [,color] )|Draws a filled round shape (ellipse or circle depending on your arguments)|
-|**screen.drawRect**( x, y, width, height [,color] )|Draws a rectangle outline|
-|**screen.drawRoundRect**( x, y, width, height, roundness [,color] )|Draws a rounded rectangle outline|
-|**screen.drawRound**( x, y, width, height [,color] )|Draws a round shape outline (ellipse or circle depending on your arguments)|
-|**screen.drawSprite**()||
-|**screen.drawSpritePart**()||
-|**screen.drawMap**()||
-|**screen.drawText**()||
-|**screen.drawTextOutline**()||
-|**screen.textWidth**()||
-|**screen.setLineWidth**()||
-|**screen.setLineDash**()||
-|**screen.drawLine**()||
-|**screen.drawPolygon**()||
-|**screen.drawPolyline**()||
-|**screen.fillPolygon**()||
-|**screen.setCursorVisible**()||
-|**screen.loadFont**()||
-|**screen.isFontReady**()||
 
-## audio
+### Drawing
 
 |member|description|
 |-|-|
-|**audio.beep**()||
-|**audio.cancelBeeps**()||
-|**audio.playSound**( "mysound" )|Starts playing the sound "mysound" and returns a sound object (see below)|
-|**audio.playMusic**( "mymusic" )|Starts playing the music "mymusic" and returns a music object (see below)|
+|screen.width|The current width of the screen in microStudio units|
+|screen.height|The current height of the screen in microStudio units|
+|screen.clear( [color] )|Clears the screen (fills it in black, or in the optional color argument passed)|
+|screen.setColor( color )|Sets the color for subsequent drawing operations.|
+|screen.setAlpha( opacity )|Sets the opacity of subsequent drawing operations, in the range [0 .. 1]|
+|screen.setBlending( blending )|Sets the blending mode for subsequent drawing operations|
+|screen.setLinearGradient( x1, y1, x2, y2, color1, color2 )|Sets a linear gradient for subsequent drawing operations|
+|screen.setRadialGradient( x, y, radius, color1, color2 )|Sets a radial gradient for subsequent drawing operations|
+|screen.setFont( font_name )|Sets the name of the font to use for subsequent text drawing operations|
+|screen.setTranslation( tx, ty )|Translates the screen coordinates|
+|screen.setScale( sx, sy )|Scales the screen coordinates|
+|screen.setRotation( rotation )|Rotates the screen coordinates|
+|screen.setDrawAnchor( x, y )|Sets the anchor (pivot) point for drawing elements. Range for x and y: [-1 .. 1]|
+|screen.setDrawRotation( rotation )|Sets a rotation angle for drawing elements, around their anchor point|
+|screen.setDrawScale( x, y )|Sets the drawing scale for elements, on their x-axis and y-axis|
+|screen.fillRect( x, y, width, height [,color] )|Draws a filled rectangle|
+|screen.fillRoundRect( x, y, width, height, roundness [,color] )|Draws a filled rounded rectangle|
+|screen.fillRound( x, y, width, height [,color] )|Draws a filled round shape (ellipse or circle depending on your arguments)|
+|screen.drawRect( x, y, width, height [,color] )|Draws a rectangle outline|
+|screen.drawRoundRect( x, y, width, height, roundness [,color] )|Draws a rounded rectangle outline|
+|screen.drawRound( x, y, width, height [,color] )|Draws a round shape outline (ellipse or circle depending on your arguments)|
+|screen.drawSprite()||
+|screen.drawSpritePart()||
+|screen.drawMap()||
+|screen.drawText()||
+|screen.drawTextOutline()||
+|screen.textWidth()||
+|screen.setLineWidth()||
+|screen.setLineDash()||
+|screen.drawLine()||
+|screen.drawPolygon()||
+|screen.drawPolyline()||
+|screen.fillPolygon()||
+|screen.setCursorVisible()||
+|screen.loadFont()||
+|screen.isFontReady()||
 
-## sound
-
-|member|description|
-|-|-|
-|**sound.setVolume( volume )**||
-|**sound.setPitch( pitch )**||
-|**sound.setPan( pan )**||
-|**sound.stop()**||
-
-## music
-
-|member|description|
-|-|-|
-|**music.setVolume( volume )**||
-|**music.stop()**||
-|**music.play()**||
-|**music.getDuration()**||
-|**music.getPosition()**||
-|**music.setPosition( position )**||
-
-
-## keyboard
-
-|member|description|
-|-|-|
-|**keyboard.press**||
-|**keyboard.release**||
-
-## gamepad
-
-|member|description|
-|-|-|
-|**gamepad.press**||
-|**gamepad.release**||
-
-## asset_manager
- 
-|member|description|
-|-|-|
-|**asset_manager.loadFont**()||
-|**asset_manager.loadModel**()||
-|**asset_manager.loadJSON**()||
-|**asset_manager.loadText**()||
-|**asset_manager.loadCSV**()||
-
-## touch
- 
-|member|description|
-|-|-|
-
-## mouse
-
-|member|description|
-|-|-|
-|**mouse.x**||
-|**mouse.y**||
-|**mouse.pressed**||
-|**mouse.left**||
-|**mouse.middle**||
-|**mouse.right**||
-
-## system
-
-|member|description|
-|-|-|
-|**system.time**()|Returns the system time in milliseconds (time elapsed since January 1st 1970)|
-|**system.language**|Returns the language of the user|
-|**system.inputs**|Allows to check which input methods are available on the user's system|
-|**system.inputs.keyboard**|Returns 1 if the user's system has a keyboard|
-|**system.inputs.mouse**|Returns 1 if the user's system has a mouse pointer|
-|**system.inputs.touch**|Returns 1 if the user's system has a touch screen|
-|**system.inputs.gamepad**|Returns 1 if there is at least one plugged in, active gamepad|
-|**system.prompt**( text, callback)|Prompts the user to enter text and calls `callback( ok, text )`|
-|**system.say**( text )|Displays a message to the user, in a dialog box|
-|**system.pause**()|Pauses execution. Execution can be resumed with the "play" button in the microStudio interface|
-|**system.exit**()|Exits the program|
-|**system.preemptive**|Set to 1 by default, can be set to 0 to make the threading system non-preemptive|
-|**system.threads**|Holds a list of all the active threads (running or paused).|
-
-## storage
- 
-|member|description|
-|-|-|
-|**storage.set**()||
-|**storage.get**()||
-
-## Colors
+### Colors
 
 |format|description|
 |-|-|
@@ -146,7 +53,7 @@
 |"hsl(200,50%,50%)"||
 |"hsla(200,50%,50%,0.25)"||
 
-## Blending modes
+### Blending modes
 
 See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation
 
@@ -154,3 +61,205 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 |-|-|
 |"normal"||
 |"additive"||
+
+## Inputs / Control
+
+### keyboard
+
+|member|description|
+|-|-|
+|keyboard.press||
+|keyboard.release||
+
+### gamepad
+
+|member|description|
+|-|-|
+|gamepad.press||
+|gamepad.release||
+
+### touch
+
+|member|description|
+|-|-|
+
+### mouse
+
+|member|description|
+|-|-|
+|mouse.x||
+|mouse.y||
+|mouse.pressed||
+|mouse.left||
+|mouse.middle||
+|mouse.right||
+
+## asset_manager
+
+|member|description|
+|-|-|
+|asset_manager.loadFont()||
+|asset_manager.loadModel()||
+|asset_manager.loadJSON()||
+|asset_manager.loadText()||
+|asset_manager.loadCSV()||
+
+
+## Misc
+
+### system
+
+|member|description|
+|-|-|
+|system.time()|Returns the system time in milliseconds (time elapsed since January 1st 1970)|
+|system.language|Returns the language of the user|
+|system.inputs|Allows to check which input methods are available on the user's system|
+|system.inputs.keyboard|Returns 1 if the user's system has a keyboard|
+|system.inputs.mouse|Returns 1 if the user's system has a mouse pointer|
+|system.inputs.touch|Returns 1 if the user's system has a touch screen|
+|system.inputs.gamepad|Returns 1 if there is at least one plugged in, active gamepad|
+|system.prompt( text, callback)|Prompts the user to enter text and calls `callback( ok, text )`|
+|system.say( text )|Displays a message to the user, in a dialog box|
+|system.pause()|Pauses execution. Execution can be resumed with the "play" button in the microStudio interface|
+|system.exit()|Exits the program|
+|system.preemptive|Set to 1 by default, can be set to 0 to make the threading system non-preemptive|
+|system.threads|Holds a list of all the active threads (running or paused).|
+
+### storage
+
+|member|description|
+|-|-|
+|storage.set()||
+|storage.get()||
+
+## Images
+
+### Create Image
+
+|||
+|-|-|
+|image = new Image( width, height )||
+
+### Draw on image
+
+> Note: the coordinates system for drawing into an image differs a lot from drawing on screen. When drawing on an image, the default unit is one pixel ; the origin is set to the upper left corner of the image. The y-axis is oriented downwards.
+
+|member|description|
+|-|-|
+|image.width|Width of the image in pixels|
+|image.height|Height of the image in pixels|
+|image.clear( [color] )|Clears the image|
+|image.setRGB( x, y, r, g, b)||
+|image.setRGBA( x, y, r, g, b, a)||
+|image.getRGB( x, y [,result])||
+|image.getRGBA( x, y [,result])||
+|image.setColor( color )|Sets the color for subsequent drawing operations.|
+|image.setAlpha( opacity )|Sets the opacity of subsequent drawing operations, in the range [0 .. 1]|
+|image.setBlending( blending )|Sets the blending mode for subsequent drawing operations|
+|image.setLinearGradient( x1, y1, x2, y2, color1, color2 )|Sets a linear gradient for subsequent drawing operations|
+|image.setRadialGradient( x, y, radius, color1, color2 )|Sets a radial gradient for subsequent drawing operations|
+|image.setFont( font_name )|Sets the name of the font to use for subsequent text drawing operations|
+|image.setTranslation( tx, ty )|Translates the image coordinates|
+|image.setScale( sx, sy )|Scales the image coordinates|
+|image.setRotation( rotation )|Rotates the image coordinates|
+|image.setDrawAnchor( x, y )|Sets the anchor (pivot) point for drawing elements. Range for x and y: [-1 .. 1]|
+|image.setDrawRotation( rotation )|Sets a rotation angle for drawing elements, around their anchor point|
+|image.setDrawScale( x, y )|Sets the drawing scale for elements, on their x-axis and y-axis|
+|image.fillRect( x, y, width, height [,color] )|Draws a filled rectangle|
+|image.fillRoundRect( x, y, width, height, roundness [,color] )|Draws a filled rounded rectangle|
+|image.fillRound( x, y, width, height [,color] )|Draws a filled round shape (ellipse or circle depending on your arguments)|
+|image.drawRect( x, y, width, height [,color] )|Draws a rectangle outline|
+|image.drawRoundRect( x, y, width, height, roundness [,color] )|Draws a rounded rectangle outline|
+|image.drawRound( x, y, width, height [,color] )|Draws a round shape outline (ellipse or circle depending on your arguments)|
+|image.drawSprite( sprite, x, y, width, height )||
+|image.drawSpritePart( sprite, part_x, part_y, part_width, part_height, x, y, width, height)||
+|image.drawImage( img, x, y, width, height )||
+|image.drawImagePart( img, part_x, part_y, part_width, part_height, x, y, width, height)||
+|image.drawMap()||
+|image.drawText()||
+|image.drawTextOutline()||
+|image.textWidth()||
+|image.setLineWidth()||
+|image.setLineDash()||
+|image.drawLine()||
+|image.drawPolygon()||
+|image.drawPolyline()||
+|image.fillPolygon()||
+|image.setCursorVisible()||
+|image.loadFont()||
+|image.isFontReady()||
+
+
+### Save image
+
+|||
+|-|-|
+|system.file.save( image, name [,format [, quality ]])|Saves the image to the PC. Format can be set to "png" or "jpg" and quality (jpg only) in the range [0 .. 1]|
+
+
+## Sprites
+
+### Modify sprites
+
+|||
+|-|-|
+|sprite = sprites["icon"]|Default global object `sprites` retains all project sprites|
+|sprite.fps = 10|Change the animation speed in case of an animated sprite|
+|sprite.setFrame(0)|Sets the current animation frame|
+|image = sprite.frames[0]|Get the Image object of the first (or only) sprite frame|
+|sprite.frames.push(image)|Add a new frame to this sprite|
+
+## Sounds
+
+
+
+
+### Beeps
+
+|member|description|
+|-|-|
+|audio.beep()||
+|audio.cancelBeeps()||
+
+### Play sounds
+
+|member|description|
+|-|-|
+|sound = audio.playSound( "mysound" )|Starts playing the sound "mysound" and returns a controller object|
+
+#### Control sound playback
+
+|member|description|
+|-|-|
+|sound.setVolume( volume )||
+|sound.setPitch( pitch )||
+|sound.setPan( pan )||
+|sound.stop()||
+
+### Play music
+
+|member|description|
+|-|-|
+|music = audio.playMusic( "mymusic" )|Starts playing the music "mymusic" and returns a controller object|
+
+#### Control music playback
+
+|member|description|
+|-|-|
+|music.setVolume( volume )||
+|music.stop()||
+|music.play()||
+|music.getDuration()||
+|music.getPosition()||
+|music.setPosition( position )||
+
+
+### Create Sound
+
+|||
+|-|-|
+|sound = new Sound( channels, length, sampleRate )|Creates a sound object|
+|sound.write( channel, index, value )|Writes sample data|
+|sound.read( channel, index )|Reads sample data|
+|sound.play( [ volume, pitch, pan, loop ])||
+|system.file.save( sound, name )|Saves the sound to the user's PC|

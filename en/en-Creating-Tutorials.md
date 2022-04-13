@@ -1,4 +1,4 @@
-# Creating interactive tutorials for microStudio
+# Create tutorials for microStudio
 
 microStudio offers a few series of interactive [Tutorials](https://microstudio.dev/tutorials) to get you
 easily started. You can actually make similar tutorials of your own, to teach any specific use of microStudio
@@ -17,7 +17,7 @@ https://microstudio.dev/tutorial/microstudio/createtutorials/
 
 *it is actually the tutorial version of this article!*
 
-### Create your own tutorial
+## Create your own tutorial
 
 Your tutorial will have a set of steps. Each step has text content to be displayed to the user and  will also have the ability to highlight elements on the
 microStudio UI, to move and resize the tutorial window, to navigate automatically through microStudio
@@ -28,7 +28,7 @@ main sections and in the project tabs.
 You start by creating your tutorial as a microStudio project. While creating your project,
 open the Advanced settings and select "Tutorial" as Project Type.
 
-Your tutorial will be edited in the **Doc** tab of your project. The format you will use is 
+Your tutorial will be edited in the **Doc** tab of your project. The format you will use is
 simply markdown, with a few elements specific to tutorials. First create the main title
 of your Tutorial:
 
@@ -70,7 +70,7 @@ Just like regular microStudio projects, your tutorial updates automagically whil
 You can thus switch to the other tab and back anytime to see how your tutorial is improving.
 
 
-### Add more content
+## Add more content
 
 You may now add more text content to your steps. You can use markdown formatting to create titles, use emphasis,
 insert blocks of code, tables etc. Just remember that titles of level 1 (#) and 2 (##) are reserved
@@ -198,7 +198,7 @@ You can force navigation to a specific section of the microStudio UI:
 You can set your tutorial step to highlight some part of the microStudio user interface.
 You do that by using the command ```:highlight``` followed by a CSS selector for the HTML
 element you want to highlight. You can use the built-in inspector in your browser to find the proper
-selector for your chosen element. Most UI elements have a unique id, in which case the selector is 
+selector for your chosen element. Most UI elements have a unique id, in which case the selector is
 just # followed by the id.
 
 ##### example
@@ -230,4 +230,3 @@ show up on your user public page.
 There is a good source of examples in the built-in Tutorials section of microStudio. You can click on
 the file icon of each tutorial, to display the raw source code of the tutorial, from which you may copy and
 paste the parts you are interested in.
-
