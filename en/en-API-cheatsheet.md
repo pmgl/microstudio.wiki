@@ -4,7 +4,7 @@
 
 ### Drawing
 
-|member|description|
+|||
 |-|-|
 |screen.width|The current width of the screen in microStudio units|
 |screen.height|The current height of the screen in microStudio units|
@@ -55,12 +55,16 @@
 
 ### Blending modes
 
-See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation
+||||||
+|-|-|-|-|-|
+|"normal"|"additive"|"source-out"|"source-atop"|"destination-over"|
+|"destination-in"|"destination-out"|"destination-atop"|"lighter"|"copy"|
+|"xor"|"multiply"|"screen"|"overlay"|"darken"|
+|"lighten"|"color-dodge"|"color-burn"|"hard-light"|"soft-light"|
+|"difference"|"exclusion"|"hue"|"saturation"|"color"|
+|"luminosity"|"source-over"|"source-in"|
 
-|blending|description|
-|-|-|
-|"normal"||
-|"additive"||
+See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation
 
 ## Inputs / Control
 
@@ -73,10 +77,25 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 
 ### gamepad
 
-|member|description|
+||||
+|-|-|-|
+|gamepad.A|gamepad.B|gamepad.X|
+|gamepad.Y|gamepad.LB|gamepad.RB|
+|gamepad.VIEW|gamepad.MENU|gamepad.LS|
+|gamepad.RS|gamepad.DPAD_UP|gamepad.DPAD_DOWN|
+|gamepad.DPAD_LEFT|gamepad.DPAD_RIGHT|gamepad.LT|
+|gamepad.RT|gamepad.UP|gamepad.DOWN|
+|gamepad.LEFT|gamepad.RIGHT|gamepad.LEFT_STICK_UP|
+|gamepad.LEFT_STICK_DOWN|gamepad.LEFT_STICK_LEFT|gamepad.LEFT_STICK_RIGHT|
+|gamepad.RIGHT_STICK_UP|gamepad.RIGHT_STICK_DOWN|gamepad.RIGHT_STICK_LEFT|
+|gamepad.RIGHT_STICK_RIGHT|gamepad.LEFT_STICK_ANGLE|gamepad.LEFT_STICK_AMOUNT|
+|gamepad.RIGHT_STICK_ANGLE|gamepad.RIGHT_STICK_AMOUNT|
+
+|||
 |-|-|
-|gamepad.press||
-|gamepad.release||
+|gamepad.press.A (B, X, Y ...)|gamepad.release.A (B, X, Y ...)|
+|gamepad[0].A (B, X, Y ...)|gamepad[1].A (B, X, Y ...)|
+|gamepad[2].press.A (B, X, Y ...)|gamepad[3].release.A (B, X, Y ...)|
 
 ### touch
 
@@ -94,7 +113,10 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 |mouse.middle||
 |mouse.right||
 
-## asset_manager
+
+## Assets
+
+### asset_manager
 
 |member|description|
 |-|-|

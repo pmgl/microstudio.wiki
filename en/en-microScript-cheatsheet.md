@@ -96,13 +96,22 @@ A = String.fromCharCode(65)
 
 ## Lists
 
-```
-my_list = []
-my_list.push("cat")
-my_list.push("dog")
-
-animal = my_list[0]      // lists are zero-indexed
-```
+|||
+|-|-|
+|```list = []```|Empty list|
+|```list.length```|Length of the list|
+|```list.push( element )```|Adds the element to the end of the list|
+|```list += element```|Same|
+|```list.insert( element )```|Inserts an element at the beginning of the list|
+|```list.insertAt( element, index)```|Inserts an element at the given index in the list|
+|```list.indexOf( element )```|Returns the position of the element in the list else -1|
+|```list.contains( element )```|Returns 1 when ```element``` is in the list else 0|
+|```list.removeAt( index )```|Removes from the list the element at position ```index```|
+|```list.removeElement( element )```|Removes from the list ```element```, if it can be found in the list|
+|```list1.concat( list2 )```|Returns a new list obtained by appending list2 to list1|
+|```list1 += list2```|Same|
+|```list3 = list1 + list2```|```list3``` becomes the concatenation of list1 and list2|
+|```list.sortList( func )```|sorts the list using the comparison function passed|
 
 ## Objects
 
