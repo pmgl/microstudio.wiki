@@ -13,8 +13,8 @@ Or jump to: [Français](https://github.com/pmgl/microstudio/wiki/fr-Home) -
 > * [Programming](https://github.com/pmgl/microstudio/wiki/en-Programming)
 > * [API](https://github.com/pmgl/microstudio/wiki/en-API)
 > #### Quick reference
-> * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/en-microScript_cheatsheet)
-> * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en-API_cheatsheet)
+> * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/en-microScript-cheatsheet)
+> * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en-API-cheatsheet)
 
 ### Advanced graphics
 
