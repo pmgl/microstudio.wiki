@@ -32,7 +32,7 @@ Your tutorial will be edited in the **Doc** tab of your project. The format you 
 simply markdown, with a few elements specific to tutorials. First create the main title
 of your Tutorial:
 
-```
+```markdown
 # Title of my Tutorial
 ```
 
@@ -78,7 +78,7 @@ insert blocks of code, tables etc. Just remember that titles of level 1 (#) and 
 
 Let's add content into our Step 1:
 
-````
+````markdown
 ## Step 1
 
 ### Step 1 title
@@ -116,7 +116,7 @@ A command line starts with a colon ```:```
 
 
 ##### example
-```
+```markdown
 ## Step 2
 
 :position 40,40,30,30
@@ -134,7 +134,7 @@ commands will be explained below.
 You can set the position and size of the tutorial window with the ```:position``` command. This is especially useful when
 you think the tutorial window may be hiding a part of the UI that the user should be able to see.
 
-```
+```markdown
 ## This step requires some specific part of the UI to be visible
 
 :position 40,40,30,30
@@ -156,7 +156,7 @@ You can add a full-window overlay which will hide the microStudio UI and make it
 when you want to make sure the user will read your tutorial step, without being distracted or without touching the microStudio
 UI until the next step.
 
-```
+```markdown
 ## This step adds an overlay to hide microStudio UI
 
 :overlay
@@ -167,7 +167,7 @@ UI until the next step.
 
 You can force navigation to a specific section of the microStudio UI:
 
-```
+```markdown
 ## This step forces navigation to the Tutorials section of the microStudio site
 
 :navigate tutorials
@@ -203,7 +203,7 @@ just # followed by the id.
 
 ##### example
 
-```
+```markdown
 ## This step will highlight the Explore menu button, which HTML id is menu-explore
 
 :highlight #menu-explore
@@ -213,7 +213,7 @@ In case you just want the user to click the highlighted element, you can allow t
 window to jump automatically to the next step as soon as the user will click the element. You do that by
 adding the command line:
 
-```
+```markdown
 :auto
 ```
 
