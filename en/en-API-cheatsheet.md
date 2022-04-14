@@ -1,8 +1,8 @@
-# microStudio core API cheatsheet
+# API cheatsheet
 
-## screen
+## Drawing
 
-### Drawing
+### screen
 
 |||
 |-|-|
@@ -29,7 +29,10 @@
 |screen.drawRound( x, y, width, height [,color] )|Draws a round shape outline (ellipse or circle depending on your arguments)|
 |screen.drawSprite()||
 |screen.drawSpritePart()||
+|screen.drawImage()||
+|screen.drawImagePart()||
 |screen.drawMap()||
+|screen.setPixelated()||
 |screen.drawText()||
 |screen.drawTextOutline()||
 |screen.textWidth()||
@@ -43,7 +46,7 @@
 |screen.loadFont()||
 |screen.isFontReady()||
 
-### Colors
+### colors
 
 |format|description|
 |-|-|
@@ -53,7 +56,7 @@
 |"hsl(200,50%,50%)"||
 |"hsla(200,50%,50%,0.25)"||
 
-### Blending modes
+### blending modes
 
 ||||||
 |-|-|-|-|-|
@@ -160,11 +163,16 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 
 |||
 |-|-|
-|image = new Image( width, height )||
+|`image = new Image( width, height )`||
 
 ### Draw on image
 
 > Note: the default coordinates system for drawing into an image differs a lot from drawing on screen. When drawing on an image, the default unit is one pixel ; the origin is set to the upper left corner of the image. The y-axis is oriented downwards.
+>
+> If you wish to create an image preconfigured with the centered, y-axis up coordinate system, you can do so by adding `true` as third parameter to the Image constructor:
+> ```
+> image = new Image( width, height , true )
+> ```
 
 |member|description|
 |-|-|
@@ -198,6 +206,7 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 |image.drawImage( img, x, y, width, height )||
 |image.drawImagePart( img, part_x, part_y, part_width, part_height, x, y, width, height)||
 |image.drawMap()||
+|image.setPixelated( pixelated )||
 |image.drawText()||
 |image.drawTextOutline()||
 |image.textWidth()||
@@ -207,10 +216,6 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 |image.drawPolygon()||
 |image.drawPolyline()||
 |image.fillPolygon()||
-|image.setCursorVisible()||
-|image.loadFont()||
-|image.isFontReady()||
-
 
 ### Save image
 
@@ -221,35 +226,35 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 
 ## Sprites
 
-### Modify sprites
+### Create and modify
 
 |||
 |-|-|
 |sprite = sprites["icon"]|Default global object `sprites` retains all project sprites|
 |sprite.fps = 10|Change the animation speed in case of an animated sprite|
 |sprite.setFrame(0)|Sets the current animation frame|
-|image = sprite.frames[0]|Get the Image object of the first (or only) sprite frame|
-|sprite.frames.push(image)|Add a new frame to this sprite|
+|image = sprite.frames[0]|Get the `Image` object of the first (or only) sprite frame|
+|sprite.frames.push( image )|Add a new frame to this sprite|
 
 ## Sounds
 
 
 
 
-### Beeps
+### beeps
 
 |member|description|
 |-|-|
 |audio.beep()||
 |audio.cancelBeeps()||
 
-### Play sounds
+### play sounds
 
 |member|description|
 |-|-|
 |sound = audio.playSound( "mysound" )|Starts playing the sound "mysound" and returns a controller object|
 
-#### Control sound playback
+#### control sound playback
 
 |member|description|
 |-|-|
@@ -258,13 +263,13 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 |sound.setPan( pan )||
 |sound.stop()||
 
-### Play music
+### play music
 
 |member|description|
 |-|-|
 |music = audio.playMusic( "mymusic" )|Starts playing the music "mymusic" and returns a controller object|
 
-#### Control music playback
+#### control music playback
 
 |member|description|
 |-|-|
@@ -276,7 +281,7 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 |music.setPosition( position )||
 
 
-### Create Sound
+### create Sound
 
 |||
 |-|-|

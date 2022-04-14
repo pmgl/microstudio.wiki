@@ -1,26 +1,10 @@
 # microScript cheatsheet
 
->
-> **/!\ Work in progress!**
->
-
 This is a cheatsheet for microScript 2.0
 
-## Comments
-```javascript
-// this is a line comment
-x = 1 // this is a line end comment
+## Variables
 
-/* This is
-  a block
-  comment
-  */
-
-// below is an inline comment
-if /*true*/ false then doSomething() end
-```
-
-## Local Variables
+### local
 
 ```lua
 f = function()
@@ -31,15 +15,18 @@ f = function()
 end // visibility of the local variable stops here, when the "block" where it was created ends
 ```
 
-> Tip: use local variables for temporary values in functions
+> Tip:
+> * use local variables for temporary values in functions
+> * Avoid mixing local and global variables with the same name
 
-## Global Variables
+### global
 ```lua
 score = 0
 level = 1
 ```
 
-## Object Variables
+### object
+
 Variables, set during the course of an object method call, are made properties of the current object:
 ```lua
 player = object
@@ -66,35 +53,67 @@ end
 
 ## Numbers
 
+### formatting
+
 ```javascript
 a = 1
 b = 1.2
 c = -4.5e-5    // = -4.5*10^(-5)
 ```
 
-### Hexadecimal numbers
+### hexadecimal
 ```javascript
 h = 0x7FFF
 ```
 
-```javascript
-x += 1
-y -= 2
-z *= 3
-w /= 2
-t %= 10
-h &= 0xFF
-```
+### conversion
+
+|||
+|-|-|
+|```Number.parse( string )```|Parses a string and returns a number|
+|```Number.toString( number )```|Returns the string representation of a number|
+
+### operations
+
+|||||
+|-|-|-|-|
+|`a + b`|`a - b`|`a * b`|`a / b`|
+|`a ^ b`|a to the exponent of b|||
+|`a % b`|remainder|||
+|`a & b`|binary and|||
+|`a | b`|binary or|||
+|`a += b`|`a -= b`|`a *= b`|`a /= b`|
+|`a %= b`|`a &= b`|`a |= b`||
 
 ## Strings
 
-```
-first_letter = word.charAt(0)
-first_character_code = word.charCodeAt(0)
-A = String.fromCharCode(65)
-```
+### operations
+
+|||
+|-|-|
+|```string1 + string2```|Concatenates two strings|
+|```string.length```|Length of the string|
+|```string.substring( i1, i2)```|Returns a substring of the character string, starting at index i1 and ending at index i2|
+|```string.startsWith( s )```|Returns whether string starts exactly with ```s```|
+|```string.endsWith( s )```|Returns whether string ends exactly with ```s```|
+|```string.indexOf( s )```|Index of the first occurrence of ```s``` in ```string```, or -1|
+|```string.lastIndexOf(s)```|Index of the last occurrence of ```s``` in ```string```, or -1|
+|```string.replace(s1,s2)```|Returns a new string with ```s1``` replaced by ```s2```|
+|```string.toUpperCase()```|Returns the string converted to upper case|
+|```string.toLowerCase()```|Returns the string converted to lower case|
+|```string.split(s)```|Divides the string into a list of substrings, using the separator provided|
+|```string.charAt( position )```|Returns the character at the given position|
+|```string.charCodeAt( position )```|Returns the UTF-16 character code at given position|
+|```string.concat( str2 )```|Returns ```string + str2```|
+|```string.trim()```|Returns string with leading and trailing space characters removed (space, tabs, LF)|
+|```string.trimEnd()```|Returns string with trailing space characters removed (space, tabs, LF)|
+|```string.trimStart()```|Returns string with leading space characters removed (space, tabs, LF)|
+|||
+|```String.fromCharCode( code )```|Returns the character of the given code, as a string|
 
 ## Lists
+
+### operations
 
 |||
 |-|-|
@@ -115,21 +134,45 @@ A = String.fromCharCode(65)
 
 ## Objects
 
-### Accessing object properties
+### create
 
-### Object methods / apply
+```
+obj = object
+  x = 1
+  y = 2
+end
+```
 
-## Classes
+### properties
 
-* Definition
-* Inheritance
-* Constructor
-* Calling methods
+```
+obj.x = 2
+obj["y"] = obj.x + 3
+```
+### object methods
+
+```
+obj.incrementX = function() x += 1 end
+obj.incrementX()
+```
 
 ## Functions
 
+### definition
 
-### Default argument values
+```lua
+add = function( x, y )
+  return x+y
+end
+```
+
+### invocation
+
+```lua
+five = add( 2, 3 )
+```
+
+### default args
 
 ```lua
 display = function( text="placeholder text" )
@@ -140,19 +183,17 @@ display("My text")
 display()
 ```
 
-### Implicit returns
+### implicit returns
 
 ```lua
 square = function(x) x*x end
 ```
 
-### Invoke function
 
 ## Loops
 
-### For loops
+### for loop
 
-#### Number range
 ```lua
 for i=1 to 10
   print(i)
@@ -184,7 +225,7 @@ for prop in obj
 end
 ```
 
-### While loops
+### while loop
 
 ```
 count = 0
@@ -264,30 +305,70 @@ thread.resume()
 thread.stop()
 ```
 
-### List secondary threads
+### list secondary threads
 ```lua
 for t in system.threads
   t.pause()
 end
 ```
 
-### Predefined functions
+## Predefined
 
+### predefined functions
 
 ||||||
 |-|-|-|-|-|
-|round( x )|sin( x )|sind( x )|sqrt( x )|min( x, y )|
-|floor( x )|cos( x )|cosd( x )|log( x )|max( x, y )|
-|ceil( x )|tan( x )|tand( x )|exp( x )|
-|abs( x )|acos( x )|asind( x )|pow( x, y )|
-||asin( x )|acosd( x )|
-||atan( x )|atand( x )|
-||atan2( y, x )|atan2d( y, x )|
+|`round( x )`|`sin( x )`|`sind( x )`|`sqrt( x )`|`min( x, y )`|
+|`floor( x )`|`cos( x )`|`cosd( x )`|`log( x )`|`max( x, y )`|
+|`ceil( x )`|`tan( x )`|`tand( x )`|`exp( x )`|
+|`abs( x )`|`acos( x )`|`asind( x )`|`pow( x, y )`|
+||`asin( x )`|`acosd( x )`|
+||`atan( x )`|`atand( x )`|
+||`atan2( y, x )`|`atan2d( y, x )`|
 
-### Predefined constants
+### predefined constants
 
 |constant|value|
 |-|-|
 |`PI`|Number Pi|
 |`true`|Predefined to `1`|
 |`false`|Predefined to `0`|
+
+## Classes
+
+### definition
+
+```
+class MyClass extends MyParentClass
+  constructor = function( x, y, size )
+    super( x, y )
+    this.size = size
+  end
+
+  getSize = function()
+    return size
+  end
+end
+```
+
+### use
+
+```
+my_object = new MyClass( 10, 12, 20 )
+print( my_object.getSize() )
+```
+
+
+## Comments
+```javascript
+// this is a line comment
+x = 1 // this is a line end comment
+
+/* This is
+  a block
+  comment
+  */
+
+// below is an inline comment
+if /*true*/ false then doSomething() end
+```

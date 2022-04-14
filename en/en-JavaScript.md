@@ -26,3 +26,7 @@ draw = function() {
   screen.drawSprite("icon",x,y,50)
 }
 ```
+
+## Note about microStudio Image
+
+In JavaScript, the global variable for a microStudio image, `Image`, conflicts with the name of the HTML Image element. For this reason, when working in JavaScript, this variable is renamed `msImage`. You can thus create a microStudio Image object with `image = new msImage( width, height )`.
