@@ -81,9 +81,9 @@ h = 0x7FFF
 |`a ^ b`|a to the exponent of b|||
 |`a % b`|remainder|||
 |`a & b`|binary and|||
-|`a | b`|binary or|||
+|`a \| b`|binary or|||
 |`a += b`|`a -= b`|`a *= b`|`a /= b`|
-|`a %= b`|`a &= b`|`a |= b`||
+|`a %= b`|`a &= b`|`a \|= b`||
 
 ## Strings
 
