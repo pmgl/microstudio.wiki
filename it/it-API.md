@@ -392,7 +392,7 @@ Gli input da tastiera possono essere testati usando l'oggetto ```keyboard```.
 
 ##### esempio
 ```
-if keyboard.A allora
+if keyboard.A then
   // il tasto A è attualmente premuto
 end
 ```
