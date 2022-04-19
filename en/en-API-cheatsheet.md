@@ -27,28 +27,28 @@
 |screen.drawRect( x, y, width, height [,color] )|Draws a rectangle outline|
 |screen.drawRoundRect( x, y, width, height, roundness [,color] )|Draws a rounded rectangle outline|
 |screen.drawRound( x, y, width, height [,color] )|Draws a round shape outline (ellipse or circle depending on your arguments)|
-|screen.drawSprite()||
-|screen.drawSpritePart()||
-|screen.drawImage()||
-|screen.drawImagePart()||
-|screen.drawMap()||
-|screen.setPixelated()||
-|screen.drawText()||
-|screen.drawTextOutline()||
-|screen.textWidth()||
-|screen.setLineWidth()||
-|screen.setLineDash()||
-|screen.drawLine()||
-|screen.drawPolygon()||
-|screen.drawPolyline()||
-|screen.fillPolygon()||
-|screen.setCursorVisible()||
-|screen.loadFont()||
-|screen.isFontReady()||
+|screen.drawSprite( name, x, y, width [,height] )|Draws a sprite at given coordinates|
+|screen.drawSpritePart( name, px, py, pw, ph, x, y, width [,height] )|Draws an area of this sprite at given coordinates|
+|screen.drawImage( image, x, y, width [,height] )|Draws an image at given coordinates|
+|screen.drawImagePart( image, px, py, pw, ph, x, y, width [,height] )|Draws an area of the image at given coordinates|
+|screen.drawMap( name, x, y, width [,height] )|Draws a map at given coordinates|
+|screen.setPixelated( pixelated )|Sets how sprites or images must be rendered: pixelated or smoothed|
+|screen.drawText( text, x, y, size [,color] )|Draws text at given coordinates with given size|
+|screen.drawTextOutline( text, x, y, size [,color] )|Draws text outline at given coordinates with given size|
+|screen.textWidth( text, size )|Returns the width of the given text when drawn at given size|
+|screen.setLineWidth( width )|Sets the width of lines for subsequent drawing operations|
+|screen.setLineDash( [2,4] )|Sets the line style, as an array of lines and gaps|
+|screen.drawLine( x1, y1, x2, y2 )|Draws a line|
+|screen.drawPolygon( x1, y1, x2, y2, x3, y3 ... [,color])|The coordinates can also be passed as an array|
+|screen.drawPolyline( x1, y1, x2, y2, x3, y3 ... [,color])|The coordinates can also be passed as an array|
+|screen.fillPolygon( x1, y1, x2, y2, x3, y3 ... [,color])|The coordinates can also be passed as an array|
+|screen.setCursorVisible( visible )|Sets whether the mouse cursor should be visible|
+|screen.loadFont( fontname )|Initiates the loading of a font|
+|screen.isFontReady( fontname )|Checks whether the font is ready to use|
 
 ### colors
 
-|format|description|
+|||
 |-|-|
 |"rgb(128,160,196)"||
 |"rgba(128,160,196,0.5)"||
@@ -73,10 +73,12 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 
 ### keyboard
 
-|member|description|
-|-|-|
-|keyboard.press||
-|keyboard.release||
+|||||
+|-|-|-|-|
+
+|keyboard.A|keyboard.B|keyboard.UP|keyboard.SPACE|
+|keyboard.press.A|keyboard.press.B|keyboard.press.UP|keyboard.press.SPACE|
+|keyboard.release.A|keyboard.release.B|keyboard.release.UP|keyboard.release.SPACE|
 
 ### gamepad
 
@@ -102,8 +104,14 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 
 ### touch
 
-|member|description|
+|||
 |-|-|
+|touch.touching||
+|touch.press||
+|touch.release||
+|touch.x||
+|touch.y||
+|touch.touches|list of all current active touches|
 
 ### mouse
 
@@ -121,13 +129,21 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 
 ### asset_manager
 
-|member|description|
+loadFont: (font) => @loadFont font
+loadModel: (path,scene,callback) => @loadModel path,scene,callback
+loadImage: (path,callback) => @loadImage path,callback
+loadJSON: (path,callback) => @loadJSON path,callback
+loadText: (path,callback) => @loadText path,callback
+loadCSV: (path,callback) => @loadCSV path,callback
+
+|||
 |-|-|
-|asset_manager.loadFont()||
-|asset_manager.loadModel()||
-|asset_manager.loadJSON()||
-|asset_manager.loadText()||
-|asset_manager.loadCSV()||
+|asset_manager.loadFont( path )|Initiates loading of the font asset|
+|asset_manager.loadImage( path, callback )|Loads image, returns a loader object and calls callback when ready|
+|asset_manager.loadModel( path, scene, callback )|Loads 3D model, returns a loader object and calls callback when ready|
+|asset_manager.loadJSON( path, callback )|Loads JSON as microScript object, returns a loader object and calls callback when ready|
+|asset_manager.loadText( path, callback )|Loads TXT as microScript string, returns a loader object and calls callback when ready|
+|asset_manager.loadCSV( path, callback )|Loads CSV as microScript string, returns a loader object and calls callback when ready|
 
 
 ## Misc
@@ -152,10 +168,10 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 
 ### storage
 
-|member|description|
+|||
 |-|-|
-|storage.set()||
-|storage.get()||
+|storage.set( name, value )||
+|storage.get( name, value )||
 
 ## Images
 
@@ -201,21 +217,21 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 |image.drawRect( x, y, width, height [,color] )|Draws a rectangle outline|
 |image.drawRoundRect( x, y, width, height, roundness [,color] )|Draws a rounded rectangle outline|
 |image.drawRound( x, y, width, height [,color] )|Draws a round shape outline (ellipse or circle depending on your arguments)|
-|image.drawSprite( sprite, x, y, width, height )||
-|image.drawSpritePart( sprite, part_x, part_y, part_width, part_height, x, y, width, height)||
-|image.drawImage( img, x, y, width, height )||
-|image.drawImagePart( img, part_x, part_y, part_width, part_height, x, y, width, height)||
-|image.drawMap()||
-|image.setPixelated( pixelated )||
-|image.drawText()||
-|image.drawTextOutline()||
-|image.textWidth()||
-|image.setLineWidth()||
-|image.setLineDash()||
-|image.drawLine()||
-|image.drawPolygon()||
-|image.drawPolyline()||
-|image.fillPolygon()||
+|image.drawSprite( name, x, y, width [,height] )|Draws a sprite at given coordinates|
+|image.drawSpritePart( name, px, py, pw, ph, x, y, width [,height] )|Draws an area of this sprite at given coordinates|
+|image.drawImage( image, x, y, width [,height] )|Draws an image at given coordinates|
+|image.drawImagePart( image, px, py, pw, ph, x, y, width [,height] )|Draws an area of the image at given coordinates|
+|image.drawMap( name, x, y, width [,height] )|Draws a map at given coordinates|
+|image.setPixelated( pixelated )|Sets how sprites or images must be rendered: pixelated or smoothed|
+|image.drawText( text, x, y, size [,color] )|Draws text at given coordinates with given size|
+|image.drawTextOutline( text, x, y, size [,color] )|Draws text outline at given coordinates with given size|
+|image.textWidth( text, size )|Returns the width of the given text when drawn at given size|
+|image.setLineWidth( width )|Sets the width of lines for subsequent drawing operations|
+|image.setLineDash( [2,4] )|Sets the line style, as an array of lines and gaps|
+|image.drawLine( x1, y1, x2, y2 )|Draws a line|
+|image.drawPolygon( x1, y1, x2, y2, x3, y3 ... [,color])|The coordinates can also be passed as an array|
+|image.drawPolyline( x1, y1, x2, y2, x3, y3 ... [,color])|The coordinates can also be passed as an array|
+|image.fillPolygon( x1, y1, x2, y2, x3, y3 ... [,color])|The coordinates can also be passed as an array|
 
 ### Save image
 
@@ -243,20 +259,20 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 
 ### beeps
 
-|member|description|
+|||
 |-|-|
-|audio.beep()||
+|audio.beep( string )||
 |audio.cancelBeeps()||
 
 ### play sounds
 
-|member|description|
+|||
 |-|-|
 |sound = audio.playSound( "mysound" )|Starts playing the sound "mysound" and returns a controller object|
 
 #### control sound playback
 
-|member|description|
+|||
 |-|-|
 |sound.setVolume( volume )||
 |sound.setPitch( pitch )||
@@ -265,20 +281,20 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 
 ### play music
 
-|member|description|
+|||
 |-|-|
 |music = audio.playMusic( "mymusic" )|Starts playing the music "mymusic" and returns a controller object|
 
 #### control music playback
 
-|member|description|
+|||
 |-|-|
 |music.setVolume( volume )||
 |music.stop()||
 |music.play()||
-|music.getDuration()||
-|music.getPosition()||
-|music.setPosition( position )||
+|music.getDuration()|in seconds|
+|music.getPosition()|in seconds|
+|music.setPosition( position )|in seconds|
 
 
 ### create Sound
