@@ -75,7 +75,6 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 
 |||||
 |-|-|-|-|
-
 |keyboard.A|keyboard.B|keyboard.UP|keyboard.SPACE|
 |keyboard.press.A|keyboard.press.B|keyboard.press.UP|keyboard.press.SPACE|
 |keyboard.release.A|keyboard.release.B|keyboard.release.UP|keyboard.release.SPACE|
@@ -128,13 +127,6 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 ## Assets
 
 ### asset_manager
-
-loadFont: (font) => @loadFont font
-loadModel: (path,scene,callback) => @loadModel path,scene,callback
-loadImage: (path,callback) => @loadImage path,callback
-loadJSON: (path,callback) => @loadJSON path,callback
-loadText: (path,callback) => @loadText path,callback
-loadCSV: (path,callback) => @loadCSV path,callback
 
 |||
 |-|-|
