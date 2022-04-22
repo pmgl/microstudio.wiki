@@ -114,14 +114,17 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 
 ### mouse
 
-|member|description|
+|||
 |-|-|
-|mouse.x||
-|mouse.y||
-|mouse.pressed||
-|mouse.left||
-|mouse.middle||
-|mouse.right||
+|mouse.x|current mouse pointer position x|
+|mouse.y|current mouse pointer position y|
+|mouse.pressed|1 if any mouse button is pressed, else 0|
+|mouse.left|1 if left mouse button is pressed, else 0|
+|mouse.middle|1 if middle mouse button is pressed, else 0|
+|mouse.right|1 if right mouse button is pressed, else 0|
+|mouse.wheel|value can be 1 (up), -1 (down) or 0|
+|mouse.press|1 if any mouse button was just first pressed|
+|mouse.release|1 when the last active mouse button was just released|
 
 
 ## Assets
