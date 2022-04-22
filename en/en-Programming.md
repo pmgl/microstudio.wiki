@@ -338,7 +338,7 @@ The random object is used to generate pseudo-random numbers. It is possible to i
 
 |Description|Description|
 |-|-|
-|```random.next()```|Removes a new random number between 0 and 1|
+|```random.next()```|Return a new random number between 0 and 1|
 |```random.nextInt(a)```|Returns a new integer random number between 0 and a-1|
 |```random.seed(a)```|reset the random number sequence using the value a ; if you use the same initialization value twice, you will get the same random number sequence. If a == 0, the random number generator is initialized... randomly and therefore not reproducible|
 
