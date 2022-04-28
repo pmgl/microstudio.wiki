@@ -278,15 +278,23 @@ r.next()
 
 
 ## Schedule
+
+### after
 ```lua
 after 5 seconds do
   backToMainMenu()
 end
+```
 
+### every
+```lua
 every 200 milliseconds do
   score += 100
 end
+```
 
+### do
+```lua
 do     // the code enclosed will be executed in a new separate thread
   for i=1 to 100000000
     doHeavyWork(i)
@@ -294,7 +302,20 @@ do     // the code enclosed will be executed in a new separate thread
 end
 ```
 
+### sleep
+
+```lua
+sleep 1 second
+
+sleep 200 milliseconds
+
+sleep 200 // if unspecified, it is milliseconds by default
+```
+
 ## Threads
+
+`after`, `every` and `do` all return a thread value:
+
 ```lua
 thread = every 1000 do print(counter += 1) end
 
