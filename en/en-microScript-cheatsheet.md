@@ -51,6 +51,25 @@ end
 > end
 > ```
 
+### checking type
+
+```
+myvar.type
+
+myobject.some_property.type
+```
+
+#### values
+
+|||
+|-|-|
+|`myvar.type == 0`|`myvar` is not defined|
+|`myvar.type == "number"`|`myvar` is a number|
+|`myvar.type == "string"`|`myvar` is a string|
+|`myvar.type == "function"`|`myvar` is a function|
+|`myvar.type == "list"`|`myvar` is a list|
+|`myvar.type == "object"`|`myvar` is an object|
+
 ## Numbers
 
 ### formatting
