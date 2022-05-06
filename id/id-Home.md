@@ -1,4 +1,4 @@
-Welcome to the microStudio documentation! This documentation is fully accessible in the Documentation tab when using microStudio.
+Selamat datang di dokumentasi microstudio!. Dokumentasi ini dapat diakses secara lengkap di tab dokumentasi saat menggungkan microstudio
 
 # Documentation summary
 
