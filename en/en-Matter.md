@@ -73,6 +73,21 @@ draw = function()
 end
 ```
 
+## Bodies
+The Matter.Bodies module contains factory methods for creating rigid body models with commonly used body configurations (such as rectangles, circles and other polygons).
+
+### Creating a circle body
+##### Matter.Bodies.circle(x, y, radius, [options])
+This methods creates a new rigidbody with circle as its shape, centered around the `x` and `y` coordinates.
+The `radius` parameter determine how big the circle is
+and `[options] is a javascript object which can contain angle, angularSpeed, isStatic, and many more
+
+Example:
+```
+baloon = Matter.Bodies.circle(0, 0, 5, object isStatic = true end)
+```
+
+
 ## Documentation
 
 ### Official documentation
