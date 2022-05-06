@@ -1,23 +1,23 @@
-**microStudio** is an integrated video game development environment.
-It includes all the tools you need to create your first video game!
-**microStudio** offers all the following possibilities:
+**microStudio** merupakan sebuah alat pemrograman game yang terintegrasi.
+didalamnya terdapat seluruh fitur yang kamu butuhkan untuk membuat game pertamamu!
 
-* a sprite editor (images, in pixel art)
-* a map editor (i.e. maps or levels)
-* a code editor to program in microScript, a simple yet powerful language
-* 100% online operation allowing you to test your game instantly at any time during its development
-* the possibility to easily install the game, finished or in progress, on smartphones and tablets
-* the ability to work with several people on the same project with instant synchronization
-* Community sharing features that allow you to explore others' projects, learn and reuse anything you want for your own project.
+**microStudio** menawarkan berbagai macam fitur seperti:
 
-# Quick start
+* editor gambar(sprite) (dalam pixel art)
+* editor map (map atau level)
+* editor kode untuk melakukan pemrograman dalam bahasa microscript, Sebuah bahasa yang simpel yang mumpuni
+* Operasi dilakukan 100% secara offline sehingga memudahkan anda melakukan testing pada game pada tahap apapun dalam pembuatan game
+* Memudahkan anda dalam memasang game yang telah jadi / masih dalam pembuatan pada smartphone dan tablet
+* Memudahkan anda dalam bekerja dengan beberapa orang lain pada proyek yang sama dengan sinkronisasi instan
+* Fitur berbagi antar komunitas yang memudahkan anda dalam menjelajahi proyek orang lain untuk belajar sehingga dapat digunakan dalam proyek anda sendiri
 
-You can start by exploring projects made by other users, in the *Explore* section.
+# Mulai membuat game
 
-You can start creating as a guest, or you can directly set up an account. Choose a nickname (avoid using
-your real name), enter your email address (necessary in case you forget your password) and let's go!
+Anda bisa memulai dengan menjelajahi proyek pengguna lain pada bagian *Explore*
 
-## First project
+Anda juga bisa membuat game sebagai tamu, atau dapat langsung membuat akun. Buat sebuah nickname (usahakan untuk tidak menggunakan nama asli kalian), masukkan alamat email (dibutuhkan jika anda kehilangan kata sandi) dan mari mulai!
+
+## Proyek pertama
 
 You can either create a new empty project in the Create section, or choose an existing project in the Explorer section and click on the "Clone" button to create your own copy and start customizing it.
 
