@@ -26,6 +26,9 @@ You can create a Matter engine with this line:
 engine = Matter.Engine.create()
 ```
 To get the engine's default gravity to be downwards, set
+```
+engine.world.gravity.y = -1
+```
 
 ### Adding shapes
 
