@@ -80,7 +80,7 @@ The Matter.Bodies module contains factory methods for creating rigid body models
 ##### Matter.Bodies.circle(x, y, radius, [options])
 This methods creates a new rigidbody with circle as its shape, centered around the `x` and `y` coordinates.
 The `radius` parameter determine how big the circle is
-and `[options] is a javascript object which can contain angle, angularSpeed, isStatic, and many more
+and `[options]` is a javascript object which can contain angle, angularSpeed, isStatic, and many more
 
 Example:
 ```
