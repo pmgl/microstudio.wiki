@@ -104,7 +104,7 @@ The `radius` also determine how big the polygon is going to be
 
 Example:
 ```
-ground = Matter.Bodies.polygon(0, 0, 3, 5)
+spike = Matter.Bodies.polygon(0, 0, 3, 5)
 ```
 This will create an equilateral triangle (a 3-sided regular polygon) body with the radius of 5
 
