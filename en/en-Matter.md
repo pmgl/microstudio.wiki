@@ -87,6 +87,26 @@ Example:
 baloon = Matter.Bodies.circle(0, 0, 5, object isStatic = true end)
 ```
 
+### Creating a rectangle body
+##### Matter.Bodies.rectangle(x, y, width, height, [options])
+This methods creates a new rigidbody with rectangle as its shape, centered around the `x` and `y` coordinates.
+The `width` and `height` parameters determine how wide or tall the rectangle is
+
+Example:
+```
+ground = Matter.Bodies.rectangle(0, -90, 200, 10, object isStatic=true end)
+```
+
+### Creating a regular polygon body
+##### Matter.Bodies.rectangle(x, y, sides, radius, [options])
+This methods creates a new rigidbody with any regular polygon with the given number of sides as its shape, centered around the `x` and `y` coordinates.
+The `radius` also determine how big the polygon is going to be
+
+Example:
+```
+ground = Matter.Bodies.polygon(0, 0, 3, 5)
+```
+This will create an equilateral triangle (a 3-sided regular polygon) body with the radius of 5
 
 ## Documentation
 
