@@ -19,7 +19,7 @@ Selamat datang di dokumentasi microstudio!. Dokumentasi ini dapat diakses secara
 * [micro 2D](https://github.com/pmgl/microstudio/wiki/id-M2D)
 * [micro 3D](https://github.com/pmgl/microstudio/wiki/id-M3D)
 
-### library tambahan
+### Library tambahan
 
 * [Matter.js](https://github.com/pmgl/microstudio/wiki/id-Matter)
 * [Cannon.js](https://github.com/pmgl/microstudio/wiki/id-Cannon)
