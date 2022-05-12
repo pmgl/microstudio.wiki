@@ -247,16 +247,32 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 |image = sprite.frames[0]|Get the `Image` object of the first (or only) sprite frame|
 |sprite.frames.push( image )|Add a new frame to this sprite|
 
+
+## Maps
+
+### Create Map
+
+|||
+|-|-|
+|map = new Map( width_in_tiles, height_in_tiles, tile_pixel_width, tile_pixel_height )||
+
+### Map functions
+
+|||
+|-|-|
+|map.get( x, y )||
+|map.set( x, y , "sprite" )||
+|map.set( x, y , "tilemap:4,6" )||
+
+
 ## Sounds
-
-
-
 
 ### beeps
 
 |||
 |-|-|
-|audio.beep( string )||
+|audio.beep( "C4 E G C5 E G" )||
+|audio.beep( "volume 50 span 50 tempo 240 loop 4 C4 E G C5 E G end" )||
 |audio.cancelBeeps()||
 
 ### play sounds
@@ -300,4 +316,57 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 |sound.write( channel, index, value )|Writes sample data|
 |sound.read( channel, index )|Reads sample data|
 |sound.play( [ volume, pitch, pan, loop ])||
-|system.file.save( sound, name )|Saves the sound to the user's PC|
+
+
+## File API
+
+### save file
+
+|||
+|-|-|
+|system.file.save( obj, name )|saves your object as a json file|
+|system.file.save( image, name )||
+|system.file.save( sound, name )||
+
+
+## Project access API
+
+The project access API is only available when the project is running within the microStudio editor.
+You can check the availability with `if system.project then ...`
+
+### list project files
+
+|||
+|-|-|
+|system.project.listFiles( "source", function( list, error) print(list) end )||
+|system.project.listFiles( "sprites/folder1", function( list, error) print(list) end )||
+|system.project.listFiles( "maps", function( list, error) print(list) end )||
+|system.project.listFiles( "sounds", function( list, error) print(list) end )||
+|system.project.listFiles( "music", function( list, error) print(list) end )||
+|system.project.listFiles( "assets", function( list, error) print(list) end )||
+
+### read project files
+
+|||
+|-|-|
+|system.project.readFile( "source/main", function(result, error) print(result) end )||
+|system.project.readFile( "sprites/icon", function( sprite, error) screen.drawSprite(sprite,0,0,50) end )||
+|system.project.readFile( "maps/folder/map1", function( map, error) screen.drawMap(map,0,0,320,200) end )||
+|system.project.readFile( "sounds/fx/blast", function(sound, error) sound.play() end )||
+|system.project.readFile( "music/song", function(sound, error) sound.play() end )||
+|system.project.readFile( "assets/textfile", function(text, error) print(text) end )||
+|system.project.readFile( "assets/image_file", function( image, error) screen.drawImage(image,0,0,200) end )||
+|system.project.readFile( "assets/json_file", function( obj, error) print(obj.x) end )||
+
+### write project files
+
+|||
+|-|-|
+|system.project.writeFile( "source/generated/src1", string, 0, function(result, error) print(result) end )||
+|system.project.writeFile( "sprites/generated/sprite1", sprite, 0, function(result, error) print(result) end )||
+|system.project.writeFile( "sprites/generated/map1", map, 0, function(result, error) print(result) end )||
+|system.project.writeFile( "sounds/generated/sound1", sound, 0, function(result, error) print(result) end )||
+|system.project.writeFile( "music/generated/music1", sound, 0, function(result, error) print(result) end )||
+|system.project.writeFile( "assets/generated/textfile", string, object ext = "txt" end, function(result, error) print(result) end )||
+|system.project.writeFile( "assets/generated/jsonfile", obj, object ext = "json" end, function(result, error) print(result) end )||
+|system.project.writeFile( "assets/generated/imagefile", image, object ext = "jpg" end, function(result, error) print(result) end )||
