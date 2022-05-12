@@ -108,6 +108,24 @@ spike = Matter.Bodies.polygon(0, 0, 3, 5)
 ```
 This will create an equilateral triangle (a 3-sided regular polygon) body with the radius of 5
 
+## Body
+The `Matter.Body` module contains methods for creating and manipulating body models. A `Matter.Body` is a rigid body that can be simulated by a `Matter.Engine`. This is diffrent from `Matter.Bodies` (used for creating primitive objects such as circle, rectangle, and other polygons).
+
+### Creating a new body
+##### Matter.Body.create([options])
+Creates a new rigid body model. The options parameter is an object that specifies any properties you wish to override the defaults. All properties have default values, and many are pre-calculated automatically based on other properties. Vertices must be specified in clockwise order. See the properties section below for detailed information on what you can pass via the options object.
+
+### Applying force to a body
+##### Matter.Body.applyForce(body, position, force)
+Applies a force to a body from a given world-space position, including resulting torque. 
+The parameter `body` is passed to specifies which body will be affected by the force, the parameter `position` will determine the torque along with `force` to determine how much force are being applied to the given body
+
+### Rotating a body
+##### Matter.Body.rotate(body, rotation, [point])
+Rotate the given `body` along the `point` (optional) parameter based on the `rotation` given. This will not change the angular velocity, position, or force applied to the body
+
+
+
 ## Documentation
 
 ### Official documentation
