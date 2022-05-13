@@ -370,3 +370,9 @@ You can check the availability with `if system.project then ...`
 |system.project.writeFile( "assets/generated/textfile", string, object ext = "txt" end, function(result, error) print(result) end )||
 |system.project.writeFile( "assets/generated/jsonfile", obj, object ext = "json" end, function(result, error) print(result) end )||
 |system.project.writeFile( "assets/generated/imagefile", image, object ext = "jpg" end, function(result, error) print(result) end )||
+
+### delete project file
+
+|||
+|-|-|
+|system.project.deleteFile( "sprites/sprite1", function(result, error) print(result) end )||
