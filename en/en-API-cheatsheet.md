@@ -320,6 +320,47 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 
 ## File API
 
+### load file
+
+
+#### with callback
+
+```
+system.file.load( ["png","jpg"] , function( file_list )
+    for file in file_list
+      print(file.content)
+    end
+  end)
+```
+
+#### without callback
+
+```
+system.file.load( ["png","jpg"] )
+
+(...)
+
+update = function()
+  if system.file.loaded then
+    for file in system.file.loaded
+      print( file.content )
+    end
+  end
+end
+```
+
+### file dropped
+
+```
+update = function()
+  if system.file.dropped then
+    for file in system.file.dropped
+      print( file.content )
+    end
+  end
+end
+```
+
 ### save file
 
 |||
