@@ -62,7 +62,7 @@ Vector3 = class
     this.y = y
     this.z = z
   end
-  
+
   "+" = function(a,b)
     new Vector3( a.x+b.x, a.y+b.y, a.z+b.z )
   end
@@ -109,3 +109,36 @@ Use:
 ## Manipulating classes / prototypes
 
 
+## Embedding JavaScript
+You can now embed JavaScript code in your microScript code. This allows you to add features to your app that may not be provided by the microStudio core APIs.
+
+> Note: you cannot call microScript functions or instanciate microScript classes from your JavaScript code.
+> You **can** call JavaScript functions or instantiate JavaScript classes from your microScript code.
+
+> Note: JavaScript is currently supported on all existing target platforms for your microStudio app, because all rely on some HTML5 engine. In the future, more export
+targets may be added, for which the support of JavaScript may not be included.
+
+You have two ways to execute JavaScript code:
+
+### embed a snippet
+You can run JavaScript code by calling `system.javascript( javascript_code )`
+Example:
+```
+  system.javascript("""
+    this.setFullscreen = function() { document.body.requestFullscreen() } ;
+  """)
+```
+Your JavaScript code is executed with `this` set to the microScript `global` context. Thus by
+setting `this.setFullscreen = ...`, you are creating a global function which you can subsequently
+call from your microScript code.
+
+### create a javascript file
+You can create a whole JavaScript file, simply by starting your file with `// javascript` followed by a newline.
+
+Example:
+
+```
+// javascript
+
+this.setFullscreen = function() { document.body.requestFullscreen() } ;
+```

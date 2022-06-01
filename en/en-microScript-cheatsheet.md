@@ -106,6 +106,23 @@ h = 0x7FFF
 
 ## Strings
 
+### delimiters
+|||
+|-|-|
+|```"double-quote delimited string"```||
+|```'simple-quote delimited string'```||
+|```"""triple double-quote delimited string"""```||
+
+### escaping
+|||
+|-|-|
+|```"\""```|double quote|
+|```"\n"```|line feed|
+|```"\\"```|backslash|
+|```"double-quote: "" "```|a pair of double-quotes is parsed as a single double-quote|
+
+
+
 ### operations
 
 |||
