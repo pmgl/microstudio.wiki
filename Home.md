@@ -42,4 +42,5 @@ microStudio documentation in other languages: [Français](https://github.com/pmg
 * [Advanced microScript programming](https://github.com/pmgl/microstudio/wiki/en-Advanced-microScript)
 * [Extending your exported game](https://github.com/pmgl/microstudio/wiki/en-Extending-Exported-Game)
 * [Creating Tutorials](https://github.com/pmgl/microstudio/wiki/en-Creating-Tutorials)
+* [Creating Libraries](https://github.com/pmgl/microstudio/wiki/en-Creating-Libraries)
 * [Creating Plug-ins](https://github.com/pmgl/microstudio/wiki/en-Creating-Plugins)
