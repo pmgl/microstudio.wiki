@@ -142,3 +142,11 @@ Example:
 
 this.setFullscreen = function() { document.body.requestFullscreen() } ;
 ```
+
+The microScript global context is also provided as a variable named `global`. You can thus write:
+
+```
+// javascript
+
+global.setFullscreen = function() { document.body.requestFullscreen() } ;
+```
