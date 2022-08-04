@@ -6,6 +6,8 @@ You can choose to use the Python programming language for any of your projects. 
 
 Your Python microStudio project can be exported to any target (HTML5, Windows, Mac, Linux, Android...). You can also use any of the rendering APIs for 2D or 3D, as well as any of the proposed optional libs.
 
+Python support in microStudio relies on [Brython](https://brython.info/).
+
 ## Tips
 
 ### Checking user inputs
