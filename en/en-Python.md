@@ -44,6 +44,23 @@ To do this, simply call `.new` on the class you want to instantiate:
   light = BABYLON.HemisphericLight.new("light", BABYLON.Vector3.new(0, 1, 0), scene)
 ```
 
+### Sleep function
+
+As microStudio relies on [Brython](https://brython.info/), `time.sleep()` function is not available because blocking function are not supported in browser. An alternative is to use asynchronous programming with `aio.sleep()` function from `browser` package. 
+
+Here is a simple working example : 
+
+```python
+from browser import aio
+
+async def my_function():
+  # do something
+  await aio.sleep(1)  # pause 1 second
+  # do something
+
+aio.run(my_function())
+```
+
 ## Simple Example
 
 ```
