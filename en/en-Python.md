@@ -19,7 +19,7 @@ User inputs can be scanned in microStudio by checking fields in `keyboard`, `tou
 
 To check for such fields in Python without errors, you need to check whether the field is actually defined before you can check its value:
 
-```
+```python
   if hasattr(keyboard,"A"):
     if keyboard.A:
       doSomething()
@@ -27,7 +27,7 @@ To check for such fields in Python without errors, you need to check whether the
 
 Here is a helper function that you may find useful:
 
-```
+```python
 def checkInput(obj,val):
   if hasattr(obj,val):
     return obj[val] != 0
@@ -40,7 +40,7 @@ Especially when using alternative graphics libs or optional libs, you may have t
 instantiate JavaScript objects as if you were using the `new` operator in JavaScript.
 To do this, simply call `.new` on the class you want to instantiate:
 
-```
+```python
   light = BABYLON.HemisphericLight.new("light", BABYLON.Vector3.new(0, 1, 0), scene)
 ```
 
@@ -63,7 +63,7 @@ aio.run(my_function())
 
 ## Simple Example
 
-```
+```python
 def init():
   global x,y
   x = 0
