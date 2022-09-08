@@ -396,7 +396,7 @@ end
 ### definition
 
 ```
-class MyClass extends MyParentClass
+MyClass = class extends MyParentClass
   constructor = function( x, y, size )
     super( x, y )
     this.size = size
