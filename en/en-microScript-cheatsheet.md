@@ -156,6 +156,7 @@ h = 0x7FFF
 |```list = []```|Empty list|
 |```list.length```|Length of the list|
 |```list.push( element )```|Adds the element to the end of the list|
+|```list.pop()```|Removes the last element from the list and returns it (or `0` if empty)|
 |```list += element```|Same|
 |```list.insert( element )```|Inserts an element at the beginning of the list|
 |```list.insertAt( element, index)```|Inserts an element at the given index in the list|
