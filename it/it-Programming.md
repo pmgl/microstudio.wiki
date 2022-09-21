@@ -5,7 +5,7 @@
 * Le variabili sono globali per impostazione predefinita. Per definire una variabile locale, usate la parola chiave "local".
 * Le interruzioni di riga non hanno un significato particolare, sono considerate come spazi.
 * In microScript non esiste il valore ```null```, ```nil``` o ```undefined```. Qualsiasi variabile non definita o nulla è uguale a ```0```.
-* In microScript, non esiste un tipo booleano. ```0``` è falso e tutto ciò che non è ```0``` è vero.
+* In microScript, non esiste un vero e proprio tipo booleano. ```0``` è falso mentre tutto ciò che non è ```0``` è vero.
 * Non ci sono errori di esecuzione o eccezioni in microScript. Qualsiasi variabile che non è definita restituisce ```0```. Invocare un valore che non è una funzione come funzione restituisce il valore stesso.
 
 ## Variabili
@@ -199,7 +199,8 @@ Ecco gli operatori binari che possono essere usati per i confronti:
 |not| NO logico: ```not a``` è vero se a è falso e falso se a è vero.
 
 ### Valori booleani
-In microScript, non esiste un tipo booleano. ```0``` è considerato falso e qualsiasi altro valore è vero. Gli operatori di confronto restituiscono ```1``` quando vero o ```0``` per il falso. Per comodità, microScript permette anche di usare queste due variabili predefinite:
+In microScript, non esiste un vero e proprio tipo booleano. ```0``` è considerato falso mentre qualsiasi altro valore è vero.
+Gli operatori di confronto restituiscono ```1``` quando vero o ```0``` per il falso. Per comodità, microScript permette anche di usare queste due variabili predefinite:
 
 |Variabile|Valore|
 |-|-|
