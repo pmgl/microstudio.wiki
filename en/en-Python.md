@@ -96,7 +96,7 @@ def draw():
 
 In order to create multiplayer games, you need to enable networking features in your project settings. 
 
-Two files are required in order to be created in your project : `server` and `client`. 
+Two files need to be created in your project : `server` and `client`. 
 
 Here is a minimal example : 
  
