@@ -92,3 +92,36 @@ def draw():
   screen.drawSprite("icon",x,y,30)
   pass
 ```
+## Networking simple example
+
+In order to create multiplayer games, you need to enable networking features in your project settings. 
+
+To files need to be created in your project : `server` and `client`. Here is a minimal example : 
+ 
+```python
+# server
+def serverInit():
+  global server
+  server = Server.new()
+  print("Server start")
+
+def serverUpdate():
+  for connection in server.new_connections:
+    print(f"New connection : Player {connection.id} is {connection.status}")
+    connection.send({"msg": "Welcome player "+str(connection.id)})
+```
+
+```python
+# client
+def init():
+  global connection
+  connection = ServerConnection.new()
+
+def update():
+  for message in connection.messages:
+    print(message.msg)
+
+def draw():
+  screen.clear()
+  screen.drawText(connection.status,0,0,20,"rgb(255,255,255)")
+```
