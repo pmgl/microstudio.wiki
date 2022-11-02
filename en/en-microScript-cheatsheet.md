@@ -90,7 +90,7 @@ h = 0x7FFF
 |||
 |-|-|
 |```Number.parse( string )```|Parses a string and returns a number|
-|```Number.toString( number )```|Returns the string representation of a number|
+|```num_variable.toString()```|Returns the string representation of a number|
 
 ### operations
 
