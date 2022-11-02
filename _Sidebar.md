@@ -36,6 +36,7 @@ Or jump to: [Français](https://github.com/pmgl/microstudio/wiki/fr-Home) -
 
 ### Advanced topics
 
+> * [Networking](https://github.com/pmgl/microstudio/wiki/en-Networking)
 > * [Advanced microScript programming](https://github.com/pmgl/microstudio/wiki/en-Advanced-microScript)
 > * [Extending your exported game](https://github.com/pmgl/microstudio/wiki/en-Extending-Exported-Game)
 > * [Creating Tutorials](https://github.com/pmgl/microstudio/wiki/en-Creating-Tutorials)
