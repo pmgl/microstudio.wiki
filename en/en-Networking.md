@@ -10,6 +10,11 @@ in the code and run tab, allowing you to start a server and run multiple clients
 the same code base ; the client design follows the usual `init / update / draw` pattern, while the server
 will use `serverInit / serverUpdate`.
 
+
+> Note on latency: when you are in development stage and taking advantage of the microStudio default handling
+> of networking, you may experience high latency, depending on where you are on the globe. If this were to be a problem for you,
+> you will find solutions at the end of this document (such as: using the standalone app, a local install, or setting up your own game server)
+
 ## Setup
 
 ### enable networking
@@ -219,7 +224,53 @@ client is unable to connect to the server, display a message saying so in your g
 
 ## Export
 
-You can export your game client as an HTML5 app in one click, as always. Server export is not ready yet, I am working on it, check again
-in a few weeks!
+You can export your game client as an HTML5 app in one click, as always.
+
+### export server
+
+You can also export your game server as a standalone NodeJS app ready to be installed on your own server.
+To proceed, open the Publish tab of your project and click "Export Server as NodeJS app". Then:
+* unzip the archive on your server
+* change directory to the unzipped folder
+* run `npm install`
+* edit `config.json` to set the desired port for your game server
+* run `npm run start` to start your game server
+
+### local server
+
+If your server is your own PC, you can easily test your local server by running your game client. You need to set
+your game client to connect to your own server instance, and not anymore to the microStudio default relay service.
+You can specify the address of your own server when creating the ServerConnection in the client:
+
+```
+connection = new ServerConnection( "ws://localhost:3000" )
+```
+You should then export your game client, run it locally (through a local HTTP server) to test your local server.
+
+### public server
+
+Once you have tested your server locally, you can install it on a public server. You will have to configure SSL (HTTPS / WSS) for this,
+as this is a browser requirement nowadays. There are multiple ways to achieve this, here is one of them:
+* you must own a web domain to do this
+* install your server and set it to run on a local port, e.g. 3000
+* install nginx and configure it to act as a reverse proxy to your local server, running on your domain or a subdomain
+* install and run CERTBOT to create your SSL certificate
+
+Then set your game client to connect to your own server by passing a websocket address when creating a ServerConnection:
+
+```
+connection = new ServerConnection( "wss://my.owndomain.ext" )
+```
+
+## Note on latency
+
+> When you are in development stage and taking advantage of the microStudio default handling
+> of networking, you may experience high latency, depending on where you are on the globe. The bright side is
+> that it will force you to create the optimizations and interpolations required for a smooth experience whatever
+> the player's latency. However, you may also need to work with reduced latencies sometimes, here are solutions for you:
+> * one solution is to work with the standalone microStudio app ; networking is equally managed by microStudio, but everything being local, you will have zero latency
+> * another solution is to clone microStudio and run your own install locally, you will have zero latency too.
+> * another solution is to keep working online on microstudio.dev, but also export your server code and install it on your own public server ; you can then set your client to connect to your own server (see above) and keep working on the client on microstudio.dev 
+
 
 
