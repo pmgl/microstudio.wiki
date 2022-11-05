@@ -5,7 +5,8 @@ Or jump to: [Français](https://github.com/pmgl/microstudio/wiki/fr-Home) -
 [Polski](https://github.com/pmgl/microstudio/wiki/pl-Home) -
 [Italiano](https://github.com/pmgl/microstudio/wiki/it-Home) -
 [Brazilian](https://github.com/pmgl/microstudio/wiki/pt-Home) -
-[Русский](https://github.com/pmgl/microstudio/wiki/ru-Home)
+[Русский](https://github.com/pmgl/microstudio/wiki/ru-Home) -
+[(toki pona, wip)](https://github.com/pmgl/microstudio/wiki/tp-Home)
 
 ### Fundamentals
 
