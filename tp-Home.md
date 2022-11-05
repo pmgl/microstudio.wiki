@@ -1,6 +1,7 @@
 (WORK IN PROGRESS: Toki pona documentation)
 
-toki! lipu ni li sona e Mikostuio. sina li lukin ken e ...
+toki! lipu ni li sona e toki Mikostuio. sina lukin ken e lipu sona kepeken lipu sona pi lipu Mikostuio ...
+
 Welcome to the microStudio documentation! This documentation is fully accessible in the Documentation tab when using microStudio.
 
 microStudio documentation in other languages: [Français](https://github.com/pmgl/microstudio/wiki/fr-Home) -
