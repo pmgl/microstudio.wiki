@@ -59,6 +59,15 @@ myvar.type
 myobject.some_property.type
 ```
 
+### delete properties
+
+```
+delete myobject.some_property
+delete this.something
+delete some_variable
+delete myobject[getPropertyToDelete()]
+```
+
 #### values
 
 |||
