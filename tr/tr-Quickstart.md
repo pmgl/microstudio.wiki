@@ -1,29 +1,28 @@
-**microStudio** is an integrated video game development environment.
-It includes all the tools you need to create your first video game!
-**microStudio** offers all the following possibilities:
+**microStudio** entegre bir video oyunu geliştirme ortamıdır.
+İlk video oyununuzu yaratmak için gereken her şeye sahiptir!
+**microStudio** şu imkanları sunar:
 
-* a sprite editor (images, in pixel art)
-* a map editor (i.e. maps or levels)
-* a code editor to program in microScript, a simple yet powerful language
-* 100% online operation allowing you to test your game instantly at any time during its development
-* the possibility to easily install the game, finished or in progress, on smartphones and tablets
-* the ability to work with several people on the same project with instant synchronization
-* Community sharing features that allow you to explore others' projects, learn and reuse anything you want for your own project.
+* Bir sprite düzenleyicisi (görseller, pixel art)
+* Bir harita düzenleycisi (örn. harita ve seviyeler)
+* Basit ama güçlü bir dil olan microScript ile programlama yapabileceğiniz bir kod düzenleyicisi.
+* Geliştirme sürecinin herhangi aşamasında oyununuzu anında test edebilmenize yarayan %100 çevrimiçi operasyon.
+* Oyunu, bitmiş ya da gelişirken, kolayca akıllı telefon ve tabletlere yükleme imkanı.
+* Anında senkronizasyonla aynı projede birçok kişiyle aynı anda çalışma imkanı.
+* Diğerlerinin projelerini keşfetmenize, öğrenmenize ve tekrar kullanmanıza imkan tanıyan topluluk paylaşım özellikleri.
 
-# Quick start
+# Hızlı Başlangıç
 
-You can start by exploring projects made by other users, in the *Explore* section.
+*Keşfet* bölümünde, diğer kullanıcıların projelerini keşfederek başlayabilirsiniz.
 
-You can start creating as a guest, or you can directly set up an account. Choose a nickname (avoid using
-your real name), enter your email address (necessary in case you forget your password) and let's go!
+Misafir olarak oluşturmaya başlayabilir ya da hemen bir hesap kurabilirsiniz. Kullanıcı adı seçin (gerçek adınızı kullanmayın), eposta adresinizi girin (şifrenizi unutmanız halinde gerekli) ve başlayın!
 
-## First project
+## İlk Proje
 
-You can either create a new empty project in the Create section, or choose an existing project in the Explorer section and click on the "Clone" button to create your own copy and start customizing it.
+*Oluştur* bölümünde yeni boş bir proje oluşturabilir, ya da Keşfet bölümünde var olan bir projeyi seçip "Klonla" tuşuna basarak kendi kopyanızı oluşturup özelleştirmeye başlayabilirsiniz.
 
-### Code
+### Kod
 
-Once your project has been created, you are in the "Code" section. This is where you can start programming. Try to copy and paste the code below:
+Projeniz oluşturulduğunda, "Kod" bölümündesiniz.. Programlamaya başlayabileceğiniz yer burası.. Aşağıdaki kodu kopyalayıp yapıştırın:
 
 ```lua
 draw = function()
@@ -31,13 +30,13 @@ draw = function()
 end
 ```
 
-### Execute
+### Çalıştırma
 
-Then click on the Play button on the right-hand side of the screen. Your program starts and you see that the code above displays the project icon in the middle of the screen. Change the display coordinates (the digits 0 and 100) to see the position and dimensions of the icon vary.
+Daha sonra ekranınızın sağındaki Oynat tuşuna basın. Programınız çalışır ve görürsünüz ki yukarıdaki kod proje ikonunu ekranda görüntülüyor. Görüntü koordinatlarını (0 ve 100 basamaklarını) ve ikonun boyut ve pozisyonunun değişimini izleyin.
 
-### Modify in real time
+### Gerçek Zamanlı Değiştirme
 
-You can then make this first program more interactive, by copying and pasting the code below:
+Aşağıdaki kodu kopyalayıp yapıştırarak bu ilk programı daha etkileşimli yapabilirsiniz.
 
 ```lua
 update = function()
@@ -53,43 +52,42 @@ draw = function()
 end
 ```
 
-This time the program allows you to move the project icon with the keyboard arrows. The meaning of the functions ```update``` and ```draw```, the test of the keyboard keys with ```keyboard```, the drawing on the screen with ```screen``` are all explained in detail later in this documentation.
+Bu sefer program, ikonu klavye tuşlarıyla hareket ettirmenize izin verir. ```update``` and ```draw``` fonksiyonlarının anlamları,  ```keyboard``` ile klavye tuşlarının testi, ```screen``` ile ekrandaki çizim, dokümantasyonun ileri safhalarında detaylıca açıklanır.
 
-You can also go to the Sprites section, click on the "icon" element and start editing the image. When you return to the Code section, you will see that your changes are instantly taken into account in the program currently running.
+Ayrıca "Sprites" bölümüne gidebilir, "icon" elementine tıklayıp onu düzenleyebilirsiniz. Kod bölümüne gittiğinizde göreceksiniz ki yaptığınız bütün değişiklikler anında çalışmakta olan programa yansır.
 
-# Explore
+# Keşfet
 
-The main section *Explorer* allows you to discover projects created by other users. You can find examples of games, reusable templates, sprite libraries in different styles and themes. If you are interested in a particular project, you can clone it, i.e. create a complete copy of it that you can then modify and reuse for your own purposes.
+Ana bölüm *Kaşif* diğer kullanıcılar tarafından oluşturulan projeleri keşfetmenizi sağlar. Farklı stil ve temalarda oyun örnekleri, yeniden kullanılabilir şablonlar, sprite kütüphaneleri bulabilirsiniz. Belirli bir projeyle ilgileniyorsanız, onu klonlayabilir, yani daha sonra kendi amaçlarınız için değiştirebileceğiniz ve yeniden kullanabileceğiniz tam bir kopyasını oluşturabilirsiniz.
 
-If you have previously opened one of your projects in the Create section, you will be able to import each sprite or source file of the projects you are exploring to your current project. This allows you to pick images or features that interest you from among the community's public projects, and reuse them for your own purposes.
+Oluştur bölümünde daha önce projelerinizden birini açtıysanız, incelemekte olduğunuz projelerin her bir sprite veya kaynak dosyasını mevcut projenize aktarabileceksiniz. Bu, topluluğun herkese açık projeleri arasından ilginizi çeken görüntüleri veya özellikleri seçmenize ve bunları kendi amaçlarınız için yeniden kullanmanıza olanak tanır.
 
-# Create a project
+# Bir Proje Oluştur
 
-You can create an empty project in the main section *Create*. Your project has several sections:
+*Oluştur* ana bölümünde boş bir proje oluşturabilirsiniz. Projenizin birkaç bölümü vardır:
+* **Kod** : Burası programlarınızı oluşturduğunuz ve projenizi test etmek ve hata ayıklamak için çalıştırmaya başladığınız yerdir.
+* **Spritelar**: *spritelar* bu bölümde çizebileceğiniz ve değiştirebileceğiniz resimlerdir. Oyununuzu programlarken bunları görüntülemek (ekrana yapıştırmak) için bunlara kolayca başvurabilirsiniz.
+* **Haritalar**: Haritalar, sprite'larınızı bir ızgara üzerinde bir araya getirerek oluşturabileceğiniz sahneler veya seviyelerdir. Bunları programınızda kolayca ekranda görüntüleyebilirsiniz.
+* **Dök.** : Burada projeniz için belgeler yazabilirsiniz; bu bir oyun tasarım belgesi, bir öğretici, projenizi şablon olarak yeniden kullanmak için bir kılavuz vb. olabilir.
+* **Ayarlar**: Burada projeniz için çeşitli seçenekler belirleyebilir; diğer kullanıcıları da sizinle birlikte projenize katılmaya davet edebilirsiniz.
+* **Yayınla**: Burada projenizi herkese açık hale getirebilirsiniz; bir açıklama oluşturmayı ve etiketler eklemeyi unutmayın.
 
-* **Code** : this is where you create your programs and start executing your project to test and debug it.
-* **Sprites**: *sprites* are images that you can draw and modify in this section. You can easily refer to them to display them (paste them on the screen) when you program your game.
-* **Maps**: Maps are scenes or levels that you can create by assembling your sprites on a grid. You can easily display them on the screen in your program
-* **Doc** : here you can write documentation for your project; it can be a game design document, a tutorial, a guide to reuse your project as a template etc.
-* **Options**: Here you can set various options for your project; you can also invite other users to participate in your project with you.
-* **Publish**: Here you can make your project public; don't forget to create a description and add tags.
+## Kod
 
-## Code
+Bu bölümde projenizi programlar ve test edersiniz. Projeniz için otomatik olarak bir kaynak kod dosyası oluşturulur. Projenizin fonksiyonlarını çeşitli alt kümelere bölmek için başkalarını ekleyebilirsiniz.
 
-In this section you program and test your project. A source code file is automatically created for your project. You can add others to divide the functionalities of your project into various sub-sets.
+Bir microStudio programının çalışması, 3 temel fonksiyonu uygulamanıza dayanır:
 
-The operation of a microStudio program is based on your implementation of 3 essential functions:
-
-* the function ```init``` where you initialize your variables
-* the function ```update``` where you animate your objects and scan the entries
-* the ```draw``` function where you draw on the screen
+* değişkenlerinizi başlattığınız ```init`` fonksiyonu
+* Nesnelerinizi canlandırdığınız ve girişleri taradığınız ``update`` işlevi
+* Ekran üzerinde çizim yaptığınız ```draw`` fonksiyonu
 
 <!--- help_start init = function --->
-### Function ```init()```
+### ```init()``` fonksiyonu
 
-The init function is called only once when the program is launched. It is useful in particular for defining the initial state of global variables that can be used in the rest of the program.
+init işlevi, yalnız bir kere program başlatıldığında çağrılır. Özellikle programın geri kalanında kullanılabilecek global değişkenlerin başlangıç durumunu tanımlamak için kullanışlıdır.
 <!--- help_end --->
-##### example
+##### örnek
 ```lua
 init = function()
   status = "welcome"
@@ -99,26 +97,26 @@ init = function()
 end
 ```
 
-### Function ```update()```
+### ```update()``` fonksiyonu
 <!--- help_start update = function --->
-The function ```update``` is invoked 60 times per second. The body of this function is the best place to program the logic and physics of the game: state changes, sprite or enemy movements, collision detection, keyboard, evaluation of touch or gamepad inputs, etc.
+``update`` işlevi saniyede 60 kez çağrılır. Bu fonksiyonun gövdesi, oyunun mantığını ve fiziğini programlamak için en iyi yerdir: durum değişiklikleri, sprite veya düşman hareketleri, çarpışma algılama, klavye, dokunmatik veya gamepad girdilerinin değerlendirilmesi vb.
 <!--- help_end --->
 
-##### example
+##### örnek
 ```lua
 update = function()
   if keyboard.UP then y = y+1 end
 end
 ```
 
-The above code increases the value of the y variable by 1 every 60th of a second if the ```UP``` key on the keyboard is pressed (up arrow).
+Yukarıdaki kod, klavyedeki ``YUKARI`` tuşuna basıldığında (yukarı ok) y değişkeninin değerini saniyenin her 60`ında bir 1 artırır
 
 <!--- help_start draw = function --->
-### Function ```draw()```
-The ```draw``` function is called as often as the screen can be refreshed. This is where you have to draw your scene on the screen, for example by filling in a large coloured rectangle (to erase the screen), then drawing a few sprites or shapes on top of it.
+### ```draw()``` fonksiyonu
+Ekran yenilenebildiği sürece ```draw`` fonksiyonu çağrılır. Bu, sahnenizi ekrana çizmeniz gereken yerdir, örneğin büyük renkli bir dikdörtgeni doldurarak (ekranı silmek için), ardından üzerine birkaç sprite veya şekil çizerek.
 <!--- help_end --->
 
-##### example
+##### örnek
 ```lua
 draw = function()
   // fill the screen with black
@@ -128,40 +126,40 @@ draw = function()
 end
 ```
 
-In most cases, ```draw``` is called 60 times per second. But some computers or tablets can refresh their screens 120 times per second or even more. It can also happen that the device running the program is overloaded and cannot refresh the screen 60 times per second, in which case the ```draw``` function will be called less often. This is why ```update``` and ```draw``` are two separate functions: no matter what happens, ```update``` will be called exactly 60 times per second; and when ```draw``` is called, it is time to redraw the screen.
+Çoğu durumda, ``draw`` saniyede 60 kez çağrılır. Ancak bazı bilgisayarlar veya tabletler ekranlarını saniyede 120 kez veya daha fazla yenileyebilir. Ayrıca, programı çalıştıran cihaz aşırı yüklenmiş olabilir ve ekranı saniyede 60 kez yenileyemez, bu durumda ``draw`` fonksiyonu daha az sıklıkta çağrılacaktır. Bu nedenle ``update`` ve ``draw`` iki ayrı fonksiyondur: ne olursa olsun, ``update`` saniyede tam 60 kez çağrılacaktır; ve ``draw`` çağrıldığında, ekranı yeniden çizme zamanı gelmiştir
 
-### Execution
+### Çalıştırma
 
-In the "Code" section, the right part of the screen allows you to see your program in action, while continuing to modify its source code. To launch the program, simply click on the <i class="fa fa-play"></i> button. You can interrupt the execution of your program at any time by clicking on the button <i class="fa fa-pause"></i>.
+"Kod" bölümünde, ekranın sağ kısmı, kaynak kodunu değiştirmeye devam ederken programınızı çalışırken görmenizi sağlar. Programı başlatmak için düğmeye tıklamanız yeterlidir. Programınızın yürütülmesini istediğiniz zaman düğmeye tıklayarak durdurabilirsiniz.
 
-### Console
+### Konsol
 
-During the execution of your program, you can use the console to execute simple commands in *microScript*. For example, you can simply enter the name of a variable to find out its current value.
+Programınızın yürütülmesi sırasında, konsolu *microScript* ile basit komutlar yürütmek için kullanabilirsiniz. Örneğin, geçerli değerini öğrenmek için bir değişkenin adını girebilirsiniz.
 
-##### examples
-Know the current value of the position_x variable
+##### örnekler
+position_x değişkeninin mevcut değerini bilmek
 ```lua
 > position_x
 34
 >
 ```
-Change position value_x
+position_x'in değerini değiştirmek
 ```
 > position_x = -10
 -10
 >
 ```
-Call the draw() function to see the change in position_x and its effect on the drawing on the screen (assuming that the execution is paused)
+position_x'teki değişikliği ve bunun ekrandaki çizim üzerindeki etkisini görmek için draw() fonksiyonunu çağırmak (yürütmenin duraklatıldığını varsayarak)
 ```
 > draw()
 >
 ```
 
-### Traces
+### İzler
 
-In your program code, you can send text to be displayed on the console at any time, using the ```print()``` function.
+Program kodunuzda, ``print()`` fonksiyonunu kullanarak istediğiniz zaman konsolda görüntülenecek metin gönderebilirsiniz.
 
-##### example
+##### örnek
 ```lua
 draw = function()
   // your draw implementation()
@@ -169,54 +167,52 @@ draw = function()
   print(position_x)
 end
 ```
-## Sprites
+## Spritelar
 
-Sprites are images that can move on the screen. The drawing tool in *microStudio* allows you to create sprites, which can then be used in the program code to display them on the screen at the desired position and size.
+Sprite'lar ekranda hareket edebilen görüntülerdir. microStudio*'daki çizim aracı, sprite'lar oluşturmanıza olanak tanır ve daha sonra bunları ekranda istenen konumda ve boyutta görüntülemek için program kodunda kullanılabilir.
 
-### Create a sprite
-Each project has a default sprite, called "icon", which will act as the application's icon. You can create new sprites by clicking on *Add a sprite*. You can rename them as you wish and define their size in pixels (width x height).
+### Bir Sprite Oluşturma
+Her proje, uygulamanın simgesi olarak işlev görecek "icon" adı verilen varsayılan bir sprite'a sahiptir. Sprite ekle* seçeneğine tıklayarak yeni sprite'lar oluşturabilirsiniz. Bunları istediğiniz gibi yeniden adlandırabilir ve boyutlarını piksel cinsinden (genişlik x yükseklik) tanımlayabilirsiniz.
 
-### Drawing options
-*microStudio* offers the classic drawing functions: pencil, filling, eraser, lighten, darken, soften, increase contrast, change saturation.
+### Çizim seçenekleri
+*microStudio* klasik çizim fonksiyonlarını sunar: kalem, dolgu, silgi, açıklaştırma, koyulaştırma, yumuşatma, kontrastı artırma, doygunluğu değiştirme.
 
-The eyedropper tool can be used at any time by pressing the [Alt] key on the keyboard.
+Damlalık aracı klavyedeki [Alt] tuşuna basılarak her zaman kullanılabilir.
 
-The *tile* and symmetry options will help you to create "repeatable" sprites or sprites with one or two symmetry axes.
+*Döşeme* ve simetri seçenekleri "tekrarlanabilir" sprite'lar veya bir veya iki simetri eksenine sahip sprite'lar oluşturmanıza yardımcı olacaktır.
 
-##### Tip
-You can import image files to your microStudio project. To do so, drag and drop PNG or JPG files (up to 256x256 pixels in size) to the list of sprites.
+##### İpucu
+Görüntü dosyalarını microStudio projenize aktarabilirsiniz. Bunu yapmak için, PNG veya JPG dosyalarını (256x256 piksel boyutuna kadar) sprite listesine sürükleyip bırakın.
 
-## Maps
-A map in microStudio is a grid for assembling sprites. It allows you to assemble a decor or create a level.
+## Harita
+microStudio'daki bir harita, sprite'ları birleştirmek için bir ızgaradır. Bir dekoru bir araya getirmenize veya bir seviye oluşturmanıza olanak tanır.
 
-### Create a map
-Maps can be created, renamed just like sprites. It is possible to modify the size of the grid (in number of cells). Each cell can be painted with a sprite. It is possible to change the pixel size of each cell, which should generally reflect the size of the sprites used to paint the grid.
+### Bir Harita Oluşturma
+Haritalar oluşturulabilir, tıpkı sprite'lar gibi yeniden adlandırılabilir. Izgaranın boyutunu (hücre sayısı olarak) değiştirmek mümkündür. Her hücre bir sprite ile boyanabilir. Her hücrenin piksel boyutunu değiştirmek mümkündür, bu genellikle ızgarayı boyamak için kullanılan sprite'ların boyutunu yansıtmalıdır.
 
 
-## Settings
-The *Settings* tab allows you to customize some elements of your project.
+## Ayarlar
+*Ayarlar* sekmesi, projenizin bazı unsurlarını özelleştirmenize olanak tanır.
+### Seçenekler
+Projenizin başlığını, tanımlayıcısını (URL'sini, yani internet adresini oluşturmak için kullanılır) tanımlayabilirsiniz.
 
-### Options
-You can define the title of your project, its identifier (used to create its URL i.e. its internet address).
+Projenizin dikey veya yatay modda kullanılması gerektiğini belirtebilirsiniz. Uygulamanızı bir akıllı telefona veya tablete yüklerken bu seçim dikkate alınacaktır.
 
-You can specify whether your project should be used in portrait or landscape mode. This choice will be taken into account when installing your application on a smartphone or tablet.
+Ekrandaki görüntüleme alanı için istediğiniz oranları da belirleyebilirsiniz. Bu, farklı oranlarda ekranlara sahip cihazlara yüklendiğinde uygulamanın her zaman iyi görünmesini sağlamak için bir seçenektir.
 
-You can also specify the desired proportions for the display area on the screen. This is an option to ensure the application always looks good when installed on devices with screens of different proportions.
+### Kullanıcılar
 
-### Users
+Kullanıcılar bölümü, arkadaşlarınızı projenize katılmaya davet etmenize olanak tanır. Davet etmek istediğiniz arkadaşınızın takma adını bilmeniz gerekir. Bir arkadaş davet edildikten sonra, davetinizi kabul ederse, projenize tam erişime sahip olacak ve istediği değişiklikleri yapabilecektir (sprite, harita, kod vb. değiştirmek, eklemek, silmek). Ancak, proje seçeneklerinin ve katılımcı listesinin değiştirilmesi proje sahibine saklıdır.
 
-The users section allows you to invite friends to participate in your project. You must know the nickname of the friend you want to invite. Once a friend is invited, if she accepts your invitation, she will have full access to your project and will be able to make any changes she wants (modify, add, delete sprites, maps, code etc.). However, the modification of the project options and the list of participants is reserved for the project owner.
+## Yayımlama
 
-## Publish
+*microStudio* projenizi yayınlamak veya dışa aktarmak için birkaç seçenek sunar. Projenizi bağımsız bir HTML5 uygulaması olarak, çevrimiçi dağıtım için, sitenizde veya oyun dağıtım platformlarında dışa aktarabilirsiniz. Ayrıca projenizi *microStudio* üzerinde herkese açık hale getirebilir, topluluğun onunla oynamasına, yorum yapmasına, kaynak kodunu ve varlıkları keşfetmesine izin verebilirsiniz... Gelecek için daha fazla dışa aktarma seçeneği planlanmaktadır.
 
-*microStudio* offers a few options for publishing or exporting your project. You can export your project as a standalone HTML5 app, for distribution online, on your site or on game distribution platforms. You can also make your project public on *microStudio* allowing the community to play with it, comment, explore the source code and assets... More export options are planned for the future.
+### Projeyi Halka Açık Yapma
 
-### Make the project public
+Projenizi herkesin erişimine açmak için (salt okunur), "Projemi herkese açık yap" seçeneğine tıklayın. Projeniz herkese açık olduğunda, microstudio sitesinin keşif sekmesinde görüntülenecektir. Herhangi bir ziyaretçi oyunu çalıştırabilir, kaynak kodunu ve projenizin diğer bileşenlerini görüntüleyebilir ve yeniden kullanabilir.
 
-To make your project accessible to everyone (read-only), click on "Make my project public". Once your project is public, it will be displayed in the exploration tab of the microstudio site. Any visitor will be able to run the game, view and reuse the source code and other components of your project.
+Oyununuzun ``https://microstudio.io/author_nickname/game_id/`` şeklinde kalıcı bir URL'si vardır. Elbette bağlantıyı herkese dağıtabilir veya oyununuzu bir iframe içine yerleştirerek mevcut web sitenize ekleyebilirsiniz.
+### HTML5'e Aktarma
 
-Your game has a permanent URL in the form ```https://microstudio.io/author_nickname/game_id/```. You can of course distribute the link to anyone or you may add your game to your existing website by embedding it into an iframe.
-
-### Export to HTML5
-
-To export your full project to a standalone HTML5 app, click "Export to HTML5". This triggers the download of a ZIP archive, containing all the files necessary to run your game: sprites, some JavaScript files, icons and a main HTML file "index.html". Your game can be run locally (double-click the file index.html) or you may upload it to your existing website. It is also ready to be published on many online game distribution platforms that accept HTML5 games (we suggest a few in the HTML5 export panel).
+Projenizin tamamını bağımsız bir HTML5 uygulamasına aktarmak için "HTML5'e Aktar "a tıklayın. Bu, oyununuzu çalıştırmak için gerekli tüm dosyaları içeren bir ZIP arşivinin indirilmesini tetikler: sprite'lar, bazı JavaScript dosyaları, simgeler ve bir ana HTML dosyası "index.html". Oyununuz yerel olarak çalıştırılabilir (index.html dosyasına çift tıklayın) veya mevcut web sitenize yükleyebilirsiniz. Ayrıca HTML5 oyunlarını kabul eden birçok çevrimiçi oyun dağıtım platformunda yayınlanmaya hazırdır (HTML5 dışa aktarma panelinde birkaç tane öneriyoruz).
