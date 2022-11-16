@@ -145,7 +145,7 @@ Know the current value of the position_x variable
 34
 >
 ```
-Change position value_x
+Change the value of position_x
 ```
 > position_x = -10
 -10
