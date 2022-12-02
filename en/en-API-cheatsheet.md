@@ -285,10 +285,11 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 
 |||
 |-|-|
-|sound.setVolume( volume )||
-|sound.setPitch( pitch )||
-|sound.setPan( pan )||
-|sound.stop()||
+|sound.setVolume( volume )|sets the volume for the playback of the sound|
+|sound.setPitch( pitch )|sets the pitch for the playback of the sound|
+|sound.setPan( pan )|sets the pan of the playing sound|
+|sound.getDuration()|returns the duration of the sound in seconds|
+|sound.stop()|stops the playback of the sound|
 
 ### play music
 
