@@ -5,7 +5,8 @@ microStudio documentation in other languages: [Français](https://github.com/pmg
 [Polski](https://github.com/pmgl/microstudio/wiki/pl-Home) -
 [Italiano](https://github.com/pmgl/microstudio/wiki/it-Home) -
 [Brazilian](https://github.com/pmgl/microstudio/wiki/pt-Home) -
-[Русский](https://github.com/pmgl/microstudio/wiki/ru-Home)
+[Русский](https://github.com/pmgl/microstudio/wiki/ru-Home) -
+[Español](https://github.com/pmgl/microstudio/wiki/es-Home)
 
 # Documentation summary
 
