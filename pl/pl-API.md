@@ -1,8 +1,8 @@
-# Function reference
+# Odniesienie do funkcji
 
-## Display ```screen```
+## Display ```Obraz```
 
-In *microStudio* the screen is represented by the predefined object "screen". To display shapes or images on the screen, simply call functions (also called *methods*) on this object. For example:
+W *microStudio* obraz jest prezentowany przez predefiniowany obiekt "screen". Aby wyświetlić kształty lub obrazy na ekranie, po prostu wywołaj funkcje (także nazywaną *metodą*) na danym obiekcie. Na przykład:
 
 ```
 screen.setColor("#FFF")
