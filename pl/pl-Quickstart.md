@@ -17,11 +17,11 @@ You can start by exploring projects made by other users, in the *Explore* sectio
 To start creating a game it is necessary to create an account. Choose a nickname (avoid using
 your real name), enter your email address (necessary in case of password forgetfulness; must be validated to be able to publish) and let's go!
 
-## First project
+## Pierwszy projekt
 
 You can either create a new empty project in the Create section, or choose an existing project in the Explorer section and click on the "Clone" button to create your own copy and start customizing it.
 
-### Code
+### Kod
 
 Once your project has been created, you are in the "Code" section. This is where you can start programming. Try to copy and paste the code below:
 
@@ -31,11 +31,11 @@ draw = function()
 end
 ```
 
-### Execute
+### Realizuj
 
 Then click on the Play button on the right-hand side of the screen. Your program starts and you see that the code above displays the project icon in the middle of the screen. Change the display coordinates (the digits 0 and 100) to see the position and dimensions of the icon vary.
 
-### Modify in real time
+### Modyfikowanie w czasie rzeczywistym
 
 You can then make this first program more interactive, by copying and pasting the code below:
 
@@ -57,13 +57,13 @@ This time the program allows you to move the project icon with the keyboard arro
 
 You can also go to the Sprites section, click on the "icon" element and start editing the image. When you return to the Code section, you will see that your changes are instantly taken into account in the program currently running.
 
-# Explore
+# Odkrywaj
 
 The main section *Explorer* allows you to discover projects created by other users. You can find examples of games, reusable templates, sprite libraries in different styles and themes. If you are interested in a particular project, you can clone it, i.e. create a complete copy of it that you can then modify and reuse for your own purposes.
 
 If you have previously opened one of your projects in the Create section, you will be able to import each sprite or source file of the projects you are exploring to your current project. This allows you to pick images or features that interest you from among the community's public projects, and reuse them for your own purposes.
 
-# Create a project
+# Stwórz projekt
 
 You can create an empty project in the main section *Create*. Your project has several sections:
 
@@ -74,7 +74,7 @@ You can create an empty project in the main section *Create*. Your project has s
 * **Options**: Here you can set various options for your project; you can also invite other users to participate in your project with you.
 * **Publish**: Here you can make your project public; don't forget to create a description and add tags.
 
-## Code
+## Kod
 
 In this section you program and test your project. A source code file is automatically created for your project. You can add others to divide the functionalities of your project into various sub-sets.
 
@@ -99,7 +99,7 @@ init = function()
 end
 ```
 
-### Function ```update()```
+### Funkcja ```update()```
 <!--- help_start update = function --->
 The function ```update``` is invoked 60 times per second. The body of this function is the best place to program the logic and physics of the game: state changes, sprite or enemy movements, collision detection, keyboard, evaluation of touch or gamepad inputs, etc.
 <!--- help_end --->
@@ -118,7 +118,7 @@ The above code increases the value of the y variable by 1 every 60th of a second
 The ```draw``` function is called as often as the screen can be refreshed. This is where you have to draw your scene on the screen, for example by filling in a large coloured rectangle (to erase the screen), then drawing a few sprites or shapes on top of it.
 <!--- help_end --->
 
-##### example
+##### przykład
 ```
 draw = function()
   // fill the screen with black
@@ -130,15 +130,15 @@ end
 
 In most cases, ```draw``` is called 60 times per second. But some computers or tablets can refresh their screens 120 times per second or even more. It can also happen that the device running the program is overloaded and cannot refresh the screen 60 times per second, in which case the ```draw``` function will be called less often. This is why ```update``` and ```draw``` are two separate functions: no matter what happens, ```update``` will be called exactly 60 times per second; and when ```draw``` is called, it is time to redraw the screen.
 
-### Execution
+### Wykonanie
 
 In the "Code" section, the right part of the screen allows you to see your program in action, while continuing to modify its source code. To launch the program, simply click on the <i class="fa fa-play"></i> button. You can interrupt the execution of your program at any time by clicking on the button <i class="fa fa-pause"></i>.
 
-### Console
+### Konsola
 
 During the execution of your program, you can use the console to execute simple commands in *microScript*. For example, you can simply enter the name of a variable to find out its current value.
 
-##### examples
+##### przykłady
 Know the current value of the position_x variable
 ```
 > position_x
