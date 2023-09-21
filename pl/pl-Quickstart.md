@@ -1,5 +1,5 @@
-**microStudio** is an integrated video game development environment.
-It includes all the tools you need to create your first video game!
+**microStudio** jest zintegrowanym narzędzie do tworzenia gier komputerowych.
+Zawiera wszystkie narzędzia do stworzenia twojej pierwszej gry komputerowej!
 **microStudio** offers all the following possibilities:
 
 * a sprite editor (images, in pixel art)
@@ -10,7 +10,7 @@ It includes all the tools you need to create your first video game!
 * the ability to work with several people on the same project with instant synchronization
 * Community sharing features that allow you to explore others' projects, learn and reuse anything you want for your own project.
 
-# Quick start
+# Szybki start
 
 You can start by exploring projects made by other users, in the *Explore* section.
 
