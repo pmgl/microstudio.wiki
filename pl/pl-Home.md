@@ -2,10 +2,10 @@
 
 ### Podstawy
 * [Szybki początek](https://github.com/pmgl/microstudio/wiki/pl-Quickstart)
-* [microScript Programming](https://github.com/pmgl/microstudio/wiki/pl-Programming)
+* [Programowanie w microScript](https://github.com/pmgl/microstudio/wiki/pl-Programming)
 * [API](https://github.com/pmgl/microstudio/wiki/pl-API)
-> #### Cheatsheets
-> * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/en-microScript_cheatsheet)
+> #### Ściągi
+> * [microScript ściągi](https://github.com/pmgl/microstudio/wiki/en-microScript_cheatsheet)
 > * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en-API_cheatsheet)
 
 ### Zaawansowana grafika
