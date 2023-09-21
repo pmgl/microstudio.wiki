@@ -5,8 +5,8 @@
 * [Programowanie w microScript](https://github.com/pmgl/microstudio/wiki/pl-Programming)
 * [API](https://github.com/pmgl/microstudio/wiki/pl-API)
 > #### Ściągi
-> * [microScript ściągi](https://github.com/pmgl/microstudio/wiki/en-microScript_cheatsheet)
-> * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en-API_cheatsheet)
+> * [Ściągi microScript](https://github.com/pmgl/microstudio/wiki/en-microScript_cheatsheet)
+> * [Ściągi API](https://github.com/pmgl/microstudio/wiki/en-API_cheatsheet)
 
 ### Zaawansowana grafika
 * [PixiJS (w języku angielskim)](https://github.com/pmgl/microstudio/wiki/en-Pixi)
