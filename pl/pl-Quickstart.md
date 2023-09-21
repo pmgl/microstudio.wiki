@@ -1,6 +1,6 @@
 **microStudio** jest zintegrowanym narzędzie do tworzenia gier komputerowych.
 Zawiera wszystkie narzędzia do stworzenia twojej pierwszej gry komputerowej!
-**microStudio** offers all the following possibilities:
+**microStudio** zawiera wszystkie te możliwości:
 
 * a sprite editor (images, in pixel art)
 * a map editor (i.e. maps or levels)
