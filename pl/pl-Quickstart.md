@@ -85,7 +85,7 @@ The operation of a microStudio program is based on your implementation of 3 esse
 * the ```draw``` function where you draw on the screen
 
 <!--- help_start init = function --->
-### Function ```init()```
+### Funkcja ```init()```
 
 The init function is called only once when the program is launched. It is useful in particular for defining the initial state of global variables that can be used in the rest of the program.
 <!--- help_end --->
@@ -114,7 +114,7 @@ end
 The above code increases the value of the y variable by 1 every 60th of a second if the ```UP``` key on the keyboard is pressed (up arrow).
 
 <!--- help_start draw = function --->
-### Function ```draw()```
+### Funkcja ```draw()```
 The ```draw``` function is called as often as the screen can be refreshed. This is where you have to draw your scene on the screen, for example by filling in a large coloured rectangle (to erase the screen), then drawing a few sprites or shapes on top of it.
 <!--- help_end --->
 
