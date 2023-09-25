@@ -101,6 +101,28 @@ The function can also accept an array as first argument and a color as second ar
 Same as `drawPolygon` except that the drawing path will not be automatically closed.
 <!--- suggest_end --->
 
+<!--- suggest_start screen.drawArc --->
+##### screen.drawArc( x, y, radius, start_angle, end_angle, counter_clockwise, color )
+Draw an arc of a circle, centered on x, y, with given radius. Angles must be passed in degrees. The color is optional.
+<!--- suggest_end --->
+
+<!--- suggest_start screen.fillArc --->
+##### screen.fillArc( x, y, radius, start_angle, end_angle, counter_clockwise, color )
+Fills an arc of a circle, centered on x, y, with given radius. Angles must be passed in degrees. The color is optional.
+<!--- suggest_end --->
+
+<!--- suggest_start screen.drawQuadCurve --->
+##### screen.drawQuadCurve( x1, y1, cp1x, cp1y, x2, y2, ... , color )
+Draws a quadratic curve from point x1, y1 to point x2, y2, using control point cp1x, cp1y. You can extend the curve by passing more coordinates (next control point, next point and repeat)
+The coordinates can also be passed as a single array passed as the first argument. The color is optional.
+<!--- suggest_end --->
+
+<!--- suggest_start screen.drawBezierCurve --->
+##### screen.drawBezierCurve( x1, y1, cp1x, cp1y, cp2x, cp2y, x2, y2, ... , color )
+Draws a Bezier curve from point x1, y1 to point x2, y2, using control points cp1x, cp1y and cp2x, cp2y. You can extend the curve by passing more coordinates (next two control points, next point and repeat)
+The coordinates can also be passed as a single array passed as the first argument. The color is optional.
+<!--- suggest_end --->
+
 <!--- suggest_start screen.setLineWidth --->
 ##### screen.setLineWidth( width )
 Sets the line width for all subsequent line draw operation (drawLine, drawPolygon, drawRect etc.). The default line width is 1.

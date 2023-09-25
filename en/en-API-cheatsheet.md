@@ -42,6 +42,10 @@
 |screen.drawPolygon( x1, y1, x2, y2, x3, y3 ... [,color])|The coordinates can also be passed as an array|
 |screen.drawPolyline( x1, y1, x2, y2, x3, y3 ... [,color])|The coordinates can also be passed as an array|
 |screen.fillPolygon( x1, y1, x2, y2, x3, y3 ... [,color])|The coordinates can also be passed as an array|
+|screen.drawArc( x, y, radius, start_angle, end_angle, counter_clockwise [,color])|Draws an arc of a circle|
+|screen.fillArc( x, y, radius, start_angle, end_angle, counter_clockwise [,color])|Fills an arc of a circle|
+|screen.drawQuadCurve( x1, y1, cp1x, cp1y, x2, y2, ... [,color])|You can pass as many points as needed ; you can pass all the points as an array|
+|screen.drawBezierCurve( x1, y1, cp1x, cp1y, cp2x, cp2y, x2, y2, ... [,color])|You can pass as many points as needed ; you can pass all the points as an array|
 |screen.setCursorVisible( visible )|Sets whether the mouse cursor should be visible|
 |screen.loadFont( fontname )|Initiates the loading of a font|
 |screen.isFontReady( fontname )|Checks whether the font is ready to use|
@@ -228,6 +232,10 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 |image.drawPolygon( x1, y1, x2, y2, x3, y3 ... [,color])|The coordinates can also be passed as an array|
 |image.drawPolyline( x1, y1, x2, y2, x3, y3 ... [,color])|The coordinates can also be passed as an array|
 |image.fillPolygon( x1, y1, x2, y2, x3, y3 ... [,color])|The coordinates can also be passed as an array|
+|image.drawArc( x, y, radius, start_angle, end_angle, counter_clockwise [,color])|Draws an arc of a circle|
+|image.fillArc( x, y, radius, start_angle, end_angle, counter_clockwise [,color])|Fills an arc of a circle|
+|image.drawQuadCurve( x1, y1, cp1x, cp1y, x2, y2, ... [,color])|You can pass as many points as needed ; you can pass all the points as an array|
+|image.drawBezierCurve( x1, y1, cp1x, cp1y, cp2x, cp2y, x2, y2, ... [,color])|You can pass as many points as needed ; you can pass all the points as an array|
 
 ### Save image
 
