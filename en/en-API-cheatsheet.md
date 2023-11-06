@@ -252,6 +252,7 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 |-|-|
 |sprite = sprites["icon"]|Default global object `sprites` retains all project sprites|
 |sprite.fps = 10|Change the animation speed in case of an animated sprite|
+|sprite.setFPS( 10 )|Change the animation speed while preserving the current phase|
 |sprite.setFrame(0)|Sets the current animation frame|
 |image = sprite.frames[0]|Get the `Image` object of the first (or only) sprite frame|
 |sprite.frames.push( image )|Add a new frame to this sprite|
