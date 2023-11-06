@@ -5,7 +5,7 @@ Welcome to the microStudio documentation! This documentation is fully accessible
 ### Fundamentals
 
 * [Quickstart](https://github.com/pmgl/microstudio/wiki/hu-Quickstart)
-* [Programming](https://github.com/pmgl/microstudio/wiki/hu-Programming)
+* [Programozás](https://github.com/pmgl/microstudio/wiki/hu-Programming)
 * [API](https://github.com/pmgl/microstudio/wiki/hu-API)
 
 > #### Quick reference
@@ -24,7 +24,7 @@ Welcome to the microStudio documentation! This documentation is fully accessible
 * [Matter.js](https://github.com/pmgl/microstudio/wiki/hu-Matter)
 * [Cannon.js](https://github.com/pmgl/microstudio/wiki/hu-Cannon)
 
-### More programming languages
+### Még több programozási nyelv
 
 * [Python](https://github.com/pmgl/microstudio/wiki/hu-Python)
 * [JavaScript](https://github.com/pmgl/microstudio/wiki/hu-JavaScript)
