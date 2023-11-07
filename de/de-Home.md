@@ -8,7 +8,7 @@
 > * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/en-microScript_cheatsheet)
 > * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en-API_cheatsheet)
 
-### Erweiterte Grafik
+### Weitere Grafikbibliotheken
 * [PixiJS (auf Englisch)](https://github.com/pmgl/microstudio/wiki/en-Pixi)
 * [Babylon.js (auf Englisch)](https://github.com/pmgl/microstudio/wiki/en-Babylon)
 * [micro 2D (auf Englisch)](https://github.com/pmgl/microstudio/wiki/en-M2D)
