@@ -1,4 +1,4 @@
-Welcome to the microStudio documentation! This documentation is fully accessible in the Documentation tab when using microStudio.
+Üdvözöllek a microStudio dokumentációjában! Ez a dokumentáció elérhető a Dokumentáció oldalon ha a microStudio-t használod.
 
 # Documentation summary
 
