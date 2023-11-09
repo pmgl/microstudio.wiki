@@ -24,7 +24,7 @@ Welcome to the microStudio documentation! This documentation is fully accessible
 * [Matter.js](https://github.com/pmgl/microstudio/wiki/hu-Matter)
 * [Cannon.js](https://github.com/pmgl/microstudio/wiki/hu-Cannon)
 
-### Még több programozási nyelv
+### További  programozási nyelvek
 
 * [Python](https://github.com/pmgl/microstudio/wiki/hu-Python)
 * [JavaScript](https://github.com/pmgl/microstudio/wiki/hu-JavaScript)
