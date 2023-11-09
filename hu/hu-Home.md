@@ -1,6 +1,6 @@
 Üdvözöllek a microStudio dokumentációjában! Ez a dokumentáció elérhető a Dokumentáció oldalon ha a microStudio-t használod.
 
-# Documentation summary
+# Dokumentációs összefoglaló
 
 ### Alapok
 
