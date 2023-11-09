@@ -12,14 +12,14 @@
 >  * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/hu-microScript-cheatsheet)
 >  * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/hu-API-cheatsheet)
 
-### Advanced graphics
+### Fejlett grafika
 
 * [PixiJS](https://github.com/pmgl/microstudio/wiki/hu-Pixi)
 * [Babylon.js](https://github.com/pmgl/microstudio/wiki/hu-Babylon)
 * [micro 2D](https://github.com/pmgl/microstudio/wiki/hu-M2D)
 * [micro 3D](https://github.com/pmgl/microstudio/wiki/hu-M3D)
 
-### Optional libs
+### Opcionális libs
 
 * [Matter.js](https://github.com/pmgl/microstudio/wiki/hu-Matter)
 * [Cannon.js](https://github.com/pmgl/microstudio/wiki/hu-Cannon)
@@ -30,11 +30,11 @@
 * [JavaScript](https://github.com/pmgl/microstudio/wiki/hu-JavaScript)
 * [Lua](https://github.com/pmgl/microstudio/wiki/hu-Lua)
 
-### Advanced topics
+### Haladó témák
 
-* [Networking](https://github.com/pmgl/microstudio/wiki/hu-Networking)
-* [Advanced microScript programming](https://github.com/pmgl/microstudio/wiki/hu-Advanced-microScript)
-* [Extending your exported game](https://github.com/pmgl/microstudio/wiki/hu-Extending-Exported-Game)
+* [Hálózat](https://github.com/pmgl/microstudio/wiki/hu-Networking)
+* [Fejlett microScript programozás](https://github.com/pmgl/microstudio/wiki/hu-Advanced-microScript)
+* [Exportált játék kiterjesztése](https://github.com/pmgl/microstudio/wiki/hu-Extending-Exported-Game)
 * [Tutoriálok csinálása](https://github.com/pmgl/microstudio/wiki/hu-Creating-Tutorials)
 * [Könyvtárak csinálása](https://github.com/pmgl/microstudio/wiki/hu-Creating-Libraries)
 * [Pluginok csinálása](https://github.com/pmgl/microstudio/wiki/hu-Creating-Plugins)
