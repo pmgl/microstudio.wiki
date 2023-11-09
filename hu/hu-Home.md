@@ -8,7 +8,7 @@
 * [Programozás](https://github.com/pmgl/microstudio/wiki/hu-Programming)
 * [API](https://github.com/pmgl/microstudio/wiki/hu-API)
 
-> #### Quick reference
+> #### Gyors referenciaként
 >  * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/hu-microScript-cheatsheet)
 >  * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/hu-API-cheatsheet)
 
