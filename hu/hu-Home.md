@@ -2,7 +2,7 @@ Welcome to the microStudio documentation! This documentation is fully accessible
 
 # Documentation summary
 
-### Fundamentals
+### Alapok
 
 * [Quickstart](https://github.com/pmgl/microstudio/wiki/hu-Quickstart)
 * [Programozás](https://github.com/pmgl/microstudio/wiki/hu-Programming)
