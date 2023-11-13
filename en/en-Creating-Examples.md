@@ -1,6 +1,6 @@
 # Create Examples for microStudio
 
-Example are very simple programs, meant to show how to achieve one very specific feature with code.
+Examples are very simple programs, meant to show how to achieve one very specific feature with code.
 
 You can create Examples to help others. Select "Example" as your project type and once it is ready, publish it and do not forget to tick "Listed in the Exlore section".
 
