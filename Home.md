@@ -47,3 +47,4 @@ microStudio documentation in other languages: [Français](https://github.com/pmg
 * [Creating Tutorials](https://github.com/pmgl/microstudio/wiki/en-Creating-Tutorials)
 * [Creating Libraries](https://github.com/pmgl/microstudio/wiki/en-Creating-Libraries)
 * [Creating Plug-ins](https://github.com/pmgl/microstudio/wiki/en-Creating-Plugins)
+* [Creating Examples](https://github.com/pmgl/microstudio/wiki/en-Creating-Examples)
