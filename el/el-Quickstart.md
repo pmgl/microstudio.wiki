@@ -1,6 +1,6 @@
-**microStudio** is an integrated video game development environment.
-It includes all the tools you need to create your first video game!
-**microStudio** offers all the following possibilities:
+Το **microStudio** είναι ένα πλήρες περιβάλλον ανάπτυξης παιχνιδιών.
+Περιλαμβάνει όλα τα εργαλεία που χρειάζεστε για να φτιάξετε το πρώτο σας παιχνίδι!
+Το **microStudio** προσφέρει:
 
 * a sprite editor (images, in pixel art)
 * a map editor (i.e. maps or levels)
