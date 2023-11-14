@@ -1,40 +1,40 @@
-Welcome to the microStudio documentation! This documentation is fully accessible in the Documentation tab when using microStudio.
+Καλωσήλθατε στις οδηγίες χρήσης του microStudio. Οι πληροφορίες που θα βρείτε εδώ είναι διαθέσιμες και στην καρτέλα 'Documentation' όταν χρησιμοποιείτε το microStudio.
 
-# Documentation summary
+# Περίληψη
 
-### Fundamentals
+### Βασικές αρχές
 
-* [Quickstart](https://github.com/pmgl/microstudio/wiki/el-Quickstart)
-* [Programming](https://github.com/pmgl/microstudio/wiki/el-Programming)
+* [Γρήγορη αρχή](https://github.com/pmgl/microstudio/wiki/el-Quickstart)
+* [Προγραμματισμός](https://github.com/pmgl/microstudio/wiki/el-Programming)
 * [API](https://github.com/pmgl/microstudio/wiki/el-API)
 
-> #### Quick reference
->  * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/el-microScript-cheatsheet)
->  * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/el-API-cheatsheet)
+> #### Γρήγορη αναφορά
+>  * [συνπτική καρτέλα microScript](https://github.com/pmgl/microstudio/wiki/el-microScript-cheatsheet)
+>  * [συνοπτική καρτέλα API](https://github.com/pmgl/microstudio/wiki/el-API-cheatsheet)
 
-### Advanced graphics
+### Γραφικά για προχωρημένους
 
 * [PixiJS](https://github.com/pmgl/microstudio/wiki/el-Pixi)
 * [Babylon.js](https://github.com/pmgl/microstudio/wiki/el-Babylon)
 * [micro 2D](https://github.com/pmgl/microstudio/wiki/el-M2D)
 * [micro 3D](https://github.com/pmgl/microstudio/wiki/el-M3D)
 
-### Optional libs
+### Προαιρετικές βιβλιοθήκες
 
 * [Matter.js](https://github.com/pmgl/microstudio/wiki/el-Matter)
 * [Cannon.js](https://github.com/pmgl/microstudio/wiki/el-Cannon)
 
-### More programming languages
+### Περισσότερες γλώσσες προγραμματισμού
 
 * [Python](https://github.com/pmgl/microstudio/wiki/el-Python)
 * [JavaScript](https://github.com/pmgl/microstudio/wiki/el-JavaScript)
 * [Lua](https://github.com/pmgl/microstudio/wiki/el-Lua)
 
-### Advanced topics
+### Θέματα για προχωρημένους
 
-* [Networking](https://github.com/pmgl/microstudio/wiki/el-Networking)
-* [Advanced microScript programming](https://github.com/pmgl/microstudio/wiki/el-Advanced-microScript)
-* [Extending your exported game](https://github.com/pmgl/microstudio/wiki/el-Extending-Exported-Game)
-* [Creating Tutorials](https://github.com/pmgl/microstudio/wiki/el-Creating-Tutorials)
-* [Creating Libraries](https://github.com/pmgl/microstudio/wiki/el-Creating-Libraries)
-* [Creating Plug-ins](https://github.com/pmgl/microstudio/wiki/el-Creating-Plugins)
+* [Δικτύωση](https://github.com/pmgl/microstudio/wiki/el-Networking)
+* [microScript για προχωρημένους](https://github.com/pmgl/microstudio/wiki/el-Advanced-microScript)
+* [Επέκταση του εξαχθέντος παιχνιδιού](https://github.com/pmgl/microstudio/wiki/el-Extending-Exported-Game)
+* [Δημιουργώντας Tutorials](https://github.com/pmgl/microstudio/wiki/el-Creating-Tutorials)
+* [Δημιουργώντας βιβλιοθήκες](https://github.com/pmgl/microstudio/wiki/el-Creating-Libraries)
+* [Δημιουργώντας Plug-ins](https://github.com/pmgl/microstudio/wiki/el-Creating-Plugins)
