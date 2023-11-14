@@ -1,10 +1,10 @@
-Καλωσήλθατε στις οδηγίες χρήσης του microStudio. Οι πληροφορίες που θα βρείτε εδώ είναι διαθέσιμες και στην καρτέλα 'Documentation' όταν χρησιμοποιείτε το microStudio.
+Καλωσήλθατε στις οδηγίες χρήσης του microStudio. Οι πληροφορίες που θα βρείτε εδώ είναι διαθέσιμες και στην καρτέλα 'Documentation', όταν χρησιμοποιείτε το microStudio.
 
 # Περίληψη
 
 ### Βασικές αρχές
 
-* [Γρήγορη αρχή](https://github.com/pmgl/microstudio/wiki/el-Quickstart)
+* [Αρχίζοντας](https://github.com/pmgl/microstudio/wiki/el-Quickstart)
 * [Προγραμματισμός](https://github.com/pmgl/microstudio/wiki/el-Programming)
 * [API](https://github.com/pmgl/microstudio/wiki/el-API)
 
