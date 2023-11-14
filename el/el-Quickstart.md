@@ -2,13 +2,13 @@
 Περιλαμβάνει όλα τα εργαλεία που χρειάζεστε για να φτιάξετε το πρώτο σας παιχνίδι!
 Το **microStudio** προσφέρει:
 
-* a sprite editor (images, in pixel art)
-* a map editor (i.e. maps or levels)
-* a code editor to program in microScript, a simple yet powerful language
-* 100% online operation allowing you to test your game instantly at any time during its development
-* the possibility to easily install the game, finished or in progress, on smartphones and tablets
-* the ability to work with several people on the same project with instant synchronization
-* Community sharing features that allow you to explore others' projects, learn and reuse anything you want for your own project.
+* επεξεργαστή εικόνων και sprites
+* επεξεργαστή χαρτών (για τη δημιουργία επιπέδων και χαρτών σε παιχνίδι)
+* επεξεργαστή κώδικα για προγραμματισμό σε microScript, μια απλή αλλά ισχυρή γλώσσα
+* 100% διαδικτυακή λειτουργία που επιτρέπει τη δοκιμή του παιχνιδιού άμεσα κατά τη δημιουργία του
+* τη δυνατότητα για εύκολη εγκατάσταση του παιχνιδιού, είτε είναι έτοιμο είτε όχι, σε κινητά και tablet.
+* τη δυνατότητα για συνεργασία με άλλους σε ένα παιχνίδι με άμεσο συγχρονισμό
+* λειτουργία διαμοιρασμού χαρακτηριστικών και κώδικα με την κοινότητα, για να εξερευνήσετε παιχνίδια άλλων χρηστών, να μάθετε και να χρησιμοποιήσετε ό,τι θέλετε για τα δικά σας παιχνίδια
 
 # Quick start
 
