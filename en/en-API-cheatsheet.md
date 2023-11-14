@@ -143,7 +143,7 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 |asset_manager.loadJSON( path, callback )|Loads JSON as microScript object, returns a loader object and calls callback when ready|
 |asset_manager.loadText( path, callback )|Loads TXT as microScript string, returns a loader object and calls callback when ready|
 |asset_manager.loadCSV( path, callback )|Loads CSV as microScript string, returns a loader object and calls callback when ready|
-
+|asset_manager.loadMarkdown( path, callback )|Loads .md file as microScript string, returns a loader object and calls callback when ready|
 
 ## Misc
 

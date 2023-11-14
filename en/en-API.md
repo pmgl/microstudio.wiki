@@ -796,6 +796,29 @@ if loader.ready then
 end
 ```
 
+<!--- suggest_start asset_manager.loadMarkdown --->
+##### loader = asset_manager.loadMarkdown( "myfolder/mymdfile", callback )
+Initiates the loading of a .md file asset. The result will be a microScript string holding all the text of the file.
+<!--- suggest_end --->
+
+###### Example using a callback function
+```
+asset_manager.loadMarkdown("somefolder/mymdfile", function(text)
+    mytext = text
+  end)
+```
+
+###### Example using the loader object
+```
+loader = asset_manager.loadMarkdown("somefolder/mymdfile")
+
+(...)
+
+if loader.ready then
+  mytext = loader.text
+end
+```
+
 <!--- suggest_start asset_manager.loadModel --->
 ##### loader = asset_manager.loadModel( "myfolder/mymodelfile", callback )
 Initiates the loading of a 3D model. This only works if you have picked Babylon.js or micro3D as graphics engines for your project.
