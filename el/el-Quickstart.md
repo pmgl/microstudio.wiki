@@ -10,20 +10,19 @@
 * τη δυνατότητα για συνεργασία με άλλους σε ένα παιχνίδι με άμεσο συγχρονισμό
 * λειτουργία διαμοιρασμού χαρακτηριστικών και κώδικα με την κοινότητα, για να εξερευνήσετε παιχνίδια άλλων χρηστών, να μάθετε και να χρησιμοποιήσετε ό,τι θέλετε για τα δικά σας παιχνίδια
 
-# Quick start
+# Αρχίζοντας
 
-You can start by exploring projects made by other users, in the *Explore* section.
+Μπορείτε να αρχίσετε εξερευνώντας δημιουργίες άλλων χρηστών, στην ενότητα *Εξερεύνηση*.
 
-You can start creating as a guest, or you can directly set up an account. Choose a nickname (avoid using
-your real name), enter your email address (necessary in case you forget your password) and let's go!
+Μπορείτε να αρχίσετε να φτιάχνετε τα δικά σας παιχνίδια ως επισκέπτες, ή να φτιάξετε λογαριασμό. Διαλέξτε ένα ψευδώνυμο (αποφύγετε το πραγματικό σας όνομα), εισάγετε τη διεύθυνση email σας (απαραίτητο αν ξεχάσετε τον κωδικό) και είστε έτοιμοι!
 
-## First project
+## Πρώτο project
 
-You can either create a new empty project in the Create section, or choose an existing project in the Explorer section and click on the "Clone" button to create your own copy and start customizing it.
+Μπορείτε είτε να φτιάξετε ένα κενό project στην ενότητα Δημιουργία, ή να επιλέξετε ένα υπάρχον στην ενότητα Εξερεύνηση και να πατήσετε το κουμπί "Αντιγραφή", ώστε να φτιάξετε το δικό σας αντίγραφο και να μπορέσετε να το αλλάξετε.
 
-### Code
+### Κώδικας
 
-Once your project has been created, you are in the "Code" section. This is where you can start programming. Try to copy and paste the code below:
+Μόλις το project σας δημιουργηθεί, θα βρεθείτε στην ενότητα "Κώδικας". Εδώ είναι που μπορείτε να αρχίσετε να προγραμματίζετε. Δοκιμάστε να αντιγράψετε και να επικολλήσετε τον ακόλουθο κώδικα:
 
 ```lua
 draw = function()
@@ -31,13 +30,14 @@ draw = function()
 end
 ```
 
-### Execute
+### Εκτέλεση
 
-Then click on the Play button on the right-hand side of the screen. Your program starts and you see that the code above displays the project icon in the middle of the screen. Change the display coordinates (the digits 0 and 100) to see the position and dimensions of the icon vary.
+Στη συνέχεια πατήστε το κουμπί "Παίξε" στο δεξί μέρος της οθόνης. Το πρόγραμμα αρχίζει να τρέχει και μπορείτε να δείτε ότι ο κώδικας που μόλις γράψατε απεικονίζει το εικονίδιου του project στη μέση της οθόνης. Αλλάξτε τις παραμέτρους της εντολής draw (τα ψηφία 0 και 100) και δείτε τη θέση και το μέγεθος να διαφοροποιούνται.
 
-### Modify in real time
+### Αλλαγή σε πραγματικό χρόνο
 
-You can then make this first program more interactive, by copying and pasting the code below:
+Μπορείτε να κάνετε αυτό το πρώτο πρόγραμμα πιο διαδραστικό, αντιγράφοντας και επικολλώντας τον παρακάτω κώδικα:
+
 
 ```lua
 update = function()
@@ -53,9 +53,9 @@ draw = function()
 end
 ```
 
-This time the program allows you to move the project icon with the keyboard arrows. The meaning of the functions ```update``` and ```draw```, the test of the keyboard keys with ```keyboard```, the drawing on the screen with ```screen``` are all explained in detail later in this documentation.
+Αυτή τη φορά, το πρόγραμμα σας επιτρέπει να μετακινείτε το εικονίδιο με τα βελάκια στο πλητρολόγιο. Η σημασία των εντολών  ```update``` και ```draw```, ο έλεγχος του πληκτρολογίου με τον όρο ```keyboard```, η απεικόνιση στην οθόνη με τον όρο ```screen```, όλα αυτά εξηγούνται με λεπτομέρεια αργότερα στις οδηγίες χρήσης.
 
-You can also go to the Sprites section, click on the "icon" element and start editing the image. When you return to the Code section, you will see that your changes are instantly taken into account in the program currently running.
+Μπορείτε επίσης να μεταβείτε στην ενότητα Sprites, να πατήσετε το στοιχείο "icon" και να αλλάξετε την εικόνα. Όταν επιστρέψετε στην ενότητα "Κώδικας", θα δείτε ότι οι αλλαγές λήφθηκαν αυτόματα υπ' όψη στο πρόγραμμα τη στιγμή που εκτελείται.
 
 # Explore
 
