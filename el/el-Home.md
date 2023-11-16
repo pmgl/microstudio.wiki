@@ -9,7 +9,7 @@
 * [API](https://github.com/pmgl/microstudio/wiki/el-API)
 
 > #### Γρήγορη αναφορά
->  * [συνπτική καρτέλα microScript](https://github.com/pmgl/microstudio/wiki/el-microScript-cheatsheet)
+>  * [συνοπτική καρτέλα microScript](https://github.com/pmgl/microstudio/wiki/el-microScript-cheatsheet)
 >  * [συνοπτική καρτέλα API](https://github.com/pmgl/microstudio/wiki/el-API-cheatsheet)
 
 ### Γραφικά για προχωρημένους
