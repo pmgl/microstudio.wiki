@@ -2,105 +2,105 @@
 
 ## 'Bildschirm' anzeigen
 
-In *microStudio* wird der Bildschirm durch das vordefinierte Objekt "screen" dargestellt. Um Formen oder Bilder auf dem Bildschirm darzustellen, rufen Sie einfach Funktionen (auch *Methoden* genannt) auf diesem Objekt auf. Ein Beispiel:
+In *microStudio* wird der Bildschirm durch das vordefinierte Objekt "screen" dargestellt. Um Formen oder Bilder auf dem Bildschirm darzustellen, kannst du einfach Funktionen (auch *Methoden* genannt) von diesem Objekt aufrufen. Zum Beispiel:
 
 ```
 screen.setColor("#FFF")
-screen.fillRect(0,0,100,100,100)
+screen.fillRect(0,0,100,100)
 ```
-Der obige Code definiert die Zeichenfarbe als ```#FFF```, d. h. weiß (siehe Erläuterungen unten). Dann zeichnet er ein mit dieser Farbe gefülltes Rechteck, zentriert an den Koordinaten 0,0 des Bildschirms (d. h. der Mitte des Bildschirms), mit der Breite 100 und der Höhe 100.
+Der obige Code definiert die Zeichenfarbe als ```#FFF```, das steht für die Farbe Weiß (siehe Erläuterungen unten). Dann wir ein mit dieser Farbe gefülltes Rechteck gezeichnet. Zentriert auf die Koordinaten 0,0 des Bildschirms (d. h. Mitte des Bildschirms) und mit der Breite 100 und der Höhe 100.
 
 
-Um Ihnen die Arbeit zu erleichtern, skaliert *microStudio* die Bildschirmkoordinaten automatisch, unabhängig von der tatsächlichen Bildschirmauflösung. Die kleinste Anzeigegröße (Breite im Hochformat, Höhe im Querformat) ist per Konvention 200. Da der Ursprungspunkt (0,0) die Mitte des Bildschirms ist, wird die kleinste Abmessung also von -100 bis +100 gestaffelt. Die größte Dimension wird z. B. von -178 bis +178 (klassischer 16:9-Bildschirm), von -200 bis +200 (2:1-Bildschirm, längere, neuere Smartphones) usw. gestaffelt.
+Um dir die Arbeit zu erleichtern, skaliert *microStudio* die Bildschirmkoordinaten automatisch, unabhängig von der tatsächlichen Bildschirmauflösung. Die kürzeste Seite (Breite im Hochformat, Höhe im Querformat) ist immer auf 200 festgelegt.Der Koordinatenursprung (0,0) ist in der Mitte des Bildschirms. Damit hat die kürzere Seite einen Wertbereich von -100 bis +100. Die längere Seite hat einen Wertebereich von z. B. -178 bis +178 bei einem klassischen 16:9-Bildschirm oder -200 bis +200 bei einem 2:1-Bildschirm, längeren/neueren Smartphones usw..
 
 
 ![Bildschirmkoordinaten](img/screen_coordinates.png "Bildschirmkoordinaten")
 
-<small>*Zeichnungskoordinatensystem auf einem 16:9-Bildschirm im Hochformat und im Querformat*</small>
+<small>*Koordinatensystem auf einem 16:9-Bildschirm im Hochformat und im Querformat*</small>
 
 
-### Definieren Sie eine Farbe
+### Definieren einer Farbe
 <!--- suggest_start screen.setColor --->
 ##### screen.setColor( color)
 
-Definiert die Farbe, die für zukünftige Aufrufe von Zeichenfunktionen verwendet werden soll.
+Definiert die Farbe, die für die nächsten Zeichenfunktionen verwendet werden soll.
 
 <!--- suggest_end --->
 
-Die Farbe wird durch eine Zeichenkette definiert, also zwischen Anführungszeichen "". Sie wird im Allgemeinen durch ihre RGB-Komponenten beschrieben, d. h. eine Mischung aus Rot, Grün und Blau. Es sind mehrere Arten von Bewertungen möglich:
+Die Farbe wird durch einen String (Zeichenkette/Text) definiert, also in Anführungszeichen "". Sie wird meistens durch ihre RGB-Komponenten beschrieben, also eine Mischung aus Rot, Grün und Blau. Es gibt mehrere mögliche Formate:
 
-* "rgb(255,255,255)": (rgb für rot, grün, blau). Hier wird ein Wert für Rot, Grün und Blau angegeben, der zwischen 0 und maximal 255 liegt. "rgb(255,255,255)" ergibt Weiß, "rgb(255,0,0)" ergibt Hellrot, "rgb(0,255,0)" ergibt Grün usw. Um beim Kodieren eine Farbe einfacher auszuwählen, klicken Sie auf Ihre rgb-Farbe und halten Sie die Strg-Taste gedrückt, um den Farbwähler anzuzeigen.
-* "#FFF" oder "#FFFFFF": Diese Notation verwendet Hexadezimal, um die 3 Komponenten von Rot, Grün und Blau zu beschreiben. Hexadezimal ist ein Zahlennotationssystem zur "Basis 16", d. h. mit 16 Ziffern, von 0 bis 9 und dann von A bis F.
-* Es existieren weitere Notationen, die hier nicht beschrieben werden.
+* "rgb(255,255,255)": (rgb für rot, grün, blau). Hier wird ein Wert für Rot, Grün und Blau angegeben, der zwischen 0 und 255 liegt. "rgb(255,255,255)" ergibt Weiß, "rgb(255,0,0)" ergibt Hellrot, "rgb(0,255,0)" ergibt Grün usw. Um eine Farbe einfacher zu ändern, klicke auf die rgb-Farbe und halte die Strg-Taste gedrückt. Dadurch öffnet sich ein Farbwähler (Color Selector).
+* "#FFF" oder "#FFFFFF": Dieses Format verwendet Hexadezimalzahlen, um die 3 Komponenten von Rot, Grün und Blau zu beschreiben. Hexadezimalzahlen verwenden 16 Ziffern (anstatt 10 im Dezimalsystem), und zwar 0 bis 9 und A bis F.
+* Es gibt noch weitere Formate, die hier aber nicht weiter beschrieben werden.
 
 ### Bildschirm löschen
 <!--- suggest_start screen.clear --->
 ##### screen.clear()
-Löscht den Bildschirm (füllt ihn mit schwarzer Farbe).
+Löscht den Bildschirm (füllt ihn schwarz).
 <!--- suggest_end --->
 
 ### Zeichnen von Formen
 <!--- suggest_start screen.fillRect --->
 ##### screen.fillRect( x, y, width, height, color)
-Zeichnet ein gefülltes Rechteck, zentriert an den Koordinaten x und y, mit der angegebenen Breite und Höhe. Die Farbe ist optional, wenn sie weggelassen wird, wird die zuletzt verwendete Farbe wieder verwendet.
+Zeichnet eine rechteckige Fläche mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite (`width`) und Höhe (`height`). Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 ---
 
 <!--- suggest_start screen.fillRoundRect --->
 ##### screen.fillRoundRect( x, y, width, height, radius, color)
-Zeichnet ein gefülltes, abgerundetes Rechteck, zentriert an den Koordinaten x und y, mit der angegebenen Breite, Höhe und dem angegebenen Krümmungsradius. Die Farbe ist optional, wenn sie weggelassen wird, wird die zuletzt verwendete Farbe wieder verwendet.
+Zeichnet ein gefülltes, abgerundetes Rechteck mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite (`width`), Höhe (`height`) und dem Radius der Ecken (`radius`). Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 ---
 
 <!--- suggest_start screen.fillRound --->
-##### screen.fillRound( x, y, Breite, Höhe, Farbe)
-Zeichnet eine solide runde Form (eine Scheibe oder Ellipse, je nach den verwendeten Abmessungen), zentriert an den Koordinaten x und y, mit der angegebenen Breite und Höhe. Die Farbe ist optional, wenn sie weggelassen wird, wird die zuletzt verwendete Farbe wieder verwendet.
+##### screen.fillRound( x, y, width, height, color)
+Zeichnet eine runde Fläche (Kreis oder Ellipse) mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite (`width`) und Höhe (`height`). Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 <!--- suggest_start screen.drawRect --->
 ##### screen.drawRect( x, y, Breite, Höhe, Farbe)
-Zeichnet einen Rechteckumriss, zentriert an den Koordinaten x und y, mit der angegebenen Breite und Höhe. Die Farbe ist optional, wenn sie weggelassen wird, wird die zuletzt verwendete Farbe wieder verwendet.
+Zeichnet dem Umriss eines Rechtecks mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite (`width`) und Höhe (`height`). Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 ---
 
 <!--- suggest_start screen.drawRoundRect --->
 ##### screen.drawRoundRect( x, y, Breite, Höhe, Radius, Farbe)
-Zeichnet einen abgerundeten Rechteckumriss, zentriert an den Koordinaten x und y, mit der angegebenen Breite, Höhe und dem angegebenen Krümmungsradius. Die Farbe ist optional, wenn sie weggelassen wird, wird die zuletzt verwendete Farbe wieder verwendet.
+Zeichnet dem Umriss eines abgerundeten Rechtecks mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite (`width`), Höhe (`height`) und dem Radius der Ecken (`radius`). Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 ---
 
 <!--- suggest_start screen.drawRound --->
 ##### screen.drawRound( x, y, Breite, Höhe, Farbe)
-Zeichnet einen runden Umriss, zentriert an den Koordinaten x und y, mit der angegebenen Breite und Höhe. Die Farbe ist optional, wenn sie weggelassen wird, wird die zuletzt verwendete Farbe wieder verwendet.
+Zeichnet den Umriss einer runde Fläche (Kreis oder Ellipse) mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite (`width`) und Höhe (`height`). Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 <!--- suggest_start screen.drawLine --->
 ##### screen.drawLine( x1, y1, x2, y2, color )
-Zeichnet eine Linie, die die Punkte (x1,y1) und (x2,y2) verbindet. Die Farbe ist optional, wenn sie weggelassen wird, wird die zuletzt verwendete Farbe wieder verwendet.
+Zeichnet eine Linie, die die Punkte (x1,y1) und (x2,y2) verbindet. Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 <!--- suggest_start screen.fillPolygon --->
 ##### screen.fillPolygon( x1, y1, x2, y2, x3, y3, ... , Farbe )
-Füllt ein Polygon, das durch die als Argumente übergebene Liste von Punktkoordinaten definiert ist. Die Farbe ist optional, wenn sie weggelassen wird, wird die zuletzt verwendete Farbe wieder verwendet.
+Zeichnet die Fläche eines Polygons, das durch die übergebenen Punktkoordinaten definiert ist. Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
-Die Funktion kann auch ein Array als erstes Argument und eine Farbe als zweites Argument akzeptieren. In diesem Fall wird erwartet, dass das Array die Koordinaten der Punkte wie folgt enthält: ```screen.fillPolygon( [ x1, y1 , x2, y2, x3, y3 ... ], color )```.
+Die Funktion akzeptiert auch ein Array als erstes Argument und eine Farbe als zweites Argument. In diesem Fall muss das Array die Koordinaten wie folgt enthalten: ```screen.fillPolygon( [ x1, y1 , x2, y2, x3, y3 ... ], color )```.
 
 <!--- suggest_start screen.drawPolygon --->
 ##### screen.drawPolygon( x1, y1, x2, y2, x3, y3, ... , color )
-Zeichnet einen Polygonumriß, definiert durch die Liste der als Argumente übergebenen Punktkoordinaten. Die Farbe ist optional, wenn sie weggelassen wird, wird die zuletzt verwendete Farbe wiederverwendet.
+Zeichnet den Umriss eines Polygons, das durch die übergebenen Punktkoordinaten definiert ist. Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 
-Die Funktion kann auch ein Array als erstes Argument und eine Farbe als zweites Argument akzeptieren. In diesem Fall wird erwartet, dass das Array die Koordinaten der Punkte wie folgt enthält: ```screen.drawPolygon( [ x1, y1 , x2, y2, x3, y3 ... ], color )```.
+Die Funktion akzeptiert auch ein Array als erstes Argument und eine Farbe als zweites Argument. In diesem Fall muss das Array die Koordinaten wie folgt enthalten: ```screen.drawPolygon( [ x1, y1 , x2, y2, x3, y3 ... ], color )```.
 
 <!--- suggest_start screen.setLineWidth --->
 ##### screen.setLineWidth( width )
-Setzt die Linienbreite für alle nachfolgenden Linienzeichenoperationen (drawLine, drawPolygon, drawRect etc.). Die Standard-Linienbreite ist 1.
+Setzt die Linienbreite (engl. "line width") für alle nachfolgenden Zeichenoperationen (drawLine, drawPolygon, drawRect etc.). Die Standard-Linienbreite ist 1.
 <!--- suggest_end --->
 
 ### Sprites und Maps anzeigen
