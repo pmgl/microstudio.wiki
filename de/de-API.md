@@ -365,34 +365,34 @@ Mit dieser Funktion kannst Du den Mauszeiger ein- oder ausblenden.
 
 ## Eingaben, Steuerung
 
-Um Ihr Programm interaktiv zu gestalten, müssen Sie wissen, ob und wo der Benutzer eine Taste auf der Tastatur oder dem Joystick drückt oder den Touchscreen berührt. *microStudio* ermöglicht es Ihnen, den Status dieser verschiedenen Steuerungsschnittstellen zu kennen, und zwar über die Objekte ```Tastatur`` (für die Tastatur), ```Touch`` (für den Touchscreen / Maus), ```Maus`` (für Mauszeiger / Touchscreen) ```Gamepad`` (für den Controller).
+Um dein Programm interaktiv werden zu lassen, musst Du wissen, ob und wo der Benutzer eine Taste auf der Tastatur oder dem Joystick drückt oder den Touchscreen berührt. *microStudio* ermöglicht es dir, den Status dieser verschiedenen Eingabegeräte abzurufen. Und zwar über die Objekte `keyboard` (für die Tastatur), `touch` (für den Touchscreen / Maus), `mouse` (für Mauszeiger / Touchscreen) und `gamepad` (für den Controller).
 
 ##### Hinweis
-Das Objekt ```system.inputs`` hält nützliche Informationen darüber bereit, welche Eingabemethoden auf dem Hostsystem verfügbar sind:
+Das Objekt `system.inputs` enthält nützliche Informationen, welche Eingabegeräte auf dem Hostsystem verfügbar sind:
 
-|Field|Value|
+|Feld|Wert|
 |-|-|
-|system.inputs.keyboard|1 wenn angenommen wird, dass das System eine physische Tastatur hat, sonst 0|
+|system.inputs.keyboard|1 wenn das System eine physische Tastatur hat, sonst 0|
 |system.inputs.mouse|1 wenn das System eine Maus hat, 0 sonst|
 |system.inputs.touch|1 wenn das System einen Touchscreen hat, 0 sonst|
-|system.inputs.gamepad|1 wenn mindestens ein Gamepad an das System angeschlossen ist, 0 sonst (das Gamepad kann nur angeschlossen erscheinen, wenn der Benutzer eine Aktion darauf ausgeführt hat)|
+|system.inputs.gamepad|1 wenn mindestens ein Gamepad an das System angeschlossen ist, 0 sonst (das Gamepad wird nur erkannt, wenn der Benutzer eine Aktion damit ausgeführt hat)|
 
 
 ### Tastatureingaben
 <!--- suggest_start keyboard --->
-Tastatureingaben können mit dem ```Tastatur``-Objekt getestet werden.
+Tastatureingaben können mit dem `keyboard`-Objekt abgefragt werden.
 <!--- suggest_end --->
 
-##### Beispiel.
+##### Beispiel
 ```
 if keyboard.A then
-  // die Taste A ist gerade gedrückt
+  // die Taste A wird gedrückt
 end
 ```
 
-Beachten Sie beim Testen Ihres Projekts, dass es notwendig ist, zuerst in das Ausführungsfenster zu klicken, damit die Tastaturereignisse das Ausführungsfenster erreichen.
+Beachte beim Testen, dass du erst einmal in das Run-Fenster klicken musst, damit es die Tastaturereignisse erreichen.
 
-Der folgende Code zeigt die ID jeder gedrückten Tastaturtaste an. Er kann für Sie nützlich sein, um die Liste der Bezeichner zu erstellen, die Sie für Ihr Projekt benötigen.
+Der folgende Code zeigt die ID jeder gedrückten Taste an. Das ist hilfreich, um die genauen Tastenbezeichnungen herauszufinden, die Du für dein Projekt brauchst.
 
 ```
 draw = function()
@@ -400,18 +400,18 @@ draw = function()
   local y = 80
   for key in keyboard
     if keyboard[key] then
-      screen.drawText(taste,0,y,15, "#FFF")
+      screen.drawText(key,0,y,15, "#FFF")
       y -= 20
     end
   end
 end
 ```
-*microStudio* erzeugt für Sie einige nützliche generische Codes, wie UP, DOWN, LEFT und RIGHT, die je nach Tastaturlayout sowohl auf die Pfeiltasten als auch auf ZQSD / WASD reagieren.
+*microStudio* bietet auch einige nützliche generische Codes, wie UP, DOWN, LEFT und RIGHT, die je nach Tastaturlayout sowohl auf die Pfeiltasten als auch auf ZQSD / WASD reagieren.
 
-Um Sonderzeichen wie +, - oder sogar Klammern zu testen, müssen Sie die folgende Syntax verwenden: ```Tastatur["("]```, ```Tastatur["-"]```.
+Um Sonderzeichen wie +, - oder Klammern abzufragen, musst Du folgende Syntax verwenden: ```keyboard["("]```, ```keyboard["-"]```.
 
-##### Testen, ob gerade eine Taste gedrückt wurde
-Im Kontext der Funktion ```update()``` können Sie mit ```keyboard.press.<KEY>`` prüfen, ob eine Taste der Tastatur gerade vom Benutzer gedrückt wurde.
+##### Abfragen, ob genau jetzt eine Taste gedrückt wurde
+Innerhalb der Funktion ```update()``` kannst Du mit ```keyboard.press.<KEY>``` abfragen, ob eine Taste der Tastatur genau jetzt vom Benutzer gedrückt wurde.
 
 Beispiel:
 
@@ -421,8 +421,8 @@ if keyboard.press.A then
 end
 ```
 
-##### Testen, ob eine Taste gerade losgelassen wurde
-Im Kontext der Funktion ```update()``` können Sie mit ```keyboard.release.<KEY>`` prüfen, ob eine Taste der Tastatur gerade vom Benutzer losgelassen wurde.
+##### Abfragen, ob genau jetzt eine Taste losgelassen wurde
+Innerhalb der Funktion ```update()``` kannst Du mit ```keyboard.release.<KEY>`` abfragen, ob eine Taste der Tastatur genau jetzt vom Benutzer losgelassen wurde.
 
 Beispiel:
 
@@ -434,25 +434,25 @@ end
 
 
 <!--- suggest_start touch --->
-### Touch-Eingänge
+### Touch-Eingaben
 
-Die Touch-Eingänge können mit dem "touch"-Objekt getestet werden (das auch den Zustand der Maus meldet).
+Die Touch-Eingaben können mit dem "touch"-Objekt abgefragt werden (das auch den Status der Maus meldet).
 <!--- suggest_end --->
 
-|Field|Value|
+|Feld|Wert|
 |-|-|
-|touch.touching|Ist true, wenn der Benutzer den Bildschirm berührt, false wenn nicht|
-|touch.x|Position x, an der der Bildschirm berührt wird|
-|touch.y|Position y, an der der Bildschirm berührt wird
-|touch.touches|Falls Sie mehrere Berührungspunkte gleichzeitig berücksichtigen müssen, ist touch.touches eine Liste der aktuell aktiven Berührungspunkte
-|touch.press|true wenn ein Finger gerade begonnen hat, den Bildschirm zu berühren|
-|touch.release|true wenn der Finger gerade den Bildschirm verlassen hat|
+|touch.touching|1, wenn der Benutzer den Touchscreen berührt, 0 wenn nicht|
+|touch.x|x-Position, an der der Touchscreen berührt wird|
+|touch.y|y-Position, an der der Touchscreen berührt wird|
+|touch.touches|Falls Sie mehrere Berührungen gleichzeitig stattfinden, ist touch.touches eine Liste der aktuell aktiven Berührungspunkte|
+|touch.press|1, wenn eine Berührung genau jetzt begonnen hat|
+|touch.release|1, wenn eine Berührung genau jetzt beendet wurde|
 
 ```
 if touch.touching
-  // der Benutzer berührt den Bildschirm
+  // der Benutzer berührt den Touchscreen
 else
- // der Benutzer berührt den Bildschirm nicht
+ // der Benutzer berührt den Touchscreen nicht
 end
 ```
 
@@ -466,25 +466,25 @@ end
 Das obige Beispiel zeigt das Projektsymbol an jedem aktiven Berührungspunkt auf dem Bildschirm.  
 
 <!--- suggest_start mouse --->
-### Mauseingänge
+### Mauseingaben
 
 Die Mauseingaben können mit dem ```mouse``-Objekt (das auch Touch-Events meldet) getestet werden.
 <!--- suggest_end --->
 
-|Field|Value|
+|Feld|Wert|
 |-|-|
-|mouse.x|Position x des Mauszeigers
-|mouse.y|Position y des Mauszeigers
-|mouse.pressed|1 wenn eine beliebige Taste der Maus gedrückt ist, sonst 0|
-|mouse.left|1 wenn linke Maustaste gedrückt ist, 0 sonst|
-|mouse.right|1 wenn rechte Maustaste gedrückt ist, 0 sonst|
-|mouse.middle|1 wenn mittlere Maustaste gedrückt ist, 0 sonst|
-|mouse.press|true wenn gerade eine Maustaste gedrückt wurde|
-|mouse.release|true wenn eine Maustaste gerade losgelassen wurde|
+|mouse.x|x-Position des Mauszeigers|
+|mouse.y|y-Position des Mauszeigers|
+|mouse.pressed|1, wenn eine beliebige Taste der Maus gedrückt ist, sonst 0|
+|mouse.left|1, wenn linke Maustaste gedrückt ist, sonst 0|
+|mouse.right|1, wenn rechte Maustaste gedrückt ist, sonst 0|
+|mouse.middle|1, wenn mittlere Maustaste gedrückt ist, sonst 0|
+|mouse.press|1, wenn genau jetzt eine Maustaste gedrückt wurde, sonst 0|
+|mouse.release|1, wenn genau jetzt eine Maustaste losgelassen wurde, sonst 0|
 
 ### Controller-Eingaben (Gamepad)
 <!--- suggest_start gamepad --->
-Mit dem Objekt "gamepad" kann der Zustand der Tasten und Joysticks am Controller (Gamepad) getestet werden.
+Mit dem "gamepad"-Objekt können die Tasten und Joysticks am Controller (Gamepad) abgefragt werden.
 <!--- suggest_end --->
 
 ##### Beispiel
@@ -492,13 +492,13 @@ Mit dem Objekt "gamepad" kann der Zustand der Tasten und Joysticks am Controller
 if gamepad.UP then y += 1 end
 ```
 
-**Tipp**: Um eine vollständige Liste der Felder des "gamepad"-Objekts zu erhalten, geben Sie einfach "gamepad" in die Konsole ein, wenn Ihr Programm läuft.
+**Tipp**: Für eine vollständige Liste der Felder des "gamepad"-Objekts, gib einfach "gamepad" in die Konsole ein, wenn Dein Programm läuft.
 
-Genauso wie für Tastendrücke können Sie mit `gamepad.press.<BUTTON>` prüfen, ob eine Taste gerade gedrückt wurde oder mit `gamepad.release.<BUTTON>`, ob eine Taste gerade losgelassen wurde.
+Genauso wie für Tastendrücke kannst Du mit `gamepad.press.<BUTTON>` prüfen, ob eine Taste genau jetzt gedrückt oder mit `gamepad.release.<BUTTON>`, ob eine Taste genau jetzt losgelassen wurde.
 
 ## Sounds
 
-*microStudio* wird bald einen eigenen Bereich zum Erstellen von Sounds und Musik haben. In der Zwischenzeit ist es möglich, den *Piepser* zu verwenden, um Ihre Kreationen auf einfache Weise mit Sounds zu versehen.
+*microStudio* wird bald einen eigenen Bereich zum Erstellen von Sounds und Musik haben. Bis es soweit ist, kannst du den *Piepser* zu verwenden, um Ihre Kreationen auf einfache Weise mit Sounds zu versehen.
 
 <!--- suggest_start audio.beep --->
 ### audio.beep
