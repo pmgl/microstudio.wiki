@@ -21,9 +21,9 @@ Um dir die Arbeit zu erleichtern, skaliert *microStudio* die Bildschirmkoordinat
 
 ### Definieren einer Farbe
 <!--- suggest_start screen.setColor --->
-##### screen.setColor( color)
+##### screen.setColor(color)
 
-Definiert die Farbe, die für die nächsten Zeichenfunktionen verwendet werden soll.
+Definiert die Farbe `color`, die für die nächsten Zeichenfunktionen verwendet werden soll.
 
 <!--- suggest_end --->
 
@@ -42,57 +42,57 @@ Löscht den Bildschirm und füllt ihn in der übergebenen `farbe`. Wenn keine `f
 ### Zeichnen von Formen
 <!--- suggest_start screen.fillRect --->
 ##### screen.fillRect( x, y, width, height, color)
-Zeichnet eine rechteckige Fläche mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite (`width`) und Höhe (`height`). Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
+Zeichnet eine rechteckige Fläche mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite `width` und Höhe `height`. Die Farbe `color` ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 ---
 
 <!--- suggest_start screen.fillRoundRect --->
 ##### screen.fillRoundRect( x, y, width, height, radius, color)
-Zeichnet ein gefülltes, abgerundetes Rechteck mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite (`width`), Höhe (`height`) und dem Radius der Ecken (`radius`). Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
+Zeichnet ein gefülltes, abgerundetes Rechteck mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite `width`, Höhe `height` und dem Radius der Ecken `radius`. Die Farbe `color` ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 ---
 
 <!--- suggest_start screen.fillRound --->
 ##### screen.fillRound( x, y, width, height, color)
-Zeichnet eine runde Fläche (Kreis oder Ellipse) mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite (`width`) und Höhe (`height`). Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
+Zeichnet eine runde Fläche (Kreis oder Ellipse) mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite `width` und Höhe `height`. Die Farbe `color` ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 <!--- suggest_start screen.drawRect --->
 ##### screen.drawRect( x, y, Breite, Höhe, Farbe)
-Zeichnet dem Umriss eines Rechtecks mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite (`width`) und Höhe (`height`). Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
+Zeichnet dem Umriss eines Rechtecks mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite `width` und Höhe `height`. Die Farbe `color` ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 ---
 
 <!--- suggest_start screen.drawRoundRect --->
-##### screen.drawRoundRect( x, y, Breite, Höhe, Radius, Farbe)
-Zeichnet dem Umriss eines abgerundeten Rechtecks mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite (`width`), Höhe (`height`) und dem Radius der Ecken (`radius`). Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
+##### screen.drawRoundRect( x, y, width, height, radius, color)
+Zeichnet dem Umriss eines abgerundeten Rechtecks mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite `width`, Höhe `height` und dem Radius der Ecken `radius`. Die Farbe `color` ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 ---
 
 <!--- suggest_start screen.drawRound --->
-##### screen.drawRound( x, y, Breite, Höhe, Farbe)
-Zeichnet den Umriss einer runde Fläche (Kreis oder Ellipse) mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite (`width`) und Höhe (`height`). Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
+##### screen.drawRound( x, y, width, height, color)
+Zeichnet den Umriss einer runde Fläche (Kreis oder Ellipse) mit Mittelpunkt an den Koordinaten `x` und `y`, mit der gegebenen Breite `width` und Höhe `height`. Die Farbe `color` ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 <!--- suggest_start screen.drawLine --->
 ##### screen.drawLine( x1, y1, x2, y2, color )
-Zeichnet eine Linie, die die Punkte (x1,y1) und (x2,y2) verbindet. Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
+Zeichnet eine Linie, die die Punkte (x1,y1) und (x2,y2) verbindet. Die Farbe `color` ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 <!--- suggest_start screen.fillPolygon --->
-##### screen.fillPolygon( x1, y1, x2, y2, x3, y3, ... , Farbe )
-Zeichnet die Fläche eines Polygons, das durch die übergebenen Punktkoordinaten definiert ist. Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
+##### screen.fillPolygon( x1, y1, x2, y2, x3, y3, ... , color )
+Zeichnet die Fläche eines Polygons, das durch die übergebenen Punktkoordinaten definiert ist. Die Farbe `color` ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 Die Funktion akzeptiert auch ein Array als erstes Argument und eine Farbe als zweites Argument. In diesem Fall muss das Array die Koordinaten wie folgt enthalten: ```screen.fillPolygon( [ x1, y1 , x2, y2, x3, y3 ... ], color )```.
 
 <!--- suggest_start screen.drawPolygon --->
 ##### screen.drawPolygon( x1, y1, x2, y2, x3, y3, ... , color )
-Zeichnet den Umriss eines Polygons, das durch die übergebenen Punktkoordinaten definiert ist. Die Farbe (`color`) ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
+Zeichnet den Umriss eines Polygons, das durch die übergebenen Punktkoordinaten definiert ist. Die Farbe `color` ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
 
