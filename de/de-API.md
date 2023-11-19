@@ -134,7 +134,7 @@ Das obige Beispiel zeichnet den Frame 0 des Sprites "sprite1".
 
 <!--- suggest_start screen.drawSpritePart --->
 ##### screen.drawSpritePart( sprite, part_x, part_y, part_width, part_height, x, y, width, height)
-("part" = "Teil")
+*("part" = "Teil")*
 
 Zeichnet einen Teil eines Sprites. Der erste Parameter ist der dem Namen des Sprites (ein String), zum Beispiel ```"Icon"```. Die nächsten 4 Parameter definieren die Koordinaten eines Rechtecks innerhalb des Sprites, das tatsächlich auf den Bildschirm gemalt werden soll (Vorsicht: (0,0) ist hier die linke obere Ecke des Sprites). Die letzten 4 Parameter sind die gleichen wie bei ```drawSprite```.
 <!--- suggest_end --->
@@ -148,7 +148,7 @@ Die Höhe kann, wie im obigen Beispiel, weggelassen werden. In diesem Fall wird 
 
 <!--- suggest_start screen.drawMap --->
 ##### screen.drawMap( map, x, y, width, height )
-("map" = "Karte")
+*("map" = "Karte")*
 
 Zeichnet eine der Maps, die du im Abschnitt *Maps* erstellt hast. Der erste Parameter ist der Namen der anzuzeigenden Karte (ein String), z.B. ```"map1"```. Dann folgen die x,y-Koordinaten, wo die Karte angezeigt werden soll (die Karte wird auf diesen Koordinaten zentriert). Dann die Breite `width` und Höhe `height`, die die Karte auf dem Bildschirm haben soll.
 <!--- suggest_end --->
@@ -172,7 +172,7 @@ screen.drawText("Hallo!",0,0,30, "#FFF")
 
 <!--- suggest_start screen.setFont --->
 ##### screen.setFont( font_name )
-("set" = "setzen", "font" = "Schriftart")
+*("set" = "setzen", "font" = "Schriftart")*
 Definiert die Schriftart, die bei Aufrufen von ```drawText``` verwendet werden soll.
 
 **Verfügbare Schriftarten in der aktuellen Version**: AESystematic, Alkhemikal, AlphaBeta, Arpegius, Awesome, BitCell, Blocktopia, Comicoro, Commodore64, DigitalDisco, Edunline, EnchantedSword, EnterCommand, Euxoi, FixedBold, GenericMobileSystem, GrapeSoda, JupiterCrash, Kapel, KiwiSoda, Litebulb8bit, LycheeSoda, MisterPixel, ModernDos, NokiaCellPhone, PearSoda, PixAntiqua, PixChicago, PixelArial, PixelOperator, Pixellari, Pixolde, PlanetaryContact, PressStart2P, RainyHearts, RetroGaming, Revolute, Romulus, Scriptorium, Squarewave, Thixel, Unbalanced, UpheavalPro, VeniceClassic, ZXSpectrum, Zepto
@@ -333,22 +333,33 @@ screen.setDrawAnchor(-1,-1) // die Zeichenkoordinaten werden jetzt als die linke
 screen.setDrawAnchor(0,0)   // Standardwert, alle Formen werden zentriert auf die Koordinaten gezeichnet
 ```
 
+<!--- suggest_start screen.setBlending --->
+##### screen.setBlending( blending )
+
+Definiert den Compositing-Modus, also wie folgende Zeichenoperationen mit den schon gezeichneten Formen zusammengeführt oder überlagert werden. 
+Kann zB auf `normal` oder `additive` gesetzt werden.
+<!--- suggest_end --->
+
+Du kannst alle Compositing-Modi verwenden, die in der HTML5-Canvas-Spezifikation unter `setBlending` definiert sind.
+Mehr Informationen unter: https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation
 
 
 <!--- suggest_start screen.width --->
 ##### screen.width
-("width" = "Breite")
-Das Feld "width" des Objekts screen hat als Wert die aktuelle Bildschirmbreite (immer 200, wenn der Bildschirm im Hochformat ist, siehe *screen coordinates*).
+*("width" = "Breite")*
+Das Feld "width" des Objekts screen hat als Wert die aktuelle Bildschirmbreite (200 im Hochformat, siehe *Bildschirmkoordinaten*).
 <!--- suggest_end --->
 
 <!--- suggest_start screen.height --->
 ###### screen.height
-Das Feld "height" des Objekts screen hat als Wert die aktuelle Höhe des Bildschirms (immer 200, wenn sich der Bildschirm im Querformat befindet, siehe *screen coordinates*).
+*("height" = "Höhe")*
+Das Feld "height" des Objekts screen hat als Wert die aktuelle Bildschirmhöhe (200 im Querformat, siehe *Bildschirmkoordinaten*).
 <!--- suggest_end --->
 
 <!--- suggest_start screen.setCursorVisible --->
 ##### screen.setCursorVisible( visible )
-Mit dieser Funktion können Sie den Mauszeiger ein- oder ausblenden.
+*("visible" = "sichtbar")*
+Mit dieser Funktion kannst Du den Mauszeiger ein- oder ausblenden.
 <!--- suggest_end --->
 
 
