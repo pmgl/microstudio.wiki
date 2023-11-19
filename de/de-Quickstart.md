@@ -60,7 +60,7 @@ Diesmal erlaubt Dir das Programm das Projektsymbol mit den Tastaturpfeilen zu ve
 
 Du kannst auch in den Abschnitt *Sprites* gehen, auf das Element "icon" klicken und mit der Bearbeitung des Bildes beginnen. Wenn Du in den Abschnitt *Code* zurückkehrst, wirst Du sehen, dass Deine Änderungen sofort in dem gerade laufenden Programm berücksichtigt werden.
 
-#Erkunden
+# Erkunden
 
 Der Hauptbereich *Erkunden* ermöglicht es Dir Projekte zu entdecken die von anderen Benutzern erstellt wurden. Du kannst Beispiele für Spiele, wiederverwendbare Vorlagen, Sprite-Bibliotheken in verschiedenen Stilen und Themen finden. Wenn Du dich für ein bestimmtes Projekt interessierst kannst Du es klonen, d.h. eine vollständige Kopie davon erstellen die Du dann verändern und für Deine eigenen Zwecke wiederverwenden kannst.
 
@@ -133,7 +133,7 @@ end
 
 In den meisten Fällen wird ```draw``` 60 mal pro Sekunde aufgerufen. Aber manche Computer oder Tablets können ihre Bildschirme mehr als 60 Mal pro Sekunde aktualisieren. Es kann auch vorkommen, dass das Gerät, auf dem das Programm läuft, überlastet ist und den Bildschirm nicht 60 Mal pro Sekunde auffrischen kann. In diesem Fall wird die Funktion ```draw``` weniger oft aufgerufen. Das ist der Grund, warum ```update``` und ```draw``` zwei getrennte Funktionen sind: egal was passiert, ```update``` wird genau 60 Mal pro Sekunde aufgerufen; und wenn ```draw``` aufgerufen wird, ist es Zeit, den Bildschirm neu zu zeichnen.
 
-###Ausführung
+### Ausführung
 
 Im Bereich "Code" kannst Du im rechten Teil des Bildschirms Dein Programm in Aktion sehen, während Du weiterhin den Quellcode änderst. Um das Programm zu starten, klicke einfach auf die Schaltfläche <i class=" fas fa-play"></i>. Du kannst die Ausführung Deines Programms jederzeit unterbrechen, indem Du auf die Schaltfläche <i class="fas fa-pause"></i> klickst.
 
