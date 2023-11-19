@@ -172,6 +172,7 @@ screen.drawText("Hallo!",0,0,30, "#FFF")
 
 <!--- suggest_start screen.setFont --->
 ##### screen.setFont( font_name )
+("set" = "setzen", "font" = "Schriftart")
 Definiert die Schriftart, die bei Aufrufen von ```drawText``` verwendet werden soll.
 
 **Verfügbare Schriftarten in der aktuellen Version**: AESystematic, Alkhemikal, AlphaBeta, Arpegius, Awesome, BitCell, Blocktopia, Comicoro, Commodore64, DigitalDisco, Edunline, EnchantedSword, EnterCommand, Euxoi, FixedBold, GenericMobileSystem, GrapeSoda, JupiterCrash, Kapel, KiwiSoda, Litebulb8bit, LycheeSoda, MisterPixel, ModernDos, NokiaCellPhone, PearSoda, PixAntiqua, PixChicago, PixelArial, PixelOperator, Pixellari, Pixolde, PlanetaryContact, PressStart2P, RainyHearts, RetroGaming, Revolute, Romulus, Scriptorium, Squarewave, Thixel, Unbalanced, UpheavalPro, VeniceClassic, ZXSpectrum, Zepto
@@ -183,6 +184,37 @@ screen.setFont("BitCell")
 
 **Tip**: die globale Variable ```Fonts``` ist ein Array aller in microStudio verfügbaren Schriftarten.
 
+
+<!--- suggest_start screen.loadFont --->
+##### screen.loadFont( font_name )
+Läd die Schriftart mit dem Namen `font_name`. (macht sie einsatzbereit)
+Nutze `screen.isFontReady` bevor du sie verwendest. (siehe unten)
+<!--- suggest_end --->
+
+```
+screen.loadFont("DigitalDisco")
+```
+<!--- suggest_start screen.isFontReady --->
+##### screen.isFontReady( font_name )
+Gibt 1 (wahr) zurück, wenn die Schriftart geladen und einsatzbereit ist. Stelle sicher, dass `screen.loadFont` vorher aufgerufen wird, ansonsten wird die Schriftart nie geladen.
+<!--- suggest_end --->
+Das Argument `font_name` kann weggelassen werden. I diesem Fall wird geprüft, ob die aktuelle Schriftart geladen ist. (Die Standard Schriftart oder die Schriftart aus dem letzten Aufruf von `screen.setFont( font_name )`).
+
+```
+if screen.isFontReady() then
+  // die Standard-Schriftart wurde geladen
+  screen.drawText("Mein Text!",0,0,50)
+end
+
+// lade "DigitalDisco"
+screen.loadFont("DigitalDisco") 
+
+// stelle s sicher, dass die Schriftart geladen ist, bevor sie genutzt wird
+if screen.isFontReady("DigitalDisco")
+  screen.setFont("DigitalDisco")
+  screen.drawText("Mehr Text",0,50,20)
+end
+```
 
 <!--- suggest_start screen.textWidth --->
 ##### screen.textWidth( text, size )
