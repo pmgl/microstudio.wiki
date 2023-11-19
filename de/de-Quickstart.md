@@ -1,5 +1,3 @@
-*Die Übersetzung ist in Arbeit, bitte entschuldige Fehler.*
-
 **microStudio** ist eine integrierte Entwicklungsumgebung für Videospiele.
 Es enthält alle Werkzeuge die Du zum Erstellen Deines ersten Videospiels benötigen!
 
