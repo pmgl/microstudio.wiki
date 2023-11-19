@@ -422,7 +422,7 @@ end
 ```
 
 ##### Abfragen, ob genau jetzt eine Taste losgelassen wurde
-Innerhalb der Funktion ```update()``` kannst Du mit ```keyboard.release.<KEY>`` abfragen, ob eine Taste der Tastatur genau jetzt vom Benutzer losgelassen wurde.
+Innerhalb der Funktion ```update()``` kannst Du mit ```keyboard.release.<KEY>``` abfragen, ob eine Taste der Tastatur genau jetzt vom Benutzer losgelassen wurde.
 
 Beispiel:
 
@@ -436,7 +436,7 @@ end
 <!--- suggest_start touch --->
 ### Touch-Eingaben
 
-Die Touch-Eingaben können mit dem "touch"-Objekt abgefragt werden (das auch den Status der Maus meldet).
+Die Touch-Eingaben können mit dem ```touch```-Objekt abgefragt werden (das auch den Status der Maus meldet).
 <!--- suggest_end --->
 
 |Feld|Wert|
@@ -468,7 +468,7 @@ Das obige Beispiel zeigt das Projektsymbol an jedem aktiven Berührungspunkt auf
 <!--- suggest_start mouse --->
 ### Mauseingaben
 
-Die Mauseingaben können mit dem ```mouse``-Objekt (das auch Touch-Events meldet) getestet werden.
+Die Mauseingaben können mit dem ```mouse```-Objekt (das auch Touch-Events meldet) getestet werden.
 <!--- suggest_end --->
 
 |Feld|Wert|
