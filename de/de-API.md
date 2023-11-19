@@ -108,34 +108,35 @@ Setzt die Linienbreite (engl. "line width") für alle nachfolgenden Zeichenopera
 <!--- suggest_start screen.drawSprite --->
 ##### screen.drawSprite( sprite, x, y, width, height)
 
-Zeichnet eines der Sprites, die Sie im Abschnitt *Sprites* erstellt haben, auf den Bildschirm. Der erste Parameter ist eine Zeichenkette, die dem Namen des anzuzeigenden Sprites entspricht, z.B. ```Icon"```. Dann folgen die x,y-Koordinaten, wo das Sprite angezeigt werden soll (das Sprite wird auf diesen Koordinaten zentriert). Dann die Breite und Höhe der Anzeige.
+Zeichnet ein Sprite (ein Bild), das Du im Abschnitt *Sprites* erstellt hast. Der erste Parameter ist der Name des Sprites (ein String), z.B. ```"Icon"```. Dann folgen die x,y-Koordinaten, wo das Sprite angezeigt werden soll (das Sprite wird auf diesen Koordinaten zentriert). Dann die Breite `width` und Höhe `height`, die das Sprite auf dem Bildschirm haben soll.
 <!--- suggest_end --->
 
 ```
-screen.drawSprite("icon",0,50,50,50)
+screen.drawSprite("icon",0,50,50)
 ```
-Die Höhe kann, wie im obigen Beispiel, weggelassen werden. In diesem Fall wird die Höhe anhand der Breite und der Proportionen des Sprites berechnet.
+Die Höhe 'height` kann, wie im obigen Beispiel, weggelassen werden. In diesem Fall wird die Höhe anhand der Breite und der Proportionen des Sprites berechnet.
 
 ##### Animierte Sprites
 
-Animierte Sprites zeichnen automatisch den richtigen Frame entsprechend der Animationseinstellungen. Sie können den aktuellen Frame eines Sprites (z.B. um die Animation neu zu starten) auf diese Weise setzen:
+Animierte Sprites zeichnen automatisch den richtigen Frame entsprechend der Animationseinstellungen. Du kannst den aktuellen Frame eines Sprites (z.B. um die Animation neu zu starten) folgendermaßen setzen:
 
 ```
 sprites["sprite1"].setFrame(0) // 0 ist der Index des ersten Frames
 ```
 
-Sie können auch einen bestimmten Animationsframe Ihres Sprites zeichnen, indem Sie "." und den Index des gewünschten Frames anhängen:
+Du kannst auch einen bestimmten Frame deines Sprites zeichnen, indem du "." und den Index des gewünschten Frames anhängst:
 
 ```
-screen.drawSprite("sprite1.0",0,50,50,50)
+screen.drawSprite("sprite1.0",0,50,50)
 ```
 
-Das obige Beispiel zeichnet das Frame 0 des Sprites "sprite1".
+Das obige Beispiel zeichnet den Frame 0 des Sprites "sprite1".
 
 <!--- suggest_start screen.drawSpritePart --->
 ##### screen.drawSpritePart( sprite, part_x, part_y, part_width, part_height, x, y, width, height)
+("part" = "Teil")
 
-Zeichnet einen Teil eines Sprites auf den Bildschirm. Der erste Parameter ist ein String, der dem Namen des anzuzeigenden Sprites entspricht, zum Beispiel ```Icon``. Die nächsten 4 Parameter definieren die Koordinate eines Sub-Rechtecks des Sprites, das tatsächlich auf den Bildschirm gemalt werden soll (Koordinate 0,0 ist die linke obere Ecke des Sprites). Die letzten 4 Parameter sind die gleichen wie bei ```drawSprite```.
+Zeichnet einen Teil eines Sprites. Der erste Parameter ist der dem Namen des Sprites (ein String), zum Beispiel ```"Icon"```. Die nächsten 4 Parameter definieren die Koordinaten eines Rechtecks innerhalb des Sprites, das tatsächlich auf den Bildschirm gemalt werden soll (Vorsicht: (0,0) ist hier die linke obere Ecke des Sprites). Die letzten 4 Parameter sind die gleichen wie bei ```drawSprite```.
 <!--- suggest_end --->
 
 ```
@@ -146,19 +147,21 @@ Die Höhe kann, wie im obigen Beispiel, weggelassen werden. In diesem Fall wird 
 ---
 
 <!--- suggest_start screen.drawMap --->
-##### screen.drawMap( map , x , y , width , height )
-Zeichnet eine der Karten, die Sie im Abschnitt *Maps* erstellt haben, auf den Bildschirm. Der erste Parameter ist eine Zeichenkette, die dem Namen der anzuzeigenden Karte entspricht, zum Beispiel ```Map1``. Dann folgen die x,y-Koordinaten, wo die Karte angezeigt werden soll (die Karte wird auf diesen Koordinaten zentriert). Dann die Breite und Höhe der Anzeige.
+##### screen.drawMap( map, x, y, width, height )
+("map" = "Karte")
+
+Zeichnet eine der Maps, die du im Abschnitt *Maps* erstellt hast. Der erste Parameter ist der Namen der anzuzeigenden Karte (ein String), z.B. ```"map1"```. Dann folgen die x,y-Koordinaten, wo die Karte angezeigt werden soll (die Karte wird auf diesen Koordinaten zentriert). Dann die Breite `width` und Höhe `height`, die die Karte auf dem Bildschirm haben soll.
 <!--- suggest_end --->
 
 ```
-screen.drawMap("map1",0,0,300,200)
+screen.drawMap("map1", 0, 0, 300, 200)
 ```
 
 ### Text anzeigen
 
 <!--- suggest_start screen.drawText --->
-##### screen.drawText( text, x, y, size, &lt;color&gt; )
-Zeichnet Text auf den Bildschirm. Der erste Parameter ist der anzuzeigende Text, dann die x- und y-Koordinaten, wo der Text zentriert werden soll, dann die Größe (Höhe) des Textes. Der letzte Parameter ist die Zeichenfarbe, er kann weggelassen werden, in diesem Fall wird die zuletzt definierte Farbe wieder verwendet.
+##### screen.drawText( text, x, y, size, color )
+Zeichnet Text auf den Bildschirm. Der erste Parameter ist der anzuzeigende Text (ein String), dann die x- und y-Koordinaten (Mittelpunkt des Textes), dann die Schriftgröße `size` des Textes. Der letzte Parameter ist die Farbe `color`, er kann weggelassen werden. In diesem Fall wird die zuletzt definierte Farbe wieder verwendet.
 <!--- suggest_end --->
 
 ```
@@ -169,7 +172,7 @@ screen.drawText("Hallo!",0,0,30, "#FFF")
 
 <!--- suggest_start screen.setFont --->
 ##### screen.setFont( font_name )
-Definiert die Schriftart, die bei zukünftigen Aufrufen von ```drawText`` verwendet werden soll.
+Definiert die Schriftart, die bei Aufrufen von ```drawText``` verwendet werden soll.
 
 **Verfügbare Schriftarten in der aktuellen Version**: AESystematic, Alkhemikal, AlphaBeta, Arpegius, Awesome, BitCell, Blocktopia, Comicoro, Commodore64, DigitalDisco, Edunline, EnchantedSword, EnterCommand, Euxoi, FixedBold, GenericMobileSystem, GrapeSoda, JupiterCrash, Kapel, KiwiSoda, Litebulb8bit, LycheeSoda, MisterPixel, ModernDos, NokiaCellPhone, PearSoda, PixAntiqua, PixChicago, PixelArial, PixelOperator, Pixellari, Pixolde, PlanetaryContact, PressStart2P, RainyHearts, RetroGaming, Revolute, Romulus, Scriptorium, Squarewave, Thixel, Unbalanced, UpheavalPro, VeniceClassic, ZXSpectrum, Zepto
 <!--- suggest_end --->
@@ -178,12 +181,12 @@ Definiert die Schriftart, die bei zukünftigen Aufrufen von ```drawText`` verwen
 screen.setFont("BitCell")
 ```
 
-**Tip**: die globale Variable ```Fonts`` ist ein Array aller in microStudio verfügbaren Schriftarten
+**Tip**: die globale Variable ```Fonts``` ist ein Array aller in microStudio verfügbaren Schriftarten.
 
 
 <!--- suggest_start screen.textWidth --->
 ##### screen.textWidth( text, size )
-Gibt die Breite des angegebenen Textes zurück, wenn er auf dem Bildschirm mit der angegebenen Größe gezeichnet wird.
+Gibt die Breite des Textes zurück, wenn er auf dem Bildschirm mit der angegebenen Schriftgröße `size` gezeichnet wird.
 <!--- suggest_end --->
 
 ```
