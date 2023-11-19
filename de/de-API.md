@@ -280,60 +280,64 @@ screen.fillRect(0,0,20,20)
 ```
 Das Rechteck im obigen Beispiel wird mit einem Offset von 50,50 gezeichnet.
 
-Vergessen Sie nicht, die Verschiebung auf 0,0 zurückzusetzen, wenn Sie die Verschiebung von Zeichenoperationen beenden wollen.
+Achte darauf, den Offset wieder auf den Standardwert (0,0) zu setzen nachdem du die verschobenen Elemente gezeichnet hast.
 ```
 screen.setTranslation(0,0)
 ```
 
 <!--- suggest_start screen.setDrawRotation --->
-##### screen.setDrawRotation( angle)
-Legt einen Rotationswinkel für die nächsten Zeichenoperationen fest. Der Winkel wird in Grad angegeben.
+##### screen.setDrawRotation( angle )
+Legt einen Rotationswinkel 'angle' für die nächsten Zeichenoperationen fest. Der Winkel wird in Grad angegeben.
 <!--- suggest_end --->
 
 ```
 screen.setDrawRotation(45)
 screen.drawSprite ("icon",0,0,100)
 ```
-Das obige Beispiel zeigt das Projektsymbol, um 45 Grad gekippt.
+Das obige Beispiel zeigt das Projektsymbol um 45 Grad gedreht an.
 
-Vergessen Sie nicht, den Drehwinkel nach der Benutzung wieder auf 0 zu setzen!
+Achte darauf, den Drehwinkel danach wieder zurück auf 0 zu setzen.
 ```
-screen.setDrawRotation(0) // setzt den Rotationswinkel auf seinen Standardwert zurück
+screen.setDrawRotation(0) // setzt den Rotationswinkel auf den Standardwert 0 zurück
 ```
 
 <!--- suggest_start screen.setDrawScale --->
 ##### screen.setDrawScale( x, y)
-Definiert einen Skalierungsfaktor für das Zeichnen der nächsten Elemente auf dem Bildschirm. ```x``` definiert den Skalierungsfaktor auf der x-Achse und ```y`` den Skalierungsfaktor auf der y-Achse. Ein Wert von 2 bewirkt eine Verdoppelung der Darstellung. Ein Wert von -1 erlaubt es z.B., ein Sprite zu spiegeln (mirror), horizontal (x) oder vertikal (y).
+Definiert einen Skalierungsfaktor für das Zeichnen der nächsten Elemente. `x` definiert den Skalierungsfaktor auf der x-Achse und `y` den auf der y-Achse. Ein Wert von 2 bedeutet eine Verdoppelung der Größe. Ein Wert von -1 spiegelt ein Sprite horizontal (x) oder vertikal (y).
 <!--- suggest_end --->
 
 ```
 screen.setDrawScale(1,-1)
-screen.drawSprite ("icon",0,0,100)
+screen.drawSprite("icon",0,0,100)
 ```
-Das obige Beispiel zeigt das Projektsymbol, das vertikal ausgegeben wird.
+Das obige Beispiel zeigt das Projektsymbol vertikal gespiegelt.
 
-Vergessen Sie nicht, den Skalierungsfaktor nach der Verwendung wieder auf 1,1 zu setzen!
+Achte darauf, den Skalierungsfaktor nach der Verwendung wieder auf (1,1) zu setzen.
 ```
-screen.setDrawScale(1,1) // setzt den Skalierungsfaktor auf seinen Standardwert zurück.
+screen.setDrawScale(1,1) // setzt den Skalierungsfaktor auf den Standardwert zurück.
 ```
 
 <!--- suggest_start screen.setDrawAnchor --->
 ##### screen.setDrawAnchor( anchor_x, anchor_y )
-Standardmäßig betrachten alle Zeichenoperationen Ihre Koordinaten als Mittelpunkt der zu zeichnenden Form. Sie können dies ändern, indem Sie
-screen.setDrawAnchor( anchor_x, anchor_y )` ändern, um einen anderen Ankerpunkt für das Zeichnen von Formen anzugeben.
+*("Anchor" = "Anker")*
+Standardmäßig werden alle Formen auf den Ankerpunkt (x,y) zentriert gezeichnet, x und y beschreiben den Mittelpunkt der Form.
+Mit dieser Funktion kannst du einen anderen Ankerpunkt für das Zeichnen von Formen definieren.
 
 <!--- suggest_end --->
-Auf der x-Achse kann der Ankerpunkt auf -1 (linke Seite Ihrer Form), 0 (Mitte Ihrer Form), 1 (rechte Seite Ihrer Form) oder einen beliebigen Zwischenwert gesetzt werden. Auf der y-Achse kann der Ankerpunkt auf -1 (Unterseite Ihrer Form), 0 (Mitte Ihrer Form), 1 (Oberseite Ihrer Form) oder einen beliebigen Zwischenwert gesetzt werden.
+In x-Richtung kann der Ankerpunkt auf -1 (linke Seite Ihrer Form), 0 (Mitte Ihrer Form), 1 (rechte Seite Ihrer Form) oder einen beliebigen Zwischenwert gesetzt werden. In y-Richtung kann der Ankerpunkt auf -1 (Unterseite Ihrer Form), 0 (Mitte Ihrer Form), 1 (Oberseite Ihrer Form) oder einen beliebigen Zwischenwert gesetzt werden.
 
 Beispiele
 ```
-screen.setDrawAnchor(-1,0) // nützlich, um Text links auszurichten
-screen.setDrawAnchor(-1,-1) // Ihre Zeichenkoordinaten werden jetzt als die linke untere Ecke Ihrer Form interpretiert.
-screen.setDrawAnchor(0,0) // Standardwert, alle Formen werden zentriert auf Ihre Koordinaten gezeichnet
+screen.setDrawAnchor(-1,0)  // nützlich, um Text linksbündig auszurichten
+screen.setDrawAnchor(-1,-1) // die Zeichenkoordinaten werden jetzt als die linke untere Ecke Ihrer Form interpretiert.
+screen.setDrawAnchor(0,0)   // Standardwert, alle Formen werden zentriert auf die Koordinaten gezeichnet
 ```
+
+
 
 <!--- suggest_start screen.width --->
 ##### screen.width
+("width" = "Breite")
 Das Feld "width" des Objekts screen hat als Wert die aktuelle Bildschirmbreite (immer 200, wenn der Bildschirm im Hochformat ist, siehe *screen coordinates*).
 <!--- suggest_end --->
 
