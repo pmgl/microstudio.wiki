@@ -35,8 +35,8 @@ Die Farbe wird durch einen String (Zeichenkette/Text) definiert, also in Anführ
 
 ### Bildschirm löschen
 <!--- suggest_start screen.clear --->
-##### screen.clear()
-Löscht den Bildschirm (füllt ihn schwarz).
+##### screen.clear(farbe)
+Löscht den Bildschirm und füllt ihn in der übergebenen `farbe`. Wenn keine `farbe` definiert ist, wird er schwarz gefüllt.
 <!--- suggest_end --->
 
 ### Zeichnen von Formen
