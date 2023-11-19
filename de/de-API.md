@@ -228,57 +228,57 @@ width = screen.textWidth( "Mein Text", 20 )
 ### Zeichnungsparameter
 <!--- suggest_start screen.setAlpha --->
 ##### screen.setAlpha
-Definiert den Gesamtdeckungsgrad für alle später aufgerufenen Zeichenfunktionen. Der Wert 0 entspricht einer totalen Transparenz (unsichtbare Elemente) und der Wert 1 entspricht einer totalen Opazität (die gezeichneten Elemente verdecken vollständig, was darunter liegt).
+Definiert den Deckungsgrad "Alpha" für die folgenden Zeichenfunktionen. Der Wert 0 bedeutet völlige Transparenz (unsichtbare Elemente) und der Wert 1 entsprechend volle Deckkraft (die gezeichneten Elemente verdecken vollständig, was darunter liegt).
 <!--- suggest_end --->
 
 ```
 screen.setAlpha(0.5) // die nächsten gezeichneten Elemente werden halbtransparent sein
 ```
 
-Wenn Sie diese Funktion verwenden, um einige Elemente mit ein wenig Transparenz zu zeichnen, vergessen Sie nicht, den Alpha-Parameter auf seinen Standardwert zurückzusetzen:
+Achte darauf, den Alpha-Wert wieder auf den Standardwert 1 zu setzen nachdem du durchsichtige Elemente gezeichnet hast. 
 
 ```
-screen.setAlpha(1) // der Standardwert, totale Deckkraft
+screen.setAlpha(1) // der Standardwert, volle Deckkraft
 ```
 
 ---
 
 <!--- suggest_start screen.setLinearGradient --->
 ##### screen.setLinearGradient(x1, y1, x2, y2, color1, color2)
-Definiert die Zeichenfarbe als linearen Farbverlauf, d. h. einen Gradienten. ```x1 und y1`` sind die Koordinaten des Startpunktes des Farbverlaufs. ```x2 und y2`` sind die Koordinaten des Endpunktes des Farbverlaufs. ```Farbe1`` ist die Startfarbe (siehe ```setColor``` für die Farbwerte). "Farbe2" ist die Ankunftsfarbe.
+Definiert einen linearen Farbverlauf, d. h. einen Gradienten. `x1` und `y1` definieren den Startpunkt des Gradienten, `x2` und `y2` den Endpunkt. `color1` ist die Farbe am Startpunkt und "color2" die Farbe am Endpunkt (siehe `setColor` für die Farbwerte).
 <!--- suggest_end --->
 
 ```
 screen.setLinearGradient(0,100,0,-100, "#FFF", "#F00")
 screen.fillRect(0,0,screen.width,screen.height)
 ```
-Das obige Beispiel erzeugt einen Farbverlauf von Weiß nach Rot, vom oberen bis zum unteren Rand des Bildschirms, und füllt dann den Bildschirm mit diesem Farbverlauf.
+Das obige Beispiel erzeugt einen Farbverlauf von Weiß `#FFF` nach Rot `#F00`, vom oberen bis zum unteren Rand des Bildschirms und füllt dann den Bildschirm mit diesem Farbverlauf.
 
 ---
 
 <!--- suggest_start screen.setRadialGradient --->
 ##### screen.setRadialGradient( x, y, radius, color1, color2)
-Definiert die Zeichenfarbe als radialen Farbverlauf, d.h. einen Verlauf in Form eines Kreises. ```x``` und ```y`` sind die Koordinaten des Mittelpunktes des Kreises. ```Radius``` ist der Radius des Kreises. ```Farbe1`` ist die Farbe in der Mitte des Kreises (siehe ```setColor`` für die Farbwerte). ```Farbe2`` ist die Farbe am Umfang des Kreises.
+Definiert einen radialen Farbverlauf, d.h. einen kreisförmigen Verlauf. `x` und `y` sind die Koordinaten des Mittelpunktes des Kreises, `radius` ist der Kreisradius. `color1` ist die Farbe im Kreismittelpunkt, `color2` ist die Farbe am Rand des Kreises (siehe `setColor` für die Farbwerte).
 <!--- suggest_end --->
 
 ```
 screen.setRadialGradient(0,0,100, "#FFF", "#F00")
 screen.fillRect(0,0,screen.width,screen.height)
 ```
-Das obige Beispiel erzeugt einen Farbverlauf von Weiß in der Mitte des Bildschirms in Richtung Rot an den Rändern des Bildschirms und füllt dann den Bildschirm mit diesem Farbverlauf.
+Das obige Beispiel erzeugt einen Farbverlauf von Weiß in der Mitte des Bildschirms nach Rot an den Rändern des Bildschirms und füllt dann den Bildschirm mit diesem Farbverlauf.
 
 ---
 
 <!--- suggest_start screen.setTranslation --->
 ##### screen.setTranslation( tx, ty )
-Legt die Translation der Bildschirmkoordinaten für die nachfolgenden Zeichenoperationen fest.
+Legt eine Verschiebung (Translation, Offset) der Bildschirmkoordinaten für die nachfolgenden Zeichenoperationen fest.
 <!--- suggest_end --->
 
 ```
 screen.setTranslation(50,50)
 screen.fillRect(0,0,20,20)
 ```
-Das Rechteck im obigen Beispiel wird mit einem Offset von 50,50 gezeichnet
+Das Rechteck im obigen Beispiel wird mit einem Offset von 50,50 gezeichnet.
 
 Vergessen Sie nicht, die Verschiebung auf 0,0 zurückzusetzen, wenn Sie die Verschiebung von Zeichenoperationen beenden wollen.
 ```
