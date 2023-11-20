@@ -853,6 +853,7 @@ Gibt die verstrichene Zeit seit dem 1. Januar 1970 in Millisekunden zurück.
 
 
 ## Storage
+*(dt.: Speicher)*
 Das Objekt `storage` ermöglicht die dauerhafte Speicherung Deiner Anwendungsdaten. Du kannst es nutzen, um Spielstände, Highscores oder andere Statusinformationen über dein Spiel oder Projekt zu speichern.
 
 <!--- suggest_start storage.set --->
