@@ -281,7 +281,7 @@ for i=0 bis 10000
 end
 ```
 
-*# Operatoren
+## Operatoren
 
 Hier ist die Liste der binären Operatoren in *microScript* (ohne Vergleiche, die bereits oben erwähnt wurden)
 
