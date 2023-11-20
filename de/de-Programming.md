@@ -1,11 +1,11 @@
 # microScript
 
-**microScript** ist eine einfache Sprache, die von Lua inspiriert ist. Hier sind einige allgemeine Prinzipien, die von microScript verwendet werden:
+**microScript** ist eine einfache, von Lua inspirierte Sprache. Hier sind einige allgemeine Prinzipien, die in microScript gelten:
 
-* die Variablen sind standardmäßig global. Um eine lokale Variable zu definieren, verwenden Sie das Schlüsselwort "local".
+* die Variablen sind standardmäßig global. Um eine lokale Variable zu definieren, verwende das Schlüsselwort (keyword) "local".
 * Zeilenumbrüche haben keine besondere Bedeutung, sie werden als Leerzeichen betrachtet.
-* in microScript gibt es keinen Wert ```null``, ``nil`` oder ``undefined``. Jede undefinierte oder Null-Variable ist gleich ```0``.
-* In microScript gibt es keinen booleschen Typ. ```0``` ist falsch und alles, was nicht ```0``` ist, ist wahr.
+* in microScript gibt es keinen Wert `null`, `nil` oder `undefined`. Jede undefinierte oder Null-Variable ist gleich `0`.
+* In microScript gibt es keinen booleschen Typ. `0` ist falsch (false) und alles, was nicht `0` ist, ist wahr (true).
 * Es gibt keinen Ausführungsfehler oder eine Ausnahme in microScript. Jede Variable, die nicht definiert ist, gibt ```0`` zurück. Das Aufrufen eines Wertes, der keine Funktion ist, als Funktion gibt den Wert selbst zurück.
 
 ## Variablen
