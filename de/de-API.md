@@ -2,7 +2,7 @@
 
 ## 'Bildschirm' anzeigen
 
-In *microStudio* wird der Bildschirm durch das vordefinierte Objekt "screen" dargestellt. Um Formen oder Bilder auf dem Bildschirm darzustellen, kannst du einfach Funktionen (auch *Methoden* genannt) von diesem Objekt aufrufen. Zum Beispiel:
+In *microStudio* wird der Bildschirm durch das vordefinierte Objekt "screen" dargestellt. Um Formen oder Bilder auf dem Bildschirm zu zeichnen, kannst du einfach Funktionen (auch *Methoden* genannt) von diesem Objekt aufrufen. Zum Beispiel:
 
 ```
 screen.setColor("#FFF")
