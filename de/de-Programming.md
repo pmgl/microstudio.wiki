@@ -365,7 +365,7 @@ Das random-Objekt dient zur Erzeugung von Pseudo-Zufallszahlen. Es ist möglich,
 |-|-|
 |`list.length`|Erhält die Länge der Liste (Anzahl der Elemente in der Liste).|
 |`list.push(element)`|Hängt das Element an das Ende der Liste an|
-|`list.insert(element)`Fügt ein Element an den Anfang der Liste ein|
+|`list.insert(element)|`Fügt ein Element an den Anfang der Liste ein|
 |`list.insertAt(element,index)`|Fügt ein Element am angegebenen Index in die Liste ein|
 |`list.indexOf(element)`|Gibt die Position des Elements in der Liste zurück (0 für das erste Element, 1 für das zweite Element ...). Gibt -1 zurück, wenn das Element nicht in der Liste gefunden wird.
 |`list.contains(element)`|Returnt 1 (true), wenn `Element` in der Liste ist, oder 0 (false), wenn das Element nicht in der Liste gefunden werden kann|
