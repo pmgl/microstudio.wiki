@@ -1,5 +1,5 @@
 **microStudio** ist eine integrierte Entwicklungsumgebung für Videospiele.
-Es enthält alle Werkzeuge die Du zum Erstellen Deines ersten Videospiels benötigen!
+Es enthält alle Werkzeuge die Du zum Erstellen Deines ersten Videospiels benötigst!
 
 **microStudio** bietet alle folgenden Möglichkeiten:
 * einen Sprite-Editor (Bilder, in Pixel-Art)
@@ -8,11 +8,11 @@ Es enthält alle Werkzeuge die Du zum Erstellen Deines ersten Videospiels benöt
 * 100%iger Online-Betrieb der es Dir erlaubt Dein Spiel zu jedem Zeitpunkt der Entwicklung sofort zu testen
 * die Möglichkeit das fertige oder in Entwicklung befindliche Spiel einfach auf Smartphones und Tablets zu installieren
 * die Möglichkeit mit mehreren Personen an demselben Projekt zu arbeiten, mit sofortiger Synchronisation
-* Community-Sharing-Funktionen die es Dir erlaubt die Projekte anderer zu erkunden, zu lernen, und alles was Du möchtest für Dein eigenes Projekt wiederzuverwenden
+* Community-Sharing-Funktionen die es Dir erlaubt, die Projekte anderer zu erkunden, zu lernen, und alles was Du möchtest für Dein eigenes Projekt wiederzuverwenden
 
 # Schnellstart
 
-Im Bereich *Erkunden* kannst Du damit beginnen Projekte zu erforschen die von anderen Benutzern erstellt wurden.
+Im Bereich *Erkunden* kannst Du damit beginnen, Projekte zu erforschen die von anderen Benutzern erstellt wurden.
 
 Um mit dem Erstellen eines Spiels zu beginnen ist es empfehlenswert, aber nicht notwendig, ein Konto zu erstellen. Wähle einen Spitznamen (vermeide die Verwendung
 deines echten Namen), gib Deine E-Mail-Adresse ein (notwendig falls Du Dein Passwort vergessen hast, muss bestätigt werden um publizieren zu können) und los geht's!
