@@ -347,13 +347,13 @@ Mehr Informationen unter: https://developer.mozilla.org/en-US/docs/Web/API/Canva
 <!--- suggest_start screen.width --->
 ##### screen.width
 *("width" = "Breite")*
-Das Feld "width" des Objekts screen hat als Wert die aktuelle Bildschirmbreite (200 im Hochformat, siehe *Bildschirmkoordinaten*).
+Der Parameter `width` des Objekts screen hat als Wert die aktuelle Bildschirmbreite (200 im Hochformat, siehe *Bildschirmkoordinaten*).
 <!--- suggest_end --->
 
 <!--- suggest_start screen.height --->
 ###### screen.height
 *("height" = "Höhe")*
-Das Feld "height" des Objekts screen hat als Wert die aktuelle Bildschirmhöhe (200 im Querformat, siehe *Bildschirmkoordinaten*).
+Der Parameter `height` des Objekts screen hat als Wert die aktuelle Bildschirmhöhe (200 im Querformat, siehe *Bildschirmkoordinaten*).
 <!--- suggest_end --->
 
 <!--- suggest_start screen.setCursorVisible --->
@@ -370,7 +370,7 @@ Um dein Programm interaktiv werden zu lassen, musst Du wissen, ob und wo der Ben
 ##### Hinweis
 Das Objekt `system.inputs` enthält nützliche Informationen, welche Eingabegeräte auf dem Hostsystem verfügbar sind:
 
-|Feld|Wert|
+|Parameter|Wert|
 |-|-|
 |system.inputs.keyboard|1 wenn das System eine physische Tastatur hat, sonst 0|
 |system.inputs.mouse|1 wenn das System eine Maus hat, 0 sonst|
@@ -436,10 +436,10 @@ end
 <!--- suggest_start touch --->
 ### Touch-Eingaben
 
-Die Touch-Eingaben können mit dem ```touch```-Objekt abgefragt werden (das auch den Status der Maus meldet).
+Die Touch-Eingaben können mit dem `touch`-Objekt abgefragt werden (das auch den Status der Maus meldet).
 <!--- suggest_end --->
 
-|Feld|Wert|
+|Parameter|Wert|
 |-|-|
 |touch.touching|1, wenn der Benutzer den Touchscreen berührt, 0 wenn nicht|
 |touch.x|x-Position, an der der Touchscreen berührt wird|
@@ -468,10 +468,10 @@ Das obige Beispiel zeigt das Projektsymbol an jedem aktiven Berührungspunkt auf
 <!--- suggest_start mouse --->
 ### Mauseingaben
 
-Die Mauseingaben können mit dem ```mouse```-Objekt (das auch Touch-Events meldet) getestet werden.
+Die Mauseingaben können mit dem `mouse`-Objekt (das auch Touch-Events meldet) getestet werden.
 <!--- suggest_end --->
 
-|Feld|Wert|
+|Parameter|Wert|
 |-|-|
 |mouse.x|x-Position des Mauszeigers|
 |mouse.y|y-Position des Mauszeigers|
@@ -492,7 +492,7 @@ Mit dem "gamepad"-Objekt können die Tasten und Joysticks am Controller (Gamepad
 if gamepad.UP then y += 1 end
 ```
 
-**Tipp**: Für eine vollständige Liste der Felder des "gamepad"-Objekts, gib einfach "gamepad" in die Konsole ein, wenn Dein Programm läuft.
+**Tipp**: Für eine vollständige Parameterliste des `gamepad`-Objekts, gib einfach "gamepad" in die Konsole ein, wenn Dein Programm läuft.
 
 Genauso wie für Tastendrücke kannst Du mit `gamepad.press.<BUTTON>` prüfen, ob eine Taste genau jetzt gedrückt oder mit `gamepad.release.<BUTTON>`, ob eine Taste genau jetzt losgelassen wurde.
 
@@ -500,9 +500,71 @@ Genauso wie für Tastendrücke kannst Du mit `gamepad.press.<BUTTON>` prüfen, o
 
 *microStudio* wird bald einen eigenen Bereich zum Erstellen von Sounds und Musik haben. Bis es soweit ist, kannst du den *Piepser* zu verwenden, um Ihre Kreationen auf einfache Weise mit Sounds zu versehen.
 
+*microStudio* currently allows you to play sounds and music you have imported to your project (as WAV files and MP3 files) or to create sounds programmatically using the legacy *beeper*.
+
+### Play Sound
+<!--- suggest_start audio.playSound --->
+##### audio.playSound( name, volume, pitch, pan, loop )
+Spielt den Sound, mit den optionalen Einstellungen ab. 
+<!--- suggest_end --->
+
+##### arguments
+|Argument|Beschreibung|
+|-|-|
+|name|Name des Sounds der abgespielt werden soll (aus dem Sound-Tab in deinem Projekt)|
+|volume|[optional] Die Lautstärke mit der der Sound abgespielt werden soll. Wertebereich von 0 bis 1|
+|pitch|[optional] Die Tonhöhe mit der der Sound abgespielt werden soll. 1 ist der Standardwert|
+|pan|[optional] Die Position im Stereopanorama, an der der Sound abgespielt werden soll. -1 = Links, 1 = Rechts|
+|loop|[optional] Setze loop auf 1 (true) um den Sound im Loop abzuspielen|
+
+Der Funktionsaufruf gibt ein Objekt zurück. Mit diesem Objekt lassen sich die Wiedergabeparameter ändern, während der Sound wiedergegeben wird:
+
+##### Beispiel
+```
+my_sound = audio.playSound("soundname")
+my_sound.setVolume(0.5)
+```
+
+|Funktion|Beschreibung|
+|-|-|
+|my_sound.setVolume(volume)|Ändert die Lautstärke (Wertebereich von 0 bis 1)|
+|my_sound.setPitch(pitch)|Ändert die Tonhöhe (Standardwert ist 1)|
+|my_sound.setPan(pan)|Ändert die Panoramaposition (-1 = Links,  1 = Rechts)|
+|my_sound.stop()|Stoppt die Wiedergabe|
+
+### Play Music
+<!--- suggest_start audio.playMusic --->
+##### audio.playMusic( name, volume, loop )
+Spielt eine Musikdatei, mit den optionalen Einstellungen ab. 
+<!--- suggest_end --->
+
+##### Parameter
+|Patameter|Beschreibung|
+|-|-|
+|name|Name der Musikdatei die abgespielt werden soll (aus dem Sound-Tab in deinem Projekt)|
+|volume|[optional] Die Lautstärke mit der die Musik abgespielt werden soll. Wertebereich von 0 bis 1|
+|loop|[optional] Setze loop auf 1 (true) um die Musik im Loop abzuspielen|
+
+Der Funktionsaufruf gibt ein Objekt zurück. Mit diesem Objekt lassen sich die Wiedergabeparameter ändern, während die Musik wiedergegeben wird:
+
+##### Beispiel
+```
+my_music = audio.playMusic("musicname")
+my_music.setVolume(0.5)
+```
+
+|Funktion|Beschreibung|
+|-|-|
+|my_music.setVolume(volume)|Ändert die Lautstärke (Wertebereich von 0 bis 1)|
+|my_music.stop()|Stoppt die Wiedergabe|
+|my_music.play()|Nimmt die Wiedergabe wieder auf, wenn sie vorher gestoppt wurde|
+|my_music.getPosition()|Gibt die aktuellen Wiedergabezeit/-position in Sekunden zurück|
+|my_music.getDuration()|Gibt die Dauer der Musikdatei zurück|
+
+
 <!--- suggest_start audio.beep --->
 ### audio.beep
-Spielt einen Ton ab, der durch die als Parameter übergebene Zeichenkette beschrieben wird.
+Spielt einen Ton ab, der durch die als Parameter übergebene Zeichenkette (String) beschrieben wird.
 
 ```
 audio.beep("C E G")
@@ -516,68 +578,69 @@ Ausführlicheres Beispiel und Erklärungen in der Tabelle unten:
 |Befehl|Beschreibung|
 |-|-|
 |saw| gibt den Typ des Klangerzeugers (Klangfarbe) an, mögliche Werte: saw, sine, square, noise|
-|duration|gefolgt von einer Anzahl von Millisekunden gibt die Dauer der Noten an
-|tempo|gefolgt von einer Anzahl von Noten pro Minute, gibt das Tempo an
-|span|gefolgt von einer Zahl zwischen 1 und 100, gibt den Prozentsatz des Haltens jeder Note an|
+|duration|gefolgt von einer Zahl, die die Dauer der Note in Millisekunden angibt|
+|tempo|gefolgt von einer Zahl, die das Tempo in bpm (beats per minute) angibt|
+|span|gefolgt von einer Zahl zwischen 1 und 100, die die Haltedauer der Note in Prozent angibt|
 |volume|gefolgt von einer Zahl zwischen 0 und 100, stellt die Lautstärke ein
-|C|oder D, E, F usw. gibt eine zu spielende Note an. Es ist auch möglich, die Oktave anzugeben, z. B. C5 für das C der 5. Oktave der Tastatur.
-|loop|, gefolgt von einer Zahl, gibt an, wie oft die folgende Sequenz wiederholt werden muss. Die Sequenz endet mit dem Schlüsselwort ```Ende`` Beispiel: ```Schleife 4 C4 E G Ende``; die Zahl 0 bedeutet, dass die Schleife unendlich oft wiederholt werden muss.
+|C|oder D, E, F usw. gibt eine zu spielende Note an. Es ist auch möglich, die Oktave anzugeben, z. B. C5 für das C der 5. Oktave der Klaviatur.
+|loop|, gefolgt von einer Zahl, die angibt, wie oft die folgende Sequenz wiederholt werden soll. Die Sequenz endet mit dem Schlüsselwort `end` Beispiel: `Loop 4 C4 E G end`; die Zahl 0 bedeutet, dass die Schleife unendlich oft wiederholt werden soll.
 
 <!--- suggest_start audio.cancelBeeps --->
 ### audio.cancelBeeps
-Bricht alle Töne ab, die vom *Piepser* gespielt werden. Nützlich, um den Ton stumm zu schalten, nachdem eine Musikschleife gestartet wurde.
+Stoppt alle beeps die grad vom *beeper* gespielt werden. Das hilft um z.B. den Ton stumm zu schalten, nachdem eine Musikschleife gestartet wurde.
 <!--- suggest_end --->
 
 ## Sprite-Methoden
-Ihr Programm kann auf die Sprites Ihres Projekts zugreifen, die in einem vordefinierten Objekt ```Sprites`` gespeichert sind:
+Dein Programm kann auf die Sprites deines Projekts zugreifen. Diese sind einem vordefinierten Objekt `sprites` gespeichert:
 
 ```
 mysprite = sprites["icon"]
 ```
 
-Sie können dann auf verschiedene Felder und Methoden Ihres Sprites zugreifen:
+Du kannst dann auf verschiedene Parameter und Methoden deines Sprites zugreifen:
 
-|field/method|description|
+|Parameter/Methode|descBeschreibungription|
 |-|-|
-|```mysprite.width```Die Breite des Sprites in Pixel
-|```mysprite.height``|Die Höhe des Sprites in Pixeln|
-|```mysprite.ready``|1 wenn das Sprite vollständig geladen ist, sonst 0|
-|```mysprite.name``|Name des Sprites
+|`mysprite.width`|Breite des Sprites in Pixeln|
+|`mysprite.height`|Höhe des Sprites in Pixeln|
+|`mysprite.ready`|1 wenn das Sprite vollständig geladen ist, sonst 0|
+|`mysprite.name`|Name des Sprites|
 
-*Hinweis: Andere Felder und native Methoden können derzeit verfügbar erscheinen, wenn Sie ein Sprite-Objekt in der Konsole untersuchen. Solche undokumentierten Felder und Methoden können in Zukunft kaputt gehen, verlassen Sie sich also nicht zu sehr auf sie!
+*Hinweis: Es können auch andere Parameter und native Methoden erscheinen, wenn Du ein Sprite-Objekt in der Konsole untersuchst. Solche undokumentierten Parameter und Methoden können in Zukunft verschwinden, verlasse Dich sich also nicht zu sehr auf sie!*
 
 ## Map-Methoden
-Ihr Programm kann auf die Maps Ihres Projekts zugreifen, die in einem vordefinierten Objekt ```Maps`` gespeichert sind:
+Dein Programm kann auf die Maps (Karten) deines Projekts zugreifen. Diese sind einem vordefinierten Objekt `Maps` gespeichert:
 
 ```
 mymap = maps["map1"]
 ```
 
-Sie können dann auf verschiedene Felder und Methoden Ihrer Map zugreifen:
+Du kannst dann auf verschiedene Parameter und Methoden deiner Map zugreifen:
 
-|Feld/Methode|Beschreibung|
+|Parameter/Methode|Beschreibung|
 |-|-|
-|```mymap.width``|Die Breite der Karte in Zellen|
-|```mymap.height``|Die Höhe der Karte in Zellen|
-|```mymap.block_width```Die Breite der Kartenzelle in Pixel|
-|```mymap.block_height``|Die Höhe der Kartenzelle in Pixel|
-|```mymap.ready``|1 wenn die Karte vollständig geladen ist, sonst 0|
-|```mymap.name``|Name der Karte|
-|```mymap.get(x,y)```|Gibt den Namen des Sprites in Zelle (x,y) zurück; Koordinatenursprung ist (0,0), unten links in der Karte. Gibt 0 zurück, wenn die Zelle leer ist|
-|```mymap.set(x,y,name)```|Setzt ein neues Sprite in Zelle (x,y) ; Koordinatenursprung ist (0,0), befindet sich unten links in der Map. Der dritte Parameter ist der Name des Sprites.
-|```mymap.clone()```|Returnt eine neue Map, die eine vollständige Kopie von mymap ist.``
+|`mymap.width`|Breite der Map in Zellen|
+|`mymap.height`|Höhe der Map in Zellen|
+|`mymap.block_width`|Breite der Map-Zelle in Pixel|
+|`mymap.block_height`|Höhe der Map-Zelle in Pixel|
+|`mymap.ready`|1 wenn die Map vollständig geladen ist, sonst 0|
+|`mymap.name`|Name der Map|
+|`mymap.get(x,y)`|Gibt den Namen des Sprites in Zelle (x,y) zurück; Der Koordinatenursprung (0,0) ist unten links in der Map. Gibt 0 zurück, wenn die Zelle leer ist|
+|`mymap.set(x,y,name)`|Setzt ein neues Sprite in Zelle (x,y); Der Koordinatenursprung (0,0) ist unten links in der Map. Der dritte Parameter ist der Name des Sprites.
+|`mymap.clone()`|Gibt eine neue Map zurück, die eine vollständige Kopie von `mymap` ist.|
 
-*Hinweis: Andere Felder und native Methoden können derzeit verfügbar erscheinen, wenn Sie ein Map-Objekt in der Konsole untersuchen. Solche undokumentierten Felder und Methoden können in Zukunft kaputt gehen, verlassen Sie sich also nicht zu sehr auf sie!
+*Hinweis: Es können auch andere Parameter und native Methoden erscheinen, wenn Du ein Sprite-Objekt in der Konsole untersuchst. Solche undokumentierten Parameter und Methoden können in Zukunft verschwinden, verlasse Dich sich also nicht zu sehr auf sie!*
+
 
 ## System
-Das Objekt ```System`` erlaubt den Zugriff auf die Funktion ```time``, die die verstrichene Zeit in Millisekunden (seit dem 1. Januar 1970) zurückgibt. Vor allem aber ermöglicht sie, zu verschiedenen Zeiten aufgerufen, die Messung von Zeitdifferenzen.
+Das Objekt `system` erlaubt den Zugriff auf die Funktion `time`, die die verstrichene Zeit in Millisekunden seit dem 1. Januar 1970 zurückgibt. Vor allem aber ermöglicht sie die Messung von Zeitdifferenzen, wenn man sie zu verschiedenen Zeitpunkten aufruft.
 
 <!--- suggest_start system.time --->
 ### system.time()
-Liefert die verstrichene Zeit in Millisekunden (seit 1. Januar 1970)
+Gibt die verstrichene Zeit in Millisekunden seit dem 1. Januar 1970 zurück
 <!--- suggest_end --->
 
-## Speicherung
+## Storage
 Das ````Storage``-Objekt ermöglicht die dauerhafte Speicherung Ihrer Anwendungsdaten. Sie können es verwenden, um den Benutzerfortschritt, Highscores oder andere Statusinformationen über Ihr Spiel oder Projekt zu speichern.
 
 <!--- suggest_start storage.set --->
