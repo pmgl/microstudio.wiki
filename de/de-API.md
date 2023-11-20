@@ -8,7 +8,7 @@ In *microStudio* wird der Bildschirm durch das vordefinierte Objekt "screen" dar
 screen.setColor("#FFF")
 screen.fillRect(0,0,100,100)
 ```
-Der obige Code definiert die Zeichenfarbe als ```#FFF```, das steht für die Farbe Weiß (siehe Erläuterungen unten). Dann wir ein mit dieser Farbe gefülltes Rechteck gezeichnet. Zentriert auf die Koordinaten 0,0 des Bildschirms (d. h. Mitte des Bildschirms) und mit der Breite 100 und der Höhe 100.
+Der obige Code definiert die Zeichenfarbe als ```#FFF```, das steht für die Farbe Weiß (siehe Erläuterungen unten). Dann wird ein mit dieser Farbe gefülltes Rechteck gezeichnet. Zentriert auf die Koordinaten 0,0 des Bildschirms (d. h. Mitte des Bildschirms) und mit der Breite 100 und der Höhe 100.
 
 
 Um dir die Arbeit zu erleichtern, skaliert *microStudio* die Bildschirmkoordinaten automatisch, unabhängig von der tatsächlichen Bildschirmauflösung. Die kürzeste Seite (Breite im Hochformat, Höhe im Querformat) ist immer auf 200 festgelegt.Der Koordinatenursprung (0,0) ist in der Mitte des Bildschirms. Damit hat die kürzere Seite einen Wertbereich von -100 bis +100. Die längere Seite hat einen Wertebereich von z. B. -178 bis +178 bei einem klassischen 16:9-Bildschirm oder -200 bis +200 bei einem 2:1-Bildschirm, längeren/neueren Smartphones usw..
