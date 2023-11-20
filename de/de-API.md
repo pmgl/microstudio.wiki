@@ -88,7 +88,7 @@ Zeichnet eine Linie, die die Punkte (x1,y1) und (x2,y2) verbindet. Die Farbe `co
 Zeichnet die Fläche eines Polygons, das durch die übergebenen Punktkoordinaten definiert ist. Die Farbe `color` ist optional. Wenn sie weggelassen wird, wird in der zuletzt verwendeten Farbe gezeichnet.
 <!--- suggest_end --->
 
-Die Funktion akzeptiert auch ein Array als erstes Argument und eine Farbe als zweites Argument. In diesem Fall muss das Array die Koordinaten wie folgt enthalten: ```screen.fillPolygon( [ x1, y1 , x2, y2, x3, y3 ... ], color )```.
+Die Funktion akzeptiert auch ein Array als ersten Parameter und eine Farbe als zweiten Parameter. In diesem Fall muss das Array die Koordinaten wie folgt enthalten: ```screen.fillPolygon( [ x1, y1 , x2, y2, x3, y3 ... ], color )```.
 
 <!--- suggest_start screen.drawPolygon --->
 ##### screen.drawPolygon( x1, y1, x2, y2, x3, y3, ... , color )
@@ -96,7 +96,7 @@ Zeichnet den Umriss eines Polygons, das durch die übergebenen Punktkoordinaten 
 <!--- suggest_end --->
 
 
-Die Funktion akzeptiert auch ein Array als erstes Argument und eine Farbe als zweites Argument. In diesem Fall muss das Array die Koordinaten wie folgt enthalten: ```screen.drawPolygon( [ x1, y1 , x2, y2, x3, y3 ... ], color )```.
+Die Funktion akzeptiert auch ein Array als ersten Parameter und eine Farbe als zweiten Parameter. In diesem Fall muss das Array die Koordinaten wie folgt enthalten: ```screen.drawPolygon( [ x1, y1 , x2, y2, x3, y3 ... ], color )```.
 
 <!--- suggest_start screen.setLineWidth --->
 ##### screen.setLineWidth( width )
@@ -198,7 +198,7 @@ screen.loadFont("DigitalDisco")
 ##### screen.isFontReady( font_name )
 Gibt 1 (wahr) zurück, wenn die Schriftart geladen und einsatzbereit ist. Stelle sicher, dass `screen.loadFont` vorher aufgerufen wird, ansonsten wird die Schriftart nie geladen.
 <!--- suggest_end --->
-Das Argument `font_name` kann weggelassen werden. I diesem Fall wird geprüft, ob die aktuelle Schriftart geladen ist. (Die Standard Schriftart oder die Schriftart aus dem letzten Aufruf von `screen.setFont( font_name )`).
+Der Parameter `font_name` kann weggelassen werden. I diesem Fall wird geprüft, ob die aktuelle Schriftart geladen ist. (Die Standard Schriftart oder die Schriftart aus dem letzten Aufruf von `screen.setFont( font_name )`).
 
 ```
 if screen.isFontReady() then
@@ -347,13 +347,13 @@ Mehr Informationen unter: https://developer.mozilla.org/en-US/docs/Web/API/Canva
 <!--- suggest_start screen.width --->
 ##### screen.width
 *("width" = "Breite")*
-Der Parameter `width` des Objekts screen hat als Wert die aktuelle Bildschirmbreite (200 im Hochformat, siehe *Bildschirmkoordinaten*).
+Das Attribut `width` des Objekts screen hat als Wert die aktuelle Bildschirmbreite (200 im Hochformat, siehe *Bildschirmkoordinaten*).
 <!--- suggest_end --->
 
 <!--- suggest_start screen.height --->
 ###### screen.height
 *("height" = "Höhe")*
-Der Parameter `height` des Objekts screen hat als Wert die aktuelle Bildschirmhöhe (200 im Querformat, siehe *Bildschirmkoordinaten*).
+Das Attribut `height` des Objekts screen hat als Wert die aktuelle Bildschirmhöhe (200 im Querformat, siehe *Bildschirmkoordinaten*).
 <!--- suggest_end --->
 
 <!--- suggest_start screen.setCursorVisible --->
@@ -370,7 +370,7 @@ Um dein Programm interaktiv werden zu lassen, musst Du wissen, ob und wo der Ben
 ##### Hinweis
 Das Objekt `system.inputs` enthält nützliche Informationen, welche Eingabegeräte auf dem Hostsystem verfügbar sind:
 
-|Parameter|Wert|
+|Attribut|Wert|
 |-|-|
 |system.inputs.keyboard|1 wenn das System eine physische Tastatur hat, sonst 0|
 |system.inputs.mouse|1 wenn das System eine Maus hat, 0 sonst|
@@ -439,7 +439,7 @@ end
 Die Touch-Eingaben können mit dem `touch`-Objekt abgefragt werden (das auch den Status der Maus meldet).
 <!--- suggest_end --->
 
-|Parameter|Wert|
+|Attribut|Wert|
 |-|-|
 |touch.touching|1, wenn der Benutzer den Touchscreen berührt, 0 wenn nicht|
 |touch.x|x-Position, an der der Touchscreen berührt wird|
@@ -471,7 +471,7 @@ Das obige Beispiel zeigt das Projektsymbol an jedem aktiven Berührungspunkt auf
 Die Mauseingaben können mit dem `mouse`-Objekt (das auch Touch-Events meldet) getestet werden.
 <!--- suggest_end --->
 
-|Parameter|Wert|
+|Attribut|Wert|
 |-|-|
 |mouse.x|x-Position des Mauszeigers|
 |mouse.y|y-Position des Mauszeigers|
@@ -492,7 +492,7 @@ Mit dem "gamepad"-Objekt können die Tasten und Joysticks am Controller (Gamepad
 if gamepad.UP then y += 1 end
 ```
 
-**Tipp**: Für eine vollständige Parameterliste des `gamepad`-Objekts, gib einfach "gamepad" in die Konsole ein, wenn Dein Programm läuft.
+**Tipp**: Für eine vollständige Attributliste des `gamepad`-Objekts, gib einfach "gamepad" in die Konsole ein, wenn Dein Programm läuft.
 
 Genauso wie für Tastendrücke kannst Du mit `gamepad.press.<BUTTON>` prüfen, ob eine Taste genau jetzt gedrückt oder mit `gamepad.release.<BUTTON>`, ob eine Taste genau jetzt losgelassen wurde.
 
@@ -508,8 +508,8 @@ Genauso wie für Tastendrücke kannst Du mit `gamepad.press.<BUTTON>` prüfen, o
 Spielt den Sound, mit den optionalen Einstellungen ab. 
 <!--- suggest_end --->
 
-##### arguments
-|Argument|Beschreibung|
+##### Parameter
+|Parameter|Beschreibung|
 |-|-|
 |name|Name des Sounds der abgespielt werden soll (aus dem Sound-Tab in deinem Projekt)|
 |volume|[optional] Die Lautstärke mit der der Sound abgespielt werden soll. Wertebereich von 0 bis 1|
@@ -597,16 +597,16 @@ Dein Programm kann auf die Sprites deines Projekts zugreifen. Diese sind einem v
 mysprite = sprites["icon"]
 ```
 
-Du kannst dann auf verschiedene Parameter und Methoden deines Sprites zugreifen:
+Du kannst dann auf verschiedene Attribute und Methoden deines Sprites zugreifen:
 
-|Parameter/Methode|descBeschreibungription|
+|Attribut/Methode|descBeschreibungription|
 |-|-|
 |`mysprite.width`|Breite des Sprites in Pixeln|
 |`mysprite.height`|Höhe des Sprites in Pixeln|
 |`mysprite.ready`|1 wenn das Sprite vollständig geladen ist, sonst 0|
 |`mysprite.name`|Name des Sprites|
 
-*Hinweis: Es können auch andere Parameter und native Methoden erscheinen, wenn Du ein Sprite-Objekt in der Konsole untersuchst. Solche undokumentierten Parameter und Methoden können in Zukunft verschwinden, verlasse Dich sich also nicht zu sehr auf sie!*
+*Hinweis: Es können auch andere Attribute und native Methoden erscheinen, wenn Du ein Sprite-Objekt in der Konsole untersuchst. Solche undokumentierten Attribute und Methoden können in Zukunft verschwinden, verlasse Dich sich also nicht zu sehr auf sie!*
 
 ## Map-Methoden
 Dein Programm kann auf die Maps (Karten) deines Projekts zugreifen. Diese sind einem vordefinierten Objekt `Maps` gespeichert:
@@ -615,9 +615,9 @@ Dein Programm kann auf die Maps (Karten) deines Projekts zugreifen. Diese sind e
 mymap = maps["map1"]
 ```
 
-Du kannst dann auf verschiedene Parameter und Methoden deiner Map zugreifen:
+Du kannst dann auf verschiedene Attribute und Methoden deiner Map zugreifen:
 
-|Parameter/Methode|Beschreibung|
+|Attribut/Methode|Beschreibung|
 |-|-|
 |`mymap.width`|Breite der Map in Zellen|
 |`mymap.height`|Höhe der Map in Zellen|
@@ -629,7 +629,166 @@ Du kannst dann auf verschiedene Parameter und Methoden deiner Map zugreifen:
 |`mymap.set(x,y,name)`|Setzt ein neues Sprite in Zelle (x,y); Der Koordinatenursprung (0,0) ist unten links in der Map. Der dritte Parameter ist der Name des Sprites.
 |`mymap.clone()`|Gibt eine neue Map zurück, die eine vollständige Kopie von `mymap` ist.|
 
-*Hinweis: Es können auch andere Parameter und native Methoden erscheinen, wenn Du ein Sprite-Objekt in der Konsole untersuchst. Solche undokumentierten Parameter und Methoden können in Zukunft verschwinden, verlasse Dich sich also nicht zu sehr auf sie!*
+*Hinweis: Es können auch andere Attribute und native Methoden erscheinen, wenn Du ein Sprite-Objekt in der Konsole untersuchst. Solche undokumentierten Attribute und Methoden können in Zukunft verschwinden, verlasse Dich sich also nicht zu sehr auf sie!*
+
+
+## Assets
+*(dt.: Medieninhalt)*
+Der Assetmanager von *microStudio* ermöglicht es dir, verschiedene Dateitypen in dein Projekt zu integrieren und sie aus dem Code zu laden.
+Momentan werden folgende Asset-Formate unterstützt:
+
+* **.TTF**: Schriftarten, die für Text benutzt werden können
+* **.JSON**: JSON strukturierte Daten werden als microScript-Objekt geladen
+* **.GLB**, .OBJ: 3D-Modelle (können nur mit Babylon.js oder micro3D geladen und verwendet werden)
+* **.TXT**: einfache Textdateien, die als Zeichenkettenwert (String) geladen werden können
+* **.CSV**: Komma-getrennte Wertedateien (z.B. Tabellen), kann auch als String-Wert geladen werden
+
+### Assets Tab
+Den Assets Tab musst du für dein Projekt aktivieren. Klicke dafür im Menü auf das "+" ganz unten. Im Bereich "Active Tabs" aktiviere den Haken bei "Assets"  
+
+### Assets laden
+Im Gegensatz zu Sprites, Karten und anderen integrierten Assets werden die von dir importierten Assets nicht vorgeladen, wenn du dein microStudio-Projekt ausführst. 
+Du musst sie aus deinem Code laden. Das Laden erfolgt asynchron. Es gibt zwei Möglichkeiten um zu prüfen, ob dein Asset geladen ist und verwendet werden kann:
+* Du kannst eine optionale Callback-Funktion festlegen; die Funktion wird aufgerufen, wenn das Asset geladen wird, wobei die Daten als Parameter übergeben werden.
+* Die Ladefunktion gibt auch ein `loader`-Objekt zurück, das das Attribut `.ready` hat. Sobald `.ready` 1 (true) zurückgibt, sind die Daten bereit und als Attribut im `loader`-Objekt enthalten.
+
+<!--- suggest_start asset_manager.loadFont --->
+##### asset_manager.loadFont( "myfolder/myfont" )
+Lässt ein Schriftart-Assets laden.
+<!--- suggest_end --->
+
+Nun kannst du prüfen, ob die Schrift bereit ist, und sie dann genau wie integrierte Schriften verwenden:
+
+```
+if screen.isFontReady("myfont") then ... end
+screen.setFont("myfont")
+```
+
+<!--- suggest_start asset_manager.loadJSON --->
+##### loader = asset_manager.loadJSON( "myfolder/myjsonfile", callback )
+Lässt ein JSON-Asset laden. Das Ergebnis ist ein microScript-Objekt, das alle Daten enthält.
+<!--- suggest_end --->
+
+Das Laden erfolgt asynchron. Du hast zwei Möglichkeiten um zu prüfen, ob es abgeschlossen ist:
+
+###### Beispiel 1: Callback-Funktion
+```
+asset_manager.loadJSON("somefolder/myjsonfile", function(data)
+    myobject = data
+  end)
+```
+
+###### Beispiel 2: `loader`-Object
+```
+loader = asset_manager.loadJSON("somefolder/myjsonfile")
+
+(...)
+
+if loader.ready then
+  myobject = loader.data
+end
+```
+
+<!--- suggest_start asset_manager.loadText --->
+##### loader = asset_manager.loadText( "myfolder/myjsonfile", callback )
+Lässt ein TEXT-Asset laden. Das Ergebnis ist ein microScript-String, das den Text enthält.
+<!--- suggest_end --->
+
+Das Laden erfolgt asynchron. Du hast zwei Möglichkeiten um zu prüfen, ob es abgeschlossen ist:
+
+###### Beispiel 1: Callback-Funktion
+```
+asset_manager.loadText("somefolder/mytextfile", function(text)
+    mytext = text
+  end)
+```
+
+###### Beispiel 2: `loader`-Object
+```
+loader = asset_manager.loadText("somefolder/mytextfile")
+
+(...)
+
+if loader.ready then
+  mytext = loader.text
+end
+```
+
+<!--- suggest_start asset_manager.loadCSV --->
+##### loader = asset_manager.loadCSV( "myfolder/mycsvfile", callback )
+Lässt ein CSV-Asset laden. Das Ergebnis ist ein microScript-String, das den Text der Datei enthält.
+<!--- suggest_end --->
+
+Info: CSV-Inhalte werden als reine Textdateien zurückgegeben. Um das Parsing (Analysieren und Zerlegen) musst du dich in deinem Code kümmern.
+Das Laden erfolgt asynchron. Du hast zwei Möglichkeiten um zu prüfen, ob es abgeschlossen ist:
+
+###### Beispiel 1: Callback-Funktion
+```
+asset_manager.loadCSV("somefolder/mycsvfile", function(text)
+    mytext = text
+  end)
+```
+
+###### Beispiel 2:  `loader`-Object
+```
+loader = asset_manager.loadCSV("somefolder/mycsvfile")
+
+(...)
+
+if loader.ready then
+  mytext = loader.text
+end
+```
+
+<!--- suggest_start asset_manager.loadMarkdown --->
+##### loader = asset_manager.loadMarkdown( "myfolder/mymdfile", callback )
+Lässt ein .md-Asset laden. Das Ergebnis ist ein microScript-String, das den Text der Datei enthält.
+<!--- suggest_end --->
+
+###### Beispiel 1: Callback-Funktion
+```
+asset_manager.loadMarkdown("somefolder/mymdfile", function(text)
+    mytext = text
+  end)
+```
+
+###### Beispiel 2: `loader`-Object
+```
+loader = asset_manager.loadMarkdown("somefolder/mymdfile")
+
+(...)
+
+if loader.ready then
+  mytext = loader.text
+end
+```
+
+<!--- suggest_start asset_manager.loadModel --->
+##### loader = asset_manager.loadModel( "myfolder/mymodelfile", callback )
+Lässt ein 3D-Modell-Asset laden. Das funktioniert nur, wenn du in deinem Projekt "Babylon.js" oder "micro3D" als Grafikengine eingestellt hast. Das Ergebnis ist ein `container`-Objekt, das die Modelldaten enthält.
+<!--- suggest_end --->
+
+Das Laden erfolgt asynchron. Du hast zwei Möglichkeiten um zu prüfen, ob es abgeschlossen ist:
+
+###### Beispiel 1: Callback-Funktion
+```
+asset_manager.loadModel("somefolder/mymodelfile", function(container)
+    container.addAllToScene()
+    // or check Babylon.js documentation for other ways to handle the result
+    // asset_manager.loadModel is mapped on BABYLON.SceneLoader.LoadAssetContainer
+  end)
+```
+
+###### Beispiel 2: `loader`-Object
+```
+loader = asset_manager.loadModel("somefolder/mymodelfile")
+
+(...)
+
+if loader.ready then
+  loader.container.addAllToScene()
+end
+```
 
 
 ## System
