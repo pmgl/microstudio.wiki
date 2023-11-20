@@ -61,7 +61,7 @@ ausdrucken(Liste[1])
 print(Liste[2])
 ```
 
-Es ist auch einfach, eine Liste mit einer ```for-Schleife`` zu durchlaufen:
+Es ist auch einfach, eine Liste mit einer `for-Schleife` zu durchlaufen:
 
 ```
 for element in Liste
@@ -79,7 +79,7 @@ mein_Objekt = Objekt
   name = "Objekt 1"
 end
 ```
-Auf die Felder eines Objekts können Sie mit dem Operator ```` zugreifen. ```. Die obige Definition kann also auch geschrieben werden:
+Auf die Felder eines Objekts können Sie mit dem Operator `.` zugreifen. Die obige Definition kann also auch geschrieben werden:
 
 ```
 mein_Objekt.x = 0
@@ -87,7 +87,7 @@ mein_objekt.y = 0
 mein_Objekt.name = "Objekt 1"
 ```
 
-Es kann auch mit der Klammer ```[]``` zugegriffen werden. Die obige Definition kann also auch geschrieben werden:
+Es kann auch mit der Klammer `[]` zugegriffen werden. Die obige Definition kann also auch geschrieben werden:
 
 ```
 mein_Objekt["x"] = 0
@@ -95,7 +95,7 @@ mein_Objekt["y"] = 0
 mein_Objekt["Name"] = "Objekt 1"
 ```
 
-Sie können die Liste der Felder eines Objekts mit einer `for-Schleife durchsuchen:
+Sie können die Liste der Felder eines Objekts mit einer for-Schleife durchsuchen:
 
 ```
 for feld in mein_Objekt
@@ -107,7 +107,7 @@ Siehe "Klassen" für eine ausführlichere Behandlung von object
 
 #### Funktionswert
 
-Ein Wert kann vom Typ Funktion sein. Wenn Sie ```draw = function() ... end`` schreiben, wird ein Funktionswert erzeugt und der Variablen ```draw`` zugewiesen (siehe Abschnitt über Funktionen weiter unten).
+Ein Wert kann vom Typ Funktion sein. Wenn Sie `draw = function() ... end` schreiben, wird ein Funktionswert erzeugt und der Variablen `draw` zugewiesen (siehe Abschnitt über Funktionen weiter unten).
 
 #### Lokale Variablen
 
@@ -125,7 +125,7 @@ Eine Funktion ist eine Unterfolge von Operationen, die eine Aufgabe, eine Berech
 
 ### Definieren Sie eine Funktion
 
-Eine Funktion wird mit dem Schlüsselwort "function" definiert und endet mit dem Schlüsselwort "end".
+Eine Funktion wird mit dem Schlüsselwort "function" definiert und endet mit dem Schlüsselwort `end`.
 
 ```
 nächsteZahl = function(s)
@@ -184,22 +184,22 @@ Hier sind die binären Operatoren, die für Vergleiche verwendet werden können:
 
 |Operator|Beschreibung|
 |-|-|
-|==|```a == b``` ist nur wahr, wenn a gleich b ist
-|!=|```a != b``` ist nur wahr, wenn es von b verschieden ist|
-|<|```a < b``` ist nur wahr, wenn a streng kleiner als b ist|
-|>|```a > b``` ist nur wahr, wenn a strikt größer als b ist|
-|<=|```a <= b``` ist nur wahr, wenn a kleiner oder gleich b`` ist
-|>=|``a >= b``` ist nur wahr, wenn a größer oder gleich b ist|
+|==|`a == b` ist nur wahr, wenn a gleich b ist
+|!=|`a != b` ist nur wahr, wenn es von b verschieden ist|
+|<|`a < b` ist nur wahr, wenn a streng kleiner als b ist|
+|>|`a > b` ist nur wahr, wenn a strikt größer als b ist|
+|<=|`a <= b` ist nur wahr, wenn a kleiner oder gleich b`` ist
+|>=|`a >= b` ist nur wahr, wenn a größer oder gleich b ist|
 
 ### Boolesche Operatoren
 |Operator|Beschreibung|
 |-|-|
-|und|logisches UND: ```a und b`` ist nur wahr, wenn a und b wahr sind|
-|oder|logisches ODER: "a oder b" ist nur wahr, wenn a wahr ist oder b wahr ist|
-|nicht|logisches NOT: nicht a ist wahr, wenn a falsch ist und falsch, wenn a wahr ist.
+|und|logisches UND: `a and b` ist nur wahr, wenn a und b wahr sind|
+|oder|logisches ODER: `a or b` ist nur wahr, wenn a wahr ist oder b wahr ist|
+|nicht|logisches NOT: `not a` ist wahr, wenn a falsch ist und falsch, wenn a wahr ist.
 
 ### Boolesche Werte
-In microScript gibt es keinen booleschen Typ. ```0``` wird als falsch angesehen und jeder andere Wert ist wahr. Vergleichsoperatoren geben ```1`` für wahr oder ```0`` für falsch zurück. Der Einfachheit halber können Sie in MicroScript auch diese beiden vordefinierten Variablen verwenden:
+In microScript gibt es keinen booleschen Typ. `0` wird als falsch angesehen und jeder andere Wert ist wahr. Vergleichsoperatoren geben `1` für wahr oder `0` für falsch zurück. Der Einfachheit halber können Sie in MicroScript auch diese beiden vordefinierten Variablen verwenden:
 
 |Variable|Wert|
 |-|-|
@@ -226,7 +226,7 @@ end
 Mit den Schleifen können wiederholte Behandlungen durchgeführt werden.
 
 ### For-Schleife
-Die ```for```-Schleife ist in der Programmierung weit verbreitet. Sie erlaubt es, die gleiche Behandlung an allen Elementen einer Liste oder einer Reihe von Werten auszuführen.
+Die `for`-Schleife ist in der Programmierung weit verbreitet. Sie erlaubt es, die gleiche Behandlung an allen Elementen einer Liste oder einer Reihe von Werten auszuführen.
 
 ```
 for i=1 bis 10
@@ -251,7 +251,7 @@ end
 Das obige Beispiel definiert eine Liste und gibt dann jedes Element in der Liste aus.
 
 ### While-Schleife
-Die ```While``-Schleife erlaubt es, Operationen so lange zu wiederholen, bis ein zufriedenstellendes Ergebnis erzielt wird.
+Die `while`-Schleife erlaubt es, Operationen so lange zu wiederholen, bis ein zufriedenstellendes Ergebnis erzielt wird.
 
 ```
 x = 1
@@ -292,8 +292,8 @@ Hier ist die Liste der binären Operatoren in *microScript* (ohne Vergleiche, di
 |-|Subtraktion|
 |*|Multiplikation|
 |/|Division|
-|%|Modulo : ```x % y`` ist gleich dem Rest der Division von x durch y``
-|^|Potenz: ```x ^ y``` ist gleich x hoch bei Potenz y ist ```Potenz(x,y)````
+|%|Modulo : `x % y` ist gleich dem Rest der Division von x durch y
+|^|Potenz: `x ^ y` ist gleich x hoch y `pow(x,y)`
 
 ## Vordefinierte Funktionen
 
@@ -335,48 +335,48 @@ Gibt den Arcustangens von a zurück (Ergebnis in Grad)|atand(a)|gibt den Arcusta
 Gibt den Arcustangens von y/x zurück (Ergebnis in Grad)|atan2d(y,x)|Gibt den Arcustangens von y/x zurück (Ergebnis in Grad)|
 
 ### Zufallszahlen
-Das random-Objekt dient zur Erzeugung von Pseudo-Zufallszahlen. Es ist möglich, den Generator mit der Funktion ```Seed`` zu initialisieren, um bei jeder Ausführung die gleiche Zahlenfolge zu erhalten, oder im Gegenteil jedes Mal eine andere Zahlenfolge.
+Das random-Objekt dient zur Erzeugung von Pseudo-Zufallszahlen. Es ist möglich, den Generator mit der Funktion `seed` zu initialisieren, um bei jeder Ausführung die gleiche Zahlenfolge zu erhalten, oder im Gegenteil jedes Mal eine andere Zahlenfolge.
 
 |Beschreibung|Beschreibung|
 |-|-|
-|```random.next()```|Erzeugt eine neue Zufallszahl zwischen 0 und 1|
-|```random.nextInt(a)```|Liefert eine neue ganzzahlige Zufallszahl zwischen 0 und a-1|
-|```random.seed(a)```|Setzt die Zufallszahlenfolge mit dem Wert a zurück; wenn Sie den gleichen Initialisierungswert zweimal verwenden, erhalten Sie die gleiche Zufallszahlenfolge. Wenn a == 0 ist, wird der Zufallszahlengenerator ... zufällig initialisiert und ist daher nicht reproduzierbar|
+|`random.next()`|Erzeugt eine neue Zufallszahl zwischen 0 und 1|
+|`random.nextInt(a)`|Liefert eine neue ganzzahlige Zufallszahl zwischen 0 und a-1|
+|`random.seed(a)`|Setzt die Zufallszahlenfolge mit dem Wert a zurück; wenn Sie den gleichen Initialisierungswert zweimal verwenden, erhalten Sie die gleiche Zufallszahlenfolge. Wenn a == 0 ist, wird der Zufallszahlengenerator ... zufällig initialisiert und ist daher nicht reproduzierbar|
 
 ## String-Operationen
 
 |Operation|Beschreibung|
 |-|-|
-|```Zeichenkette1 + Zeichenkette2``|Der +-Operator kann zum Verketten von Zeichenketten verwendet werden.
-|```string.length```Feld behält die Länge der Zeichenkette bei.|``string.substring``
-|```string.substring(i1,i2)```|Gibt eine Teilzeichenkette der Zeichenkette zurück, beginnend bei Index i1 und endend bei Index i2|
-|```string.startsWith(s)```|Gibt zurück, ob Zeichenkette genau mit `````` beginnt
-|```string.endsWith(s)```|Gibt zurück, ob String genau mit `````` endet
-|```string.indexOf(s)```|Gibt den Index des ersten Vorkommens von `````` in ````string``` zurück, oder -1, wenn ````string``` kein solches Vorkommen enthält|
-|```string.lastIndexOf(s)```|Gibt den Index des letzten Vorkommens von `````` in ``````` zurück, oder -1, wenn ````````` kein solches Vorkommen enthält|
-|```string.replace(s1,s2)```|Gibt eine neue Zeichenkette zurück, in der das erste Vorkommen von ````1`` (falls vorhanden) durch ````2``` ersetzt wird|
-|```string.toUpperCase()```|Gibt die in Großbuchstaben umgewandelte Zeichenkette zurück|
-|```string.toLowerCase()```|Gibt die in Kleinbuchstaben umgewandelte Zeichenkette zurück|
-|```string.split(s)```|Die Split-Funktion zerlegt die Zeichenkette in eine Liste von Teilzeichenketten, indem sie nach der als Argument angegebenen Trennzeichenkette sucht und diese Liste zurückgibt|
+|`Zeichenkette1 + Zeichenkette2``|Der +-Operator kann zum Verketten von Zeichenketten verwendet werden.
+|`string.length`|Feld behält die Länge der Zeichenkette bei.|
+|`string.substring(i1,i2)`|Gibt eine Teilzeichenkette der Zeichenkette zurück, beginnend bei Index i1 und endend bei Index i2|
+|`string.startsWith(s)`|Gibt zurück, ob Zeichenkette genau mit `s` beginnt
+|`string.endsWith(s)`|Gibt zurück, ob String genau mit `s` endet
+|`string.indexOf(s)`|Gibt den Index des ersten Vorkommens von `s` in `string` zurück, oder -1, wenn `string` kein solches Vorkommen enthält|
+|`string.lastIndexOf(s)`|Gibt den Index des letzten Vorkommens von `s` in `string` zurück, oder -1, wenn `string` kein solches Vorkommen enthält|
+|`string.replace(s1,s2)`|Gibt eine neue Zeichenkette zurück, in der das erste Vorkommen von `s1` (falls vorhanden) durch `s2` ersetzt wird|
+|`string.toUpperCase()`|Gibt die in Großbuchstaben umgewandelte Zeichenkette zurück|
+|`string.toLowerCase()`|Gibt die in Kleinbuchstaben umgewandelte Zeichenkette zurück|
+|`string.split(s)`|Die Split-Funktion zerlegt die Zeichenkette in eine Liste von Teilzeichenketten, indem sie nach der als Argument angegebenen Trennzeichenkette sucht und diese Liste zurückgibt|
 
 
 ## Listenoperationen
 |Operation|Beschreibung|
 |-|-|
-|```list.length```Erhält die Länge der Liste (Anzahl der Elemente in der Liste).|
-|```list.push(element)```|Hängt das Element an das Ende der Liste an|
-|```list.insert(element)```|Fügt ein Element an den Anfang der Liste ein|
-|```list.insertAt(element,index)```|Fügt ein Element am angegebenen Index in die Liste ein|
-|```list.indexOf(element)```|Gibt die Position des Elements in der Liste zurück (0 für das erste Element, 1 für das zweite Element ...). Gibt -1 zurück, wenn das Element nicht in der Liste gefunden wird.
-|```list.contains(element)```|Returnt 1 (true), wenn ```Element`` in der Liste ist, oder 0 (false), wenn das Element nicht in der Liste gefunden werden kann|
-|```list.removeAt(index)```|Entfernt das Element an der Position ```index``` aus der Liste
-|```list.removeElement(element)```|Entfernt aus der Liste ```Element``, falls es in der Liste gefunden werden kann|
-|```list1.concat(list2)```|Gibt eine neue Liste zurück, die durch Anhängen von list2 an list1 entsteht|
+|`list.length`|Erhält die Länge der Liste (Anzahl der Elemente in der Liste).|
+|`list.push(element)`|Hängt das Element an das Ende der Liste an|
+|`list.insert(element)`Fügt ein Element an den Anfang der Liste ein|
+|`list.insertAt(element,index)`|Fügt ein Element am angegebenen Index in die Liste ein|
+|`list.indexOf(element)`|Gibt die Position des Elements in der Liste zurück (0 für das erste Element, 1 für das zweite Element ...). Gibt -1 zurück, wenn das Element nicht in der Liste gefunden wird.
+|`list.contains(element)`|Returnt 1 (true), wenn `Element` in der Liste ist, oder 0 (false), wenn das Element nicht in der Liste gefunden werden kann|
+|`list.removeAt(index)`|Entfernt das Element an der Position `index` aus der Liste
+|`list.removeElement(element)`|Entfernt aus der Liste `element`, falls es in der Liste gefunden werden kann|
+|`list1.concat(list2)`|Gibt eine neue Liste zurück, die durch Anhängen von list2 an list1 entsteht|
 
 
 ## Kommentare
 
-Kommentare in *microScript* können nach einem doppelten Schrägstrich eingefügt werden: ```//```; alles, was bis zum nächsten Zeilenumbruch folgt, wird bei der Analyse des Programms ignoriert.
+Kommentare in *microScript* können nach einem doppelten Schrägstrich eingefügt werden: `//`; alles, was bis zum nächsten Zeilenumbruch folgt, wird bei der Analyse des Programms ignoriert.
 
 ##### Beispiel
 ```
@@ -393,7 +393,7 @@ Um diese Konzepte zu veranschaulichen, werden wir sehen, wie Sie Klassen verwend
 
 ### Definieren Sie eine Klasse
 
-Wir werden damit beginnen, eine Klasse ```Feind``` zu erstellen, die von allen unseren Feindobjekten gemeinsam genutzt wird. Jeder Feind wird eine Position (auf dem Bildschirm) haben. Er wird Lebenspunkte ```Hp`` haben, sich mit einer bestimmten ``Geschwindigkeit`` bewegen:
+Wir werden damit beginnen, eine Klasse `Feind` zu erstellen, die von allen unseren Feindobjekten gemeinsam genutzt wird. Jeder Feind wird eine Position (auf dem Bildschirm) haben. Er wird Lebenspunkte `Hp` haben, sich mit einer bestimmten `Geschwindigkeit` bewegen:
 
 ```
 Feind = Klasse
@@ -414,7 +414,7 @@ Feind = Klasse
 end
 ```
 
-In MicroScript sind Klassen und Objekte sehr ähnliche Konzepte und können fast austauschbar verwendet werden. Die Klassendefinition endet daher mit dem Schlüsselwort ```end``. Die erste Eigenschaft, die wir in der obigen Klasse definiert haben, ist die Funktion "constructor". Diese Funktion wird aufgerufen, wenn eine Objektinstanz der Klasse erzeugt wird. Sie wird die Eigenschaft *Position* des Objekts setzen. ``this``` bezieht sich auf die Objektinstanz, auf der die Funktion aufgerufen wird, also bedeutet das Setzen von ``this.position``, dass das Objekt die Eigenschaft Position auf sich selbst setzt.
+In MicroScript sind Klassen und Objekte sehr ähnliche Konzepte und können fast austauschbar verwendet werden. Die Klassendefinition endet daher mit dem Schlüsselwort `end`. Die erste Eigenschaft, die wir in der obigen Klasse definiert haben, ist die Funktion "constructor". Diese Funktion wird aufgerufen, wenn eine Objektinstanz der Klasse erzeugt wird. Sie wird die Eigenschaft *Position* des Objekts setzen. `this` bezieht sich auf die Objektinstanz, auf der die Funktion aufgerufen wird, also bedeutet das Setzen von `this.position`, dass das Objekt die Eigenschaft Position auf sich selbst setzt.
 
 ### Erzeugen von Objektinstanzen aus einer Klasse
 
@@ -425,7 +425,7 @@ feind_1 = new Feind(50)
 feind_2 = new Feind(100)
 ```
 
-Der Operator ```new`` wird verwendet, um eine neue Objektinstanz zu erzeugen, die von einer Klasse abgeleitet ist. Das Argument, das wir hier übergeben, richtet sich an die Konstruktorfunktion unserer Klasse. Wir haben also eine Feindinstanz an Position 50 und eine weitere Feindinstanz an Position 100 erzeugt.
+Der Operator `new` wird verwendet, um eine neue Objektinstanz zu erzeugen, die von einer Klasse abgeleitet ist. Das Argument, das wir hier übergeben, richtet sich an die Konstruktorfunktion unserer Klasse. Wir haben also eine Feindinstanz an Position 50 und eine weitere Feindinstanz an Position 100 erzeugt.
 
 Beide Feinde haben die gleiche Geschwindigkeit bzw. die gleichen Lebenspunkte (hp). Wir können jedoch dem zweiten Feind eine andere Geschwindigkeit zuweisen:
 
@@ -460,9 +460,9 @@ Boss = class extends Enemy
 end
 ```
 
-Wir haben eine neue Klasse ```Boss`` erstellt, indem wir die Klasse ```Enemy`` erweitert haben. Unsere neue Klasse teilt alle Eigenschaften von ,,Enemy``, nur dass sie einige dieser Eigenschaften durch eigene Werte ersetzt. Der Aufruf von ```super(position)```` im Konstruktor unserer neuen Klasse stellt sicher, dass auch der Konstruktor unserer Elternklasse Enemy aufgerufen wird.
+Wir haben eine neue Klasse `Boss` erstellt, indem wir die Klasse `Enemy` erweitert haben. Unsere neue Klasse teilt alle Eigenschaften von `Enemy`, nur dass sie einige dieser Eigenschaften durch eigene Werte ersetzt. Der Aufruf von `super(position)` im Konstruktor unserer neuen Klasse stellt sicher, dass auch der Konstruktor unserer Elternklasse Enemy aufgerufen wird.
 
-Wir haben ein neues Verhalten ```Bewegen`` für unseren Boss erstellt, das das Standardverhalten von Enemy überschreibt. In dieser neuen Funktion rufen wir ```super()```` auf, um das Standardverhalten, das in der Klasse Enemy definiert wurde, beizubehalten; wir erhöhen dann den Wert von ```hp``, was bedeutet, daß unsere Bosse beim Bewegen wieder Lebenspunkte erhalten.
+Wir haben ein neues Verhalten `Bewegen` für unseren Boss erstellt, das das Standardverhalten von Enemy überschreibt. In dieser neuen Funktion rufen wir `super()` auf, um das Standardverhalten, das in der Klasse Enemy definiert wurde, beizubehalten; wir erhöhen dann den Wert von `hp`, was bedeutet, daß unsere Bosse beim Bewegen wieder Lebenspunkte erhalten.
 
 Wir können nun eine Instanz unseres Bosses an Position 120 erzeugen:
 
@@ -472,8 +472,8 @@ der_endliche_boss = new Boss(120)
 
 ##### Hinweise
 
-* Variablenraum: Wenn eine Funktion auf einem Objekt aufgerufen wird (wie ```Feind_1.move()```), sind die Variablen, auf die im Körper der aufgerufenen Funktionen verwiesen wird, die Eigenschaften des Objekts. Zum Beispiel wird im Körper der move-Funktion ```Position += 1`` die Eigenschaft ```Position`` des Objekts selbst inkrementieren.
+* Variablenraum: Wenn eine Funktion auf einem Objekt aufgerufen wird (wie `Feind_1.move()`), sind die Variablen, auf die im Körper der aufgerufenen Funktionen verwiesen wird, die Eigenschaften des Objekts. Zum Beispiel wird im Körper der move-Funktion `Position += 1` die Eigenschaft `Position` des Objekts selbst inkrementieren.
 
-* Manchmal ist es notwendig, ```this`` zu verwenden, um sicherzustellen, dass wir uns korrekt auf eine Eigenschaft unseres Objekts beziehen. Deshalb verwenden wir im Konstruktor unserer Klasse Enemy ```this.position = position``, weil ```position`` sich auch auf das Argument der Funktion bezieht und somit die Eigenschaft unseres Objektes "versteckt".
+* Manchmal ist es notwendig, `this` zu verwenden, um sicherzustellen, dass wir uns korrekt auf eine Eigenschaft unseres Objekts beziehen. Deshalb verwenden wir im Konstruktor unserer Klasse Enemy `this.position = position`, weil `position` sich auch auf das Argument der Funktion bezieht und somit die Eigenschaft unseres Objektes "versteckt".
 
-* ```super()```` kann in einer Funktion verwendet werden, die an ein Objekt oder eine Klasse angehängt ist, um die gleichnamige Funktion der Elternklasse aufzurufen.
+* `super()` kann in einer Funktion verwendet werden, die an ein Objekt oder eine Klasse angehängt ist, um die gleichnamige Funktion der Elternklasse aufzurufen.
