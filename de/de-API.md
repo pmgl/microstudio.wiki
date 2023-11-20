@@ -640,8 +640,8 @@ Momentan werden folgende Asset-Formate unterstützt:
 * **.TTF**: Schriftarten, die für Text benutzt werden können
 * **.JSON**: JSON strukturierte Daten werden als microScript-Objekt geladen
 * **.GLB**, .OBJ: 3D-Modelle (können nur mit Babylon.js oder micro3D geladen und verwendet werden)
-* **.TXT**: einfache Textdateien, die als Zeichenkettenwert (String) geladen werden können
-* **.CSV**: Komma-getrennte Wertedateien (z.B. Tabellen), kann auch als String-Wert geladen werden
+* **.TXT**: einfache Textdateien, die als Zeichenkettenwert (String) geladen werde
+* **.CSV**: Komma-getrennte Wertedateien (z.B. Tabellen), wird als String geladen
 
 ### Assets Tab
 Den Assets Tab musst du für dein Projekt aktivieren. Klicke dafür im Menü auf das "+" ganz unten. Im Bereich "Active Tabs" aktiviere den Haken bei "Assets"  
@@ -792,22 +792,75 @@ end
 
 
 ## System
-Das Objekt `system` erlaubt den Zugriff auf die Funktion `time`, die die verstrichene Zeit in Millisekunden seit dem 1. Januar 1970 zurückgibt. Vor allem aber ermöglicht sie die Messung von Zeitdifferenzen, wenn man sie zu verschiedenen Zeitpunkten aufruft.
+Das Objekt `system` liefert allgemeine Informationen über das Host-System, die aktuelle Zeit und gibt etwas Kontrolle über den Programmablauf.
 
-<!--- suggest_start system.time --->
-### system.time()
-Gibt die verstrichene Zeit in Millisekunden seit dem 1. Januar 1970 zurück
+### Informationen
+
+<!--- suggest_start system.inputs --->
+#### system.inputs
+Liefert Informationen über die Eingabegeräte deines Systems: Tastatur, Maus, Touchscreen oder Gamepad.
 <!--- suggest_end --->
 
+<!--- suggest_start system.language --->
+#### system.language
+Wird auf die bevorzugte Sprache des Benutzers eingestellt.
+<!--- suggest_end --->
+
+<!--- suggest_start system.fps --->
+#### system.fps
+Gibt die aktuelle effektive Bildrate an. (fps = "Frames per second", dt.: "Bilder pro Sekunde")
+<!--- suggest_end --->
+
+### Prompt 
+*(dt.: Ansage)*
+<!--- suggest_start system.say --->
+##### system.say( message )
+Öffnet ein Pop-Up-Fenster in dem der Text `message` angezeigt wird.
+<!--- suggest_end --->
+
+<!--- suggest_start system.prompt --->
+##### system.prompt( message, callback )
+Öffnet ein Pop-Up-Fenster, das den Benutzer auffordert, einen Text einzugeben.
+<!--- suggest_end --->
+
+Die übergebene Callback-Funktion wird mit zwei Parametern aufgerufen, `callback( ok, text )`
+
+|Parameter|Beschreibung|
+|-|-|
+|ok|1 wenn der Benutzer seine Eingabe bestätigt hat, sonst 0|
+|text|der vom Benutzer getippte Text, wenn er die Eingabe bestätigt hat|
+
+### Pause und Beenden
+
+<!--- suggest_start system.pause --->
+##### system.pause()
+Pausiert die Ausführung des Programms. Das funktioniert nur, wenn das Programm innerhalb der microStudio-Entwicklungsumgebung ausgeführt wird. Die Ausführung kann in microStudio manuell fortgesetzt werden. (Play-Button)
+<!--- suggest_end --->
+
+<!--- suggest_start system.exit --->
+##### system.exit()
+Beendet das Programm.
+<!--- suggest_end --->
+
+
+### Zeit
+<!--- suggest_start system.time --->
+##### system.time()
+Gibt die verstrichene Zeit seit dem 1. Januar 1970 in Millisekunden zurück.
+<!--- suggest_end --->
+
+###
+
+
 ## Storage
-Das ````Storage``-Objekt ermöglicht die dauerhafte Speicherung Ihrer Anwendungsdaten. Sie können es verwenden, um den Benutzerfortschritt, Highscores oder andere Statusinformationen über Ihr Spiel oder Projekt zu speichern.
+Das Objekt `storage` ermöglicht die dauerhafte Speicherung Deiner Anwendungsdaten. Du kannst es nutzen, um Spielstände, Highscores oder andere Statusinformationen über dein Spiel oder Projekt zu speichern.
 
 <!--- suggest_start storage.set --->
 ### storage.set( name , value )
-Speichert Ihren Wert dauerhaft, der durch die Zeichenkette ```Name`` referenziert wird. Der Wert kann eine beliebige Zahl, Zeichenkette, Liste oder ein strukturiertes Objekt sein.
+Speichert dauerhaft den Wert `value`, der durch die Zeichenkette (String) `name` referenziert wird. Der Wert kann eine beliebige Zahl, Zeichenkette (String), Liste oder ein strukturiertes Objekt sein.
 <!--- suggest_end --->
 
 <!--- suggest_start storage.get --->
 ### storage.get( name )
-Liefert den Wert, der unter der Referenzzeichenkette ```Name`` dauerhaft gespeichert ist. Gibt ```0`` zurück, wenn kein solcher Datensatz existiert.
+Gibt den Wert zurück, der unter der Referenz `name` dauerhaft gespeichert ist. Gibt `0` zurück, wenn kein solcher Datensatz existiert.
 <!--- suggest_end --->
