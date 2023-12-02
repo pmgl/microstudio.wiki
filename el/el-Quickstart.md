@@ -57,20 +57,20 @@ end
 
 Μπορείτε επίσης να μεταβείτε στην ενότητα Sprites, να πατήσετε το στοιχείο "icon" και να αλλάξετε την εικόνα. Όταν επιστρέψετε στην ενότητα "Κώδικας", θα δείτε ότι οι αλλαγές λήφθηκαν αυτόματα υπ' όψη στο πρόγραμμα τη στιγμή που εκτελείται.
 
-# Explore
+# Εξερεύνηση
 
-The main section *Explorer* allows you to discover projects created by other users. You can find examples of games, reusable templates, sprite libraries in different styles and themes. If you are interested in a particular project, you can clone it, i.e. create a complete copy of it that you can then modify and reuse for your own purposes.
+Η ενότητα *Εξερεύνηση* σας επιτρέπει να ανακαλύψετε έργα φτιαγμένα από άλλους χρήστες. Μπορείτε να βρείτε παραδείγματα παιχνιδιών, επαναχρησιμοποιούμενων προτύπων και διάφορες βιβλιοθήκες. Αν ενδιαφέρεστε για έναέργο, μπορείτε να το αντιγράψετε, δηλαδή να φτιάξετε ένα προσωπικό αντίγραφο, στο οποίο μπορείτε να κάνετε αλλαγές και να το επαναχρησιμοποιήσετε.
 
-If you have previously opened one of your projects in the Create section, you will be able to import each sprite or source file of the projects you are exploring to your current project. This allows you to pick images or features that interest you from among the community's public projects, and reuse them for your own purposes.
+Αν προηγουμένως είχατε ανοίξει κάποιο από τα δικά σας έργα στην ενότητα Δημιουργία, θα μπορέσετε να εισαγάγετε στο έργο σας sprites ή κώδικα του έργου που εξερευνάτε. Έτσι, μπορείτε να επιλέξετε εικόνες ή χαρακτηριστικά που σας ενδιαφέρουν από τα δημόσια έργα της κοινότητας του microStudio και να τα ξαναχρησιμοποιήσετε στα δικά σας έργα.
 
-# Create a project
+# Δημιουργία έργου
 
-You can create an empty project in the main section *Create*. Your project has several sections:
+Μπορείτε να δημιουργήσετε ένα κενό έργο στην ενότητα *Δημιουργία*. Το έργο σας έχει διάφορες κατηγορίες (στο αριστερό μέρος της οθόνης):
 
-* **Code** : this is where you create your programs and start executing your project to test and debug it.
-* **Sprites**: *sprites* are images that you can draw and modify in this section. You can easily refer to them to display them (paste them on the screen) when you program your game.
-* **Maps**: Maps are scenes or levels that you can create by assembling your sprites on a grid. You can easily display them on the screen in your program
-* **Doc** : here you can write documentation for your project; it can be a game design document, a tutorial, a guide to reuse your project as a template etc.
+* **Κώδικας** : εδώ μπορείτε να δημιουργήσετε τα προγράμματά σας και να τα εκτελέσετε ή αποσφαλματώσετε (debugging)
+* **Sprites**: τα *sprites* είναι εικόνες που μπορείτε να δημιουργήσετε και να μεταβάλλετε σε αυτήν την κατηγορία. Μπορείτε εύκολα να τα απεικονίσετε στην οθόνη μέσω του κώδικά σας.
+* **Χάρτες**: Οι χάρτες είναι σκηνές ή επίπεδα που μπορείτε να συνθέσετε, τοποθετώντας τα sprites σε ένα πλέγμα. Μπορείτε εύκολα να τους απεικονίσετε μέσω κώδικα στην οθόνη.
+* **Οδηγίες** : here you can write documentation for your project; it can be a game design document, a tutorial, a guide to reuse your project as a template etc.
 * **Options**: Here you can set various options for your project; you can also invite other users to participate in your project with you.
 * **Publish**: Here you can make your project public; don't forget to create a description and add tags.
 
