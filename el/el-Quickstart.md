@@ -59,13 +59,13 @@ end
 
 # Εξερεύνηση
 
-Η ενότητα *Εξερεύνηση* σας επιτρέπει να ανακαλύψετε έργα φτιαγμένα από άλλους χρήστες. Μπορείτε να βρείτε παραδείγματα παιχνιδιών, επαναχρησιμοποιούμενων προτύπων και διάφορες βιβλιοθήκες. Αν ενδιαφέρεστε για έναέργο, μπορείτε να το αντιγράψετε, δηλαδή να φτιάξετε ένα προσωπικό αντίγραφο, στο οποίο μπορείτε να κάνετε αλλαγές και να το επαναχρησιμοποιήσετε.
+Η ενότητα *Εξερεύνηση* σας επιτρέπει να ανακαλύψετε project φτιαγμένα από άλλους χρήστες. Μπορείτε να βρείτε παραδείγματα παιχνιδιών, επαναχρησιμοποιούμενων προτύπων και διάφορες βιβλιοθήκες. Αν ενδιαφέρεστε για έναέργο, μπορείτε να το αντιγράψετε, δηλαδή να φτιάξετε ένα προσωπικό αντίγραφο, στο οποίο μπορείτε να κάνετε αλλαγές και να το επαναχρησιμοποιήσετε.
 
-Αν προηγουμένως είχατε ανοίξει κάποιο από τα δικά σας έργα στην ενότητα Δημιουργία, θα μπορέσετε να εισαγάγετε στο έργο σας sprites ή κώδικα του έργου που εξερευνάτε. Έτσι, μπορείτε να επιλέξετε εικόνες ή χαρακτηριστικά που σας ενδιαφέρουν από τα δημόσια έργα της κοινότητας του microStudio και να τα ξαναχρησιμοποιήσετε στα δικά σας έργα.
+Αν προηγουμένως είχατε ανοίξει κάποιο από τα δικά σας project στην ενότητα Δημιουργία, θα μπορέσετε να εισαγάγετε στο έργο σας sprites ή κώδικα του έργου που εξερευνάτε. Έτσι, μπορείτε να επιλέξετε εικόνες ή χαρακτηριστικά που σας ενδιαφέρουν από τα δημόσια έργα της κοινότητας του microStudio και να τα ξαναχρησιμοποιήσετε στα δικά σας έργα.
 
 # Δημιουργία έργου
 
-Μπορείτε να δημιουργήσετε ένα κενό έργο στην ενότητα *Δημιουργία*. Το έργο σας έχει διάφορες κατηγορίες (στο αριστερό μέρος της οθόνης):
+Μπορείτε να δημιουργήσετε ένα κενό project στην ενότητα *Δημιουργία*. Το project σας έχει διάφορες κατηγορίες (στο αριστερό μέρος της οθόνης):
 
 * **Κώδικας** : εδώ μπορείτε να δημιουργήσετε τα προγράμματά σας και να τα εκτελέσετε ή αποσφαλματώσετε (debugging)
 * **Sprites**: τα *sprites* είναι εικόνες που μπορείτε να δημιουργήσετε και να μεταβάλλετε σε αυτήν την κατηγορία. Μπορείτε εύκολα να τα απεικονίσετε στην οθόνη μέσω του κώδικά σας.
@@ -74,22 +74,21 @@ end
 * **Options**: Here you can set various options for your project; you can also invite other users to participate in your project with you.
 * **Publish**: Here you can make your project public; don't forget to create a description and add tags.
 
-## Code
+## Κώδικας
 
-In this section you program and test your project. A source code file is automatically created for your project. You can add others to divide the functionalities of your project into various sub-sets.
+Σε αυτήν την ενότητα γράφετε και ελέγχετε το project σας. Ένα αρχείο πηγαίου κώδικα φτιάχνεται αυτόματα, με την αρχική δημιουργία του project. Μπορείτε να προσθέσετε περισσότερα αρχεία, για καλύτερη οργάνωση του κώδικα.
 
-The operation of a microStudio program is based on your implementation of 3 essential functions:
+Η λειτουργία ενός προγράμματος στο microStudio βασίζεται στην υλοποίηση 3 βασικών συναρτήσεων:s:
 
-* the function ```init``` where you initialize your variables
-* the function ```update``` where you animate your objects and scan the entries
-* the ```draw``` function where you draw on the screen
+* η συνάρτηση ```init```, όπου δίνονται αρχικές τιμές στις διάφορες μεταβλητές
+* η συνάρτηση ```update```, όπου υλοποιείται η λογική του προγράμματος, με εντολές που εκτελούνται κατ' επανάληψη (60 φορές το δευτερόλεπτο)
+* η συνάρτηση ```draw```, όπου δίνονται οι εντολές απεικόνισης στην οθόνη
 
 <!--- help_start init = function --->
 ### Function ```init()```
-
-The init function is called only once when the program is launched. It is useful in particular for defining the initial state of global variables that can be used in the rest of the program.
+Η συνάρητη init καλείται μόνο μία φορά, κατά την εκκίνηση του προγράμματος. Είναι χρήσιμη για τον ορισμό των αρχικών τιμών μεταβλητών, που χρησιμοποιούνται στη συνέχεια του προγράμματος.
 <!--- help_end --->
-##### example
+##### παράδειγμα
 ```lua
 init = function()
   status = "welcome"
@@ -101,67 +100,67 @@ end
 
 ### Function ```update()```
 <!--- help_start update = function --->
-The function ```update``` is invoked 60 times per second. The body of this function is the best place to program the logic and physics of the game: state changes, sprite or enemy movements, collision detection, keyboard, evaluation of touch or gamepad inputs, etc.
+Η συνάρτηση ```update``` εκτελείται 60 φορές το δευτερόλεπτο. Είναι η κατάλληλη θέση για να υλοποιήσετε τη λογική του παιχνιδιού σας: αλλαγή καταστάσεων, μετακινήσεις sprites, έλεγχος συγκρούσεων, έλεγχος χειρισμού κλπ.
 <!--- help_end --->
 
-##### example
+##### παράδειγμα
 ```lua
 update = function()
   if keyboard.UP then y = y+1 end
 end
 ```
 
-The above code increases the value of the y variable by 1 every 60th of a second if the ```UP``` key on the keyboard is pressed (up arrow).
+Ο από πάνω κώδικας αυξάνει την τιμή της μεταβλητής y κατά 1 κάθε εξηκοστό του δευτερολέπτου, αν το πάνω βέλος στο πληκτρολόγιο είναι πατημένο.
 
 <!--- help_start draw = function --->
 ### Function ```draw()```
-The ```draw``` function is called as often as the screen can be refreshed. This is where you have to draw your scene on the screen, for example by filling in a large coloured rectangle (to erase the screen), then drawing a few sprites or shapes on top of it.
+Η συνάρτηση ```draw``` καλείται για να απεικονιστούν τα γραφικά στην οθόνη. Σε αυτήν ζωγραφίζετε ό,τι χρειάζεται στην οθόνη, για παράδειγμα, ένα μεγάλο παραλληλόγραφμμο για να καθαρίσετε την οθόνη και μετά μερικά sprites και σχήματα από πάνω.
 <!--- help_end --->
 
-##### example
+##### παράδειγμα
 ```lua
 draw = function()
-  // fill the screen with black
+  // γέμισε την οθόνη με μαύρο χρώμα
   screen.fillRect(0,0,screen.width,screen.width,screen.height, "rgb(0,0,0)")
-  // draw the sprite "icon" in the center of the screen, in size 100x100
+  // ζωγράφισε το sprite "icon" στο κέντρο της οθόνης, σε μέγεθος 100x100
   screen.drawSprite("icon",0,0,100,100)
 end
 ```
 
-In most cases, ```draw``` is called 60 times per second. But some computers or tablets can refresh their screens 120 times per second or even more. It can also happen that the device running the program is overloaded and cannot refresh the screen 60 times per second, in which case the ```draw``` function will be called less often. This is why ```update``` and ```draw``` are two separate functions: no matter what happens, ```update``` will be called exactly 60 times per second; and when ```draw``` is called, it is time to redraw the screen.
+Στις περισσότερες περιπρώτσεις, η συνάρτηση ```draw``` εκτελείται 60 φορές το δευτερόλεπτο. Υπάρχουν περιπτώσεις συσκευών που ανανεώνουν την οθόνη 120 φορές το δευτερόλεπτο ή και ταχύτερα. Υπάρχει επίσης η περίπτωση το πρόγραμμα να μην μπορεί να ανταποκριθεί στην απεικόνιση ανά 1/60'' και να ανανεώνει την οθόνη πιο αργά. Για αυτό το λόγο οι ```update``` και ```draw``` είναι δυο ξεχωριστές συναρτήσεις. Η ```update``` εκτελείται ακριβώς 60 φορές το δευτερόλεπτο και η ```draw``` όταν μπορεί το hardware. Σε κάθε περίπτωση, η ταχύτητα λειτουργίας του προγράμματος είναι ίδια, αλλά μπορεί να διαφέρει η ταχύτητα απεικόνισης από συσκευή σε συσκευή.
 
-### Execution
+### εκτέλεση
 
-In the "Code" section, the right part of the screen allows you to see your program in action, while continuing to modify its source code. To launch the program, simply click on the <i class="fa fa-play"></i> button. You can interrupt the execution of your program at any time by clicking on the button <i class="fa fa-pause"></i>.
+Στην ενότητα "Κώδικας", στο δεξί μέρος της οθόνης μπορείτε να δέιτε το πρόγραμμά σας σε λειτουργία, ενώ συνεχίζετε να αλλάζετε τον κώδικα. Για να εκτελέσετε το πρόγραμμα, πατήστε το κουμπί <i class="fa fa-play"></i>. Μπορείτε να διακόχετε τη λειτουργία του ανά πάσα στιγμή πατώντας στο <i class="fa fa-pause"></i>.
 
-### Console
+### Κονσόλα
 
-During the execution of your program, you can use the console to execute simple commands in *microScript*. For example, you can simply enter the name of a variable to find out its current value.
+Κατά την εκτέλεση του προγράμματος, μπορείτε να χρησιμοποιήσετε την κονσόλα για να εκτελέσετε εντολές - για παράδειγμα, αν γράψετε το όνομα μιας μεταβλητής, μπορείτε να δείτε την τρέχουσα τιμή της.
 
-##### examples
-Know the current value of the position_x variable
+##### παραδείγματα
+Δείξε την τιμή της μεταβλητής position_x
 ```lua
 > position_x
 34
 >
 ```
-Change the value of position_x
+Άλλαξε την τιμή της μεταβλητής position_x
 ```
 > position_x = -10
 -10
 >
 ```
-Call the draw() function to see the change in position_x and its effect on the drawing on the screen (assuming that the execution is paused)
+Κάλεσε τη συνάρτηση draw() για να εμφανιστεί η αλλαγή που επιφέρει η μεταβολή της τιμής της position_x (αυτό ισχύει αν το πρόγραμμα είναι σταματημένο - αν όχι, τότε οι παραπάνω αλλαγές θα απεικονιστούν αμέσως)
 ```
 > draw()
 >
 ```
 
-### Traces
+### Ενδείξεις
 
-In your program code, you can send text to be displayed on the console at any time, using the ```print()``` function.
+Στον κώδικα, μπορείτε να απεικονίσετε πληροφορίες στην κονσόλα χρησιμοποιώντας την εντολή```print()```.
 
-##### example
+##### παράδειγμα
 ```lua
 draw = function()
   // your draw implementation()
@@ -171,9 +170,9 @@ end
 ```
 ## Sprites
 
-Sprites are images that can move on the screen. The drawing tool in *microStudio* allows you to create sprites, which can then be used in the program code to display them on the screen at the desired position and size.
+Τα sprites είναι εικόνες που μπορούν να απεικονιστούν και να μετακινηθούν στην οθόνη. Το εργαλείο ζωγραφικής στο *microStudio* επιτρέπει τη δημιουργία sprites
 
-### Create a sprite
+### Δημιουργία ενός sprite
 Each project has a default sprite, called "icon", which will act as the application's icon. You can create new sprites by clicking on *Add a sprite*. You can rename them as you wish and define their size in pixels (width x height).
 
 ### Drawing options
