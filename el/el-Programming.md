@@ -1,14 +1,14 @@
 # microScript
 
-**microScript** is a simple language inspired by Lua. Here are some general principles used by microScript:
+H **microScript** είναι μια απλή γλώσσα προγραμματισμού, εμπνευσμένη από τη Lua. Οι βασικές αρχές της microScript είναι οι εξής:
 
-* the variables are global by default. To define a local variable, use the keyword "local".
-* line breaks have no particular meaning, they are considered as spaces.
-* in microScript there is no value ```null```, ```nil``` or ```undefined```. Any undefined or null variable is equal to ```0```.
-* In microScript, there is no Boolean type. ```0``` is false and everything that is not ```0``` is true.
-* there is no execution error or exception in microScript. Any variable that is not defined returns ```0```. Invoking a value that is not a function as a function returns the value itself.
+* οι μεταβλητές είναι εξ ορισμού global. Για να καθορίσετε μια local μεταβλητή, χρησιμοποιείστε την εντολή "local".
+* οι αλλαγές γραμμών δεν έχουν κάποια σημασία - υπολογίζονται ως κενοί χαρακτήρες.
+* στη microScript δεν υπάρχει τιμή ```null```, ```nil``` ή ```undefined```. Κάθε μη ορισμένη ή κενή μεταβλητή είναι ίση με το ```0```.
+* στη microScript δεν υπάρχει τύπος Boolean type. Το ```0``` είναι ψευδές (false) και οτιδήποτε δεν είναι ```0``` είναι αληθές (true).
+* δεν υπάρχουν λάθη εκτέλεσης ή exceptions στη microScript. Κάθε μη ορισμένη μεταβλητή επιστρέφει ```0```. Εκτέλεση μιας τιμής που δεν έχει οριστεί ως συνάρτηση επιστρέφει την ίδια την τιμή.
 
-## Variables
+## Μεταβλητές
 
 A variable is a name (or "identifier") to which it is decided to assign a value. It therefore makes it possible to store this value
 
