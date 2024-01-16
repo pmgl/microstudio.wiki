@@ -5,7 +5,7 @@
 * [API-Referenz](https://github.com/pmgl/microstudio/wiki/de-API)
 
 > #### Cheatsheets
-> * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/en-microScript_cheatsheet)
+> * [microScript cheatsheet](https://github.com/pmgl/microstudio/wiki/de-microScript_cheatsheet)
 > * [API cheatsheet](https://github.com/pmgl/microstudio/wiki/en-API_cheatsheet)
 
 ### Weitere Grafikbibliotheken
