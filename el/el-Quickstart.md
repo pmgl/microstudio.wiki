@@ -173,40 +173,39 @@ end
 Τα sprites είναι εικόνες που μπορούν να απεικονιστούν και να μετακινηθούν στην οθόνη. Το εργαλείο ζωγραφικής στο *microStudio* επιτρέπει τη δημιουργία sprites
 
 ### Δημιουργία ενός sprite
-Each project has a default sprite, called "icon", which will act as the application's icon. You can create new sprites by clicking on *Add a sprite*. You can rename them as you wish and define their size in pixels (width x height).
+Κάθε project ξεκινάει με ένα sprite, με την ονομασία "icon", που χρησιμοποιείται ως το εικονίδιό του. Μπορείτε να δημιουργήσετε νέα sprites πατώντας στο *Δημιουργία sprite*. Μπορείτε επίσης να αλλάξετε την ονομασία τους και να ορίσετε το μέγεθός τους σε pixels (πλάτος x ύψος).
 
-### Drawing options
-*microStudio* offers the classic drawing functions: pencil, filling, eraser, lighten, darken, soften, increase contrast, change saturation.
+### Επιλογές σχεδίασης
+Το *microStudio* προσφέρει κλασικά εργαλεία σχεδίασης: μολύβι, γέμισμα περιοχών, γόμα, αυξομείωση φωτεινότητας, αυξομείωση κοντράστ, αλλαγή απόχρωσης.
 
-The eyedropper tool can be used at any time by pressing the [Alt] key on the keyboard.
+Το εργαλείο επιλογής χρώματος (eyedropper) μπορεί να χρησιμοποιηθεί οποτεδήποτε, πατώντας το κουμπί [Alt] στο πληκτρολόγιο.
 
-The *tile* and symmetry options will help you to create "repeatable" sprites or sprites with one or two symmetry axes.
+Η επιλογή *tile* (πλακάκι) και οι ρυθμίσεις συμμετρίας σας βοηθούν να δημιουργήσετε επαναμβανόμενα γραφικά ή γραφικά με ένα ή δύο άξονες συμμετρίας.
 
-##### Tip
-You can import image files to your microStudio project. To do so, drag and drop PNG or JPG files (up to 256x256 pixels in size) to the list of sprites.
+##### Συμβουλή
+Μπορείτε να εισαέγετε αρχεία γραφικών στο microStudio, με μετακίνηση και απόθεση (drag and drop) PNG ή JPG αρχείων στη λίστα των sprites (μέγιστο μέγεθος 256x256 pixels).
 
-## Maps
-A map in microStudio is a grid for assembling sprites. It allows you to assemble a decor or create a level.
+## Χάρτες
+Ο χάρτης στο microStudio είναι ένας καμβάς/πλαίσιο για τοποθέτηση sprites. Σας επιτρέπει να συνθέσετε εικόνες για διακόσμηση ή δημιουργία ενός επιπέδου.
 
-### Create a map
-Maps can be created, renamed just like sprites. It is possible to modify the size of the grid (in number of cells). Each cell can be painted with a sprite. It is possible to change the pixel size of each cell, which should generally reflect the size of the sprites used to paint the grid.
+### Δημιουργία χάρτη
+Οι χάρτες δημιουργούνται και μετονομάζονται, όπως τα sprites. Είναι δυνατόν να αλλάξετε το μέγεθος του πλαισίου, ορίζοντας των αριθμό των κελιών του. Σε κάθε κελί μπορείτε να τοποθετήσετε ένα sprite. Είναι δυνατόν να αλλάξετε το μέγεθος του κελιού σε pixels, ανάλογα με τα γραφικά που χρησιμοποιείται στο χάρτη.
 
+## Ρυθμίσεις
+Η ενότητα *Ρυθμίσεις* σας επιτρέπει να ορίσετε κάποιες παραμέτρους του project σας.
 
-## Settings
-The *Settings* tab allows you to customize some elements of your project.
+### Επιλογές
+Μπορείτε να ορίσετε το όνομα του project και το αναγνωριστικό του (αυτό καθορίζει το URL, δηλαδή τη διεύθυνσή του στο internet).
 
-### Options
-You can define the title of your project, its identifier (used to create its URL i.e. its internet address).
+Μπορείτε να ορίσετε επίσης τον προσανατολισμό της οθόνης (όρθιο-portrait ή πλάγιο-landscape). Αυτό καθορίζει τη λειτουργία σε κινητό ή tablet.
 
-You can specify whether your project should be used in portrait or landscape mode. This choice will be taken into account when installing your application on a smartphone or tablet.
+Επίσης μπορείτε να ορίσετε την επιθυμητή σχέση πλάτους και ύψους - αυτό επιτρέπει να εξασφαλίσετε ότι η εφαρμογή σας θα εμφανίζεται όπως πρέπει σε συσκευές με διαφορετικές διαστάσεις οθόνης.
 
-You can also specify the desired proportions for the display area on the screen. This is an option to ensure the application always looks good when installed on devices with screens of different proportions.
+### Χρήστες
 
-### Users
+Η ενότητα Χρήστες σας επιτρέπει να προσκαλέτε φίλους να συμμετάσχουν στο project σας. Θα πρέπει να γνωρίζετε το όνομα του χρήστη (στην πλατφόρμα του microStudio). Αν ένας χρήστης αποδεχθεί την πρόσκλησή σας, τότε θα έχει πλήρη πρόσβαση στο project και θα μπορεί να αλλάξει ό,τι θέλει (sprites, χάρτες, κώδικα κλπ). Η μόνη ενότητα που μόνο ο κύριος του project μπορεί να αλλάξει είναι η ενότητα των ρυθμίσεων και η λίστα των προσκεκλημένων.
 
-The users section allows you to invite friends to participate in your project. You must know the nickname of the friend you want to invite. Once a friend is invited, if she accepts your invitation, she will have full access to your project and will be able to make any changes she wants (modify, add, delete sprites, maps, code etc.). However, the modification of the project options and the list of participants is reserved for the project owner.
-
-## Publish
+## Δημοσίευση
 
 *microStudio* offers a few options for publishing or exporting your project. You can export your project as a standalone HTML5 app, for distribution online, on your site or on game distribution platforms. You can also make your project public on *microStudio* allowing the community to play with it, comment, explore the source code and assets... More export options are planned for the future.
 
