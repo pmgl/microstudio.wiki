@@ -48,7 +48,7 @@ The Fengari Lua Virtual Machine does not convert Lua tables into JavaScript Obje
 Analogous to the above section, there may be times (such as when using alternative
 graphics libs as also mentioned above) when the Javascript alternative library
 requires a JavaScript Object as a parameter and substituting a Lua table won't work.
-For example, the Babylon.js debug scene inspector library allows the programmer to
+For example, the Babylon.js library debug scene inspector allows the programmer to
 pass an JavaScript Object to customize the debug scene inspector display to display
 the inspector as an overlay on the screen:
 
