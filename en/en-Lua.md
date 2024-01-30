@@ -49,8 +49,8 @@ Analogous to the above section, there may be times (such as when using alternati
 graphics libs as also mentioned above) when the Javascript alternative library
 requires a JavaScript Object as a parameter and substituting a Lua table won't work.
 For example, the Babylon.js debug scene inspector library allows the programmer to
-pass an JavaScript Object to customize the debug scene inspector display such as
-displaying the inspector as an overlay on the screen:
+pass an JavaScript Object to customize the debug scene inspector display to display
+the inspector as an overlay on the screen:
 
 Passing a Lua table like this will not work: 
 ```
