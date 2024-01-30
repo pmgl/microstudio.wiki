@@ -42,6 +42,30 @@ To do this, simply call `new(class, arguments)` on the class you want to instant
   light = new( BABYLON.HemisphericLight, "light", BABYLON.Vector3.new(0, 1, 0), scene)
 ```
 
+### Passing JavaScript Objects as parameters
+
+The Fengari Lua Virtual Machine does not convert Lua tables into JavaScript Objects.
+Analogous to the above section, there may be times (such as when using alternative
+graphics libs as also mentioned above) when you the Javascript alternative library
+requires a JavaScript Object as a parameter and substituting a Lua table won't work.
+For example, the Babylon.js debug scene inspector library allows the programmer to
+pass an JavaScript Object to customize the debug scene inspector display such as
+displaying the inspector as an overlay on the screen:
+
+Passing a Lua table like this will not work: 
+```
+scene.debugLayer.show({overlay = true})
+```
+
+Instead, create a new JavaScript Object and set each of the key:value pairs in
+the Javascript Object as follows:
+
+```
+debugOption = new(js.global.Object)
+debugOption["overlay"] = true
+scene.debugLayer:show(debugOption)
+```
+
 ## Simple Example
 
 ```
