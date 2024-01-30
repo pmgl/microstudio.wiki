@@ -46,7 +46,7 @@ To do this, simply call `new(class, arguments)` on the class you want to instant
 
 The Fengari Lua Virtual Machine does not convert Lua tables into JavaScript Objects.
 Analogous to the above section, there may be times (such as when using alternative
-graphics libs as also mentioned above) when you the Javascript alternative library
+graphics libs as also mentioned above) when the Javascript alternative library
 requires a JavaScript Object as a parameter and substituting a Lua table won't work.
 For example, the Babylon.js debug scene inspector library allows the programmer to
 pass an JavaScript Object to customize the debug scene inspector display such as
