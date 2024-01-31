@@ -56,6 +56,39 @@ draw = function()
 end
 ```
 
+### Load local asset 
+
+```
+loader = asset_manager.loadModel( "myfolder/mymodelfile", callback )
+```
+
+Initiates the loading of a 3D model. 
+The result is a `container` object holding all the model data.
+
+Loading is asynchronous, you have two ways to check when loading is complete:
+
+Example using a callback function:
+
+```
+asset_manager.loadModel("somefolder/mymodelfile", function(container)
+    container.addAllToScene()
+    // or check Babylon.js documentation for other ways to handle the result
+    // asset_manager.loadModel is mapped on BABYLON.SceneLoader.LoadAssetContainer
+  end)
+```
+
+Example using the loader object:
+
+```
+loader = asset_manager.loadModel("somefolder/mymodelfile")
+
+(...)
+
+if loader.ready then
+  loader.container.addAllToScene()
+end
+```
+
 ## Documentation
 
 ### Official documentation
