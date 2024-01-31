@@ -56,7 +56,7 @@ draw = function()
 end
 ```
 
-### Load local asset 
+### Load local asset from "Assets" tab in microStudio (make visible in project Settings)
 
 ```
 loader = asset_manager.loadModel( "myfolder/mymodelfile", callback )
@@ -88,6 +88,22 @@ if loader.ready then
   loader.container.addAllToScene()
 end
 ```
+
+### Load local asset stored on your local device
+Use a file server on your local device to serve the local file
+(e.g. using npm's http-server package or python's http.server)
+Whichever local server that you choose, "cors" must be specified
+in the http header you serve the file such as:
+
+```
+http-server -cors 
+```
+[npm http-server]
+
+Python's http.server doesn't include a "cors" option; 
+You can Google different solutions to add cors functionality.
+One solution:
+https://gist.github.com/khalidx/6d6ebcd66b6775dae41477cffaa601e5
 
 ## Documentation
 
