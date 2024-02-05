@@ -108,6 +108,9 @@ https://gist.github.com/khalidx/6d6ebcd66b6775dae41477cffaa601e5
 ### Load an asset stored on another server (e.g. Babylon.js, Dropbox, etc.)
 https://doc.babylonjs.com/toolsAndResources/thePlayground/externalPGAssets
 
+### Enabling Babylon.js Scene Inspector/Explorer
+scene.debugLayer.show(object overlay= true end)
+
 ## Documentation
 
 ### Official documentation
