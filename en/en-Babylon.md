@@ -117,6 +117,10 @@ scene.debugLayer.show(object overlay= true end)
 
 https://doc.babylonjs.com/
 
+### Useful introduction to Babylon:
+
+https://dvic.devinci.fr/first-steps-with-babylon-js
+
 ### Examples
 
 * https://microstudio.dev/i/JimB007/babylonstarter/
