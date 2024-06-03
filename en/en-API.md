@@ -847,6 +847,33 @@ if loader.ready then
 end
 ```
 
+<!--- suggest_start asset_manager.wasmInstance --->
+##### loader = asset_manager.wasmInstance( "folder/wasm_module", callback )
+Creates a new instance of the given WebAssembly module.
+The result is a WebAssembly.Instance object that can be used directly from microScript or JavaScript.
+<!--- suggest_end --->
+
+Loading is asynchronous, you have two ways to check when loading is complete:
+
+###### Example using a callback function
+```
+asset_manager.wasmInstance("somefolder/wasm_module", function(instance)
+    local add = instance.exports.add
+    print( add( 2, 3 ) )
+  end)
+```
+
+###### Example using the loader object
+```
+loader = asset_manager.wasmInstance("somefolder/wasm_module")
+
+(...)
+
+if loader.ready then
+  local add = loader.instance.exports.add
+  print( add( 4, 5 ) )
+end
+```
 
 ## System
 The object ```system``` allows provides general information about the host system,
