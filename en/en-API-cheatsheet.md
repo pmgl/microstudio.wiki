@@ -166,6 +166,7 @@ See https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/gl
 |system.preemptive|Set to 1 by default, can be set to 0 to make the threading system non-preemptive|
 |system.threads|Holds a list of all the active threads (running or paused).|
 |system.update_rate|Writable call rate of `update()`, example: `system.update_rate = 120`|
+|system.disable_autofullscreen|Set it to 1 to prevent your app from going fullscreen automatically on touch screens|
 
 ### storage
 
