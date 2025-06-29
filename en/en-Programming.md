@@ -114,7 +114,7 @@ A value can be of the function type. When writing ```draw = function() ... end``
 By default, the variables declared by assigning them are global. It is possible to define a local variable, as part of a function, by using the keyword "local":
 
 ```
-maFunction = function()
+myFunction = function()
   local i = 0
 end
 ```
